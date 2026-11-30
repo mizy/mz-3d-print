@@ -1,0 +1,420 @@
+{
+  "method": "Exact STEP Boolean intersections, rigid cylindrical filament; reverse path shares the same clearance. No friction or material model.",
+  "taper_half_angle_deg": 4.84,
+  "filament_diameters_mm": [
+    1.7,
+    1.75,
+    1.8
+  ],
+  "motions": {
+    "insert": "Axially at Y=-5 mm; full-depth cylinder has no overlap.",
+    "park": "Slide toward +Y until touching both faces. The blind tip intentionally obstructs the rigid cylinder.",
+    "release": "Slide back toward -Y, then retract axially at the entry. No positive latch against backward sliding."
+  },
+  "matches": {
+    "Chanel_Scale_QuarterParking_wide.step": {
+      "sha256": "d5ea21d4599990fc45530d84d65d6d0692d2b7e16db1648d26a950358d8d1d8c",
+      "slots": [
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        }
+      ]
+    },
+    "Chanel_Scale_QuarterParking_narrow.step": {
+      "sha256": "4f412710e7bd8f34be8adefe89eb5010f138428dc7b35c977425609f58f22925",
+      "slots": [
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        }
+      ]
+    },
+    "LV_Scale_QuarterParking_wide.step": {
+      "sha256": "2fdcc04957c21df885249a9a919a952f5b8bf0faa6f38b0fffe19c1c1b28a8c8",
+      "slots": [
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        }
+      ]
+    },
+    "LV_Scale_QuarterParking_narrow.step": {
+      "sha256": "aaaf182f769215c3597051f43beaf60f42a08cc0047ed7cd5cebcb01c006614b",
+      "slots": [
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 0.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 90.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 180.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.7,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 3.28,
+          "travel_from_entry_mm": 8.28,
+          "overlap_at_blind_tip_mm3": 0.7851
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.75,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.984,
+          "travel_from_entry_mm": 7.984,
+          "overlap_at_blind_tip_mm3": 1.0875
+        },
+        {
+          "angle_deg": 270.0,
+          "dia_mm": 1.8,
+          "entry_overlap_mm3": 0.0,
+          "first_contact_feed_y_mm": 2.688,
+          "travel_from_entry_mm": 7.688,
+          "overlap_at_blind_tip_mm3": 1.4072
+        }
+      ]
+    }
+  }
+}

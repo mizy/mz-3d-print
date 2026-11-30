@@ -1,0 +1,22 @@
+{
+  "id": "filament-spool-chanel",
+  "title": "香奈儿 · 加厚连通盘面",
+  "category": "打印配件 / 料盘",
+  "status": "design",
+  "cls": "derived",
+  "summary": "加厚连通盘面版；基础构型引用 filament-spool-base，未新增切片或实物认证。",
+  "cover": "Design/selfsupport_roof_preview.png",
+  "downloads": [
+    "Models/ChanelLight/CHANEL_REINFORCED_CONNECTED_SELF_SUPPORT_A_wide.step",
+    "Models/ChanelLight/CHANEL_REINFORCED_CONNECTED_SELF_SUPPORT_A_narrow.step"
+  ],
+  "downloadGroups": [
+    {
+      "prefix": "Models/ChanelLight/",
+      "label": "当前宽、窄两件 STEP",
+      "note": "wide 为宽半盘，narrow 为窄半盘；各文件仅一个有效实体。未切片或实物认证。"
+    }
+  ],
+  "gallery": [],
+  "parametricSource": "Source/chanel_reinforced_connected_fix/build_light.py"
+}

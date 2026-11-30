@@ -105,8 +105,12 @@ git add -A && git commit -m "feat: 加入 xxx" && git push
 
 ## 料盘共享基础构型
 
-Chanel 与 LV 的共同参数化基础集中在 [`models/filament-spool-base/`](models/filament-spool-base/README.md)，品牌项目仅维护派生差异；旧源码引用路径兼容保留。STEP 优先交付，参数源码配套；用户自行切片。
+Chanel 与 LV 的共同参数化基础集中在 [`models/filament-spool/Shared/`](models/filament-spool/Shared/README.md)，品牌项目仅维护派生差异；旧源码引用路径兼容保留。STEP 优先交付，参数源码配套；用户自行切片。
 
 ### 料盘 STEP 当前入口（2026-11-19）
 
 共享基准、香奈儿、LV 各只保留 wide / narrow 两个当前 STEP。入口见各 `models/filament-spool-*/README.md`；旧合并/历史 STEP 已移入可恢复废纸篓，源码和 3MF 保留。
+
+## 模块化料盘
+
+[项目导览](models/filament-spool/index.html) 汇集共享基准、香奈儿与 LV 的三维、三视图和分件 STEP。

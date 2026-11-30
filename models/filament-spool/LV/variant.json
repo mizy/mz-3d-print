@@ -1,0 +1,25 @@
+{
+  "id": "filament-spool-lv",
+  "title": "LV · 错位开窗厚筒",
+  "category": "打印配件 / 料盘",
+  "status": "design",
+  "cls": "derived",
+  "summary": "错位内外开窗厚筒版；基础构型引用 filament-spool-base，重量须由用户切片，未实物验证。",
+  "cover": "Design/LV_official_selfsupport_A.png",
+  "downloads": [
+    "Models/StaggeredThickWall/LV_OPEN_ARCH_A_wide.step",
+    "Models/StaggeredThickWall/LV_OPEN_ARCH_A_narrow.step"
+  ],
+  "downloadGroups": [
+    {
+      "prefix": "Models/StaggeredThickWall/",
+      "label": "当前宽、窄两件 STEP",
+      "note": "wide 为宽半盘，narrow 为窄半盘；各文件仅一个有效实体。未切片或实物认证。"
+    }
+  ],
+  "gallery": [
+    "Design/LV_official_selfsupport_A.png",
+    "Design/LV_four_native_motifs.png"
+  ],
+  "parametricSource": "Source/StaggeredThickWall/lv_staggered_source/build_light.py"
+}

@@ -1,0 +1,15 @@
+{
+  "filament_mm": 1.75,
+  "flange_height": 3.6,
+  "parking_phase_deg": 0.0,
+  "pinch_width": 1.55,
+  "window_angle_deg": 22.5,
+  "window_ends": [47.0, 94.8],
+  "window_width": 5.2,
+  "scale_pad_height": 2.5,
+  "engrave_depth": 0.45,
+  "core_radius": 44.0,
+  "full_radius": 92.0,
+  "full_mass": 1000,
+  "tick_grams": [100, 250, 500, 750, 1000]
+}

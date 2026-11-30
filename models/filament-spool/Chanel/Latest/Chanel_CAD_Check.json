@@ -1,0 +1,65 @@
+{
+  "parameters": {
+    "filament_mm": 1.75,
+    "flange_height": 3.6,
+    "parking_phase_deg": 0.0,
+    "pinch_width": 1.55,
+    "window_angle_deg": 22.5,
+    "window_ends": [
+      47.0,
+      94.8
+    ],
+    "window_width": 5.2,
+    "scale_pad_height": 2.5,
+    "engrave_depth": 0.45,
+    "core_radius": 44.0,
+    "full_radius": 92.0,
+    "full_mass": 1000,
+    "tick_grams": [
+      100,
+      250,
+      500,
+      750,
+      1000
+    ]
+  },
+  "parts": {
+    "wide": {
+      "file": "Chanel_Scale_QuarterParking_wide.step",
+      "baseline": "CHANEL_REINFORCED_CONNECTED_SELF_SUPPORT_A_wide.step",
+      "solids": 1,
+      "bounds_mm": [
+        200.0,
+        200.0,
+        40.7
+      ],
+      "protected_zone_difference_mm3": {
+        "hub_bore_and_upper_interface": 0.0,
+        "rolling_surface": 0.0
+      },
+      "sha256": "d5ea21d4599990fc45530d84d65d6d0692d2b7e16db1648d26a950358d8d1d8c"
+    },
+    "narrow": {
+      "file": "Chanel_Scale_QuarterParking_narrow.step",
+      "baseline": "CHANEL_REINFORCED_CONNECTED_SELF_SUPPORT_A_narrow.step",
+      "solids": 1,
+      "bounds_mm": [
+        200.0,
+        200.0,
+        34.1
+      ],
+      "protected_zone_difference_mm3": {
+        "hub_bore_and_upper_interface": 0.0,
+        "rolling_surface": 0.0
+      },
+      "sha256": "4f412710e7bd8f34be8adefe89eb5010f138428dc7b35c977425609f58f22925"
+    }
+  },
+  "tick_radii_mm": {
+    "100": 50.8803,
+    "250": 59.7327,
+    "500": 72.111,
+    "750": 82.6559,
+    "1000": 92.0
+  }
+}

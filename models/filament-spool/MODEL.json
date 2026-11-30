@@ -1,0 +1,31 @@
+{
+  "id": "filament-spool",
+  "title": "模块化料盘",
+  "category": "打印配件 / 料盘",
+  "status": "design",
+  "cls": "derived",
+  "summary": "一套共享基准，两款盘面。新版增加余量刻度窗，每个半盘四处贯通卡线槽。3D、三视图和分件统一在项目导览。",
+  "downloads": [
+    "Shared/Models/OfficialBaseline/BAMBU_OFFICIAL_REFERENCE_NATIVE_BASELINE_wide.step",
+    "Shared/Models/OfficialBaseline/BAMBU_OFFICIAL_REFERENCE_NATIVE_BASELINE_narrow.step",
+    "Chanel/Latest/Chanel_Scale_QuarterParking_wide.step",
+    "Chanel/Latest/Chanel_Scale_QuarterParking_narrow.step",
+    "LV/Latest/LV_Scale_QuarterParking_wide.step",
+    "LV/Latest/LV_Scale_QuarterParking_narrow.step"
+  ],
+  "cover": "LV/Models/StaggeredThickWall/LV_OPEN_ARCH_CUTAWAY.png",
+  "downloadGroups": [
+    {
+      "prefix": "Shared/Models/",
+      "label": "共享基准"
+    },
+    {
+      "prefix": "Chanel/Latest/",
+      "label": "香奈儿 · 刻度窗和四槽"
+    },
+    {
+      "prefix": "LV/Latest/",
+      "label": "LV · 刻度窗和四槽"
+    }
+  ]
+}
