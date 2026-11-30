@@ -1,0 +1,355 @@
+{
+  "lower_reference": "current floor plan 35-solid STEP, not a physical scan",
+  "stack_pitch_mm": 100,
+  "stack": [
+    {
+      "offset": 0,
+      "min_z": 100,
+      "max_z": 202.7,
+      "overlap_mm3": 0.0
+    },
+    {
+      "offset": 154.7,
+      "min_z": 100,
+      "max_z": 202.7,
+      "overlap_mm3": 0
+    }
+  ],
+  "former_bottom_keeper_direct_exit_collision_mm3": 0.0,
+  "keeper_maxz_local_mm": [
+    9.66,
+    9.66,
+    9.66,
+    9.66,
+    99.86,
+    99.86
+  ],
+  "parts": [
+    {
+      "id": 1,
+      "valid": true,
+      "volume_mm3": 172155.74884802612,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 277,
+        "Cylinder": 20
+      },
+      "bounds_mm": [
+        11.649999900000001,
+        28.9500001,
+        4.999999899999999,
+        245.0000001,
+        -2.9827311392814407e-13,
+        102.7
+      ]
+    },
+    {
+      "id": 2,
+      "valid": true,
+      "volume_mm3": 172155.74884802522,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 277,
+        "Cylinder": 20
+      },
+      "bounds_mm": [
+        166.3499999,
+        183.6500001,
+        4.999999899999999,
+        245.0000001,
+        -1.7025944052236575e-12,
+        102.7
+      ]
+    },
+    {
+      "id": 3,
+      "valid": true,
+      "volume_mm3": 17953.111724000002,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 52
+      },
+      "bounds_mm": [
+        28.949999899999998,
+        166.3500001,
+        4.999999899999999,
+        18.5,
+        0.0,
+        9.8
+      ]
+    },
+    {
+      "id": 4,
+      "valid": true,
+      "volume_mm3": 48435.53190600858,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 125
+      },
+      "bounds_mm": [
+        25.299999899999996,
+        170.0000001,
+        234.09999989999997,
+        245.0000001,
+        0.0,
+        100.0
+      ]
+    },
+    {
+      "id": 5,
+      "valid": true,
+      "volume_mm3": 124.82169714282657,
+      "shells": 1,
+      "surface_types": {
+        "BSplineSurface": 16,
+        "Plane": 15,
+        "Cylinder": 6,
+        "SurfaceOfExtrusion": 2
+      },
+      "bounds_mm": [
+        20.54,
+        35.200000100000004,
+        123.49920590023423,
+        126.50079409975805,
+        94.41833833544375,
+        99.33000009999999
+      ]
+    },
+    {
+      "id": 6,
+      "valid": true,
+      "volume_mm3": 124.81321126073294,
+      "shells": 1,
+      "surface_types": {
+        "BSplineSurface": 16,
+        "Plane": 15,
+        "Cylinder": 6,
+        "SurfaceOfExtrusion": 2
+      },
+      "bounds_mm": [
+        160.09999989999386,
+        174.76,
+        123.49920590023423,
+        126.50079409975805,
+        94.41833833544375,
+        99.33000009999999
+      ]
+    },
+    {
+      "id": 7,
+      "valid": true,
+      "volume_mm3": 147.90665333333376,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        25.629999899999998,
+        32.270000100000004,
+        5.139999899999999,
+        10.5000001,
+        2.0299998999999986,
+        7.570000100000001
+      ]
+    },
+    {
+      "id": 8,
+      "valid": true,
+      "volume_mm3": 147.90665333333334,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        163.0299999,
+        169.67000009999998,
+        5.139999899999999,
+        10.5000001,
+        2.0299998999999995,
+        7.570000100000001
+      ]
+    },
+    {
+      "id": 9,
+      "valid": true,
+      "volume_mm3": 147.90665333333325,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        25.629999899999998,
+        32.270000100000004,
+        234.23999990000002,
+        239.6000001,
+        2.0299998999999986,
+        7.570000100000001
+      ]
+    },
+    {
+      "id": 10,
+      "valid": true,
+      "volume_mm3": 147.9066533333329,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        163.0299999,
+        169.67000009999998,
+        234.23999990000002,
+        239.6000001,
+        2.0299998999999995,
+        7.570000100000001
+      ]
+    },
+    {
+      "id": 11,
+      "valid": true,
+      "volume_mm3": 147.9066533333337,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        21.9799999,
+        28.620000100000002,
+        239.4999999,
+        244.8600001,
+        92.22999990000001,
+        97.77000009999999
+      ]
+    },
+    {
+      "id": 12,
+      "valid": true,
+      "volume_mm3": 147.90665333333348,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 22,
+        "BSplineSurface": 10
+      },
+      "bounds_mm": [
+        166.6799999,
+        173.3200001,
+        239.4999999,
+        244.8600001,
+        92.22999990000001,
+        97.77000009999999
+      ]
+    },
+    {
+      "id": 13,
+      "valid": true,
+      "volume_mm3": 28.553171999999996,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        26.0,
+        31.9,
+        5.74,
+        8.14,
+        4.9799999,
+        9.66
+      ]
+    },
+    {
+      "id": 14,
+      "valid": true,
+      "volume_mm3": 28.55317200000001,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        163.4,
+        169.3,
+        5.74,
+        8.14,
+        4.9799999,
+        9.66
+      ]
+    },
+    {
+      "id": 15,
+      "valid": true,
+      "volume_mm3": 28.55317200000004,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        26.0,
+        31.9,
+        234.84,
+        237.24,
+        4.9799999,
+        9.66
+      ]
+    },
+    {
+      "id": 16,
+      "valid": true,
+      "volume_mm3": 28.553172000000057,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        163.4,
+        169.3,
+        234.84,
+        237.24,
+        4.9799999,
+        9.66
+      ]
+    },
+    {
+      "id": 17,
+      "valid": true,
+      "volume_mm3": 28.553171999999844,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        22.35,
+        28.25,
+        241.86,
+        244.26,
+        95.17999990000001,
+        99.86
+      ]
+    },
+    {
+      "id": 18,
+      "valid": true,
+      "volume_mm3": 28.553171999999783,
+      "shells": 1,
+      "surface_types": {
+        "Plane": 11,
+        "BSplineSurface": 4
+      },
+      "bounds_mm": [
+        167.05,
+        172.95,
+        241.86,
+        244.26,
+        95.17999990000001,
+        99.86
+      ]
+    }
+  ]
+}

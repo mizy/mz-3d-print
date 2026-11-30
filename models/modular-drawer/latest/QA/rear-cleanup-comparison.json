@@ -1,0 +1,221 @@
+{
+  "step_comparison": {
+    "00_Closed_Assembly.step": {
+      "solids": 19,
+      "trimmed_solids": {
+        "3": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            25.3,
+            170.0,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            25.3,
+            170.0,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        }
+      },
+      "other_solids_unchanged": 18
+    },
+    "00_Slot_Frame_Assembly.step": {
+      "solids": 18,
+      "trimmed_solids": {
+        "3": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            25.3,
+            170.0,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            25.3,
+            170.0,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        }
+      },
+      "other_solids_unchanged": 17
+    },
+    "00_Two_Bay_Slot_Frame.step": {
+      "solids": 35,
+      "trimmed_solids": {
+        "3": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            25.3,
+            170.0,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            25.3,
+            170.0,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        },
+        "20": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            180.0,
+            324.7,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            180.0,
+            324.7,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        }
+      },
+      "other_solids_unchanged": 33
+    },
+    "01_Universal_Side_Panel.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "02_Front_Beam.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "03_Rear_Board.step": {
+      "solids": 1,
+      "trimmed_solids": {
+        "0": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            25.3,
+            170.0,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            25.3,
+            170.0,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        }
+      },
+      "other_solids_unchanged": 0
+    },
+    "04_Drawer_Stop_Paddle.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "05_Dovetail_Slide_Key.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "06_Transverse_Keeper.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "07_Right_Bay_Expansion.step": {
+      "solids": 17,
+      "trimmed_solids": {
+        "2": {
+          "before_mm3": 50197.203814,
+          "after_mm3": 48492.885814,
+          "before_bounds_mm": [
+            180.0,
+            324.7,
+            229.0,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "after_bounds_mm": [
+            180.0,
+            324.7,
+            234.1,
+            245.0,
+            -0.0,
+            100.0
+          ],
+          "before_faces": 105,
+          "after_faces": 101
+        }
+      },
+      "other_solids_unchanged": 16
+    },
+    "08_Hello_Kitty_Drawer.step": {
+      "solids": 1,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 1
+    },
+    "09_Upper_Rear_Fit_Coupon.step": {
+      "solids": 4,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 4
+    },
+    "10_Front_Lower_Fit_Coupon.step": {
+      "solids": 4,
+      "trimmed_solids": {},
+      "other_solids_unchanged": 4
+    }
+  },
+  "trim": {
+    "removed_volume_mm3": 1704.318,
+    "removed_body_count": 2,
+    "old_depth_mm": 16.0,
+    "new_depth_mm": 10.9,
+    "inner_return_y_mm": 234.1,
+    "outer_rear_y_mm": 245.0,
+    "rail_top_z_mm": 10.0,
+    "return_top_z_mm": 9.8,
+    "active_slot_front_y_mm": 239.35,
+    "remaining_y_to_active_slot_mm": 5.25,
+    "old_face_count": 105,
+    "new_face_count": 101
+  },
+  "motion_matches_baseline": true
+}

@@ -106,18 +106,15 @@ def views(q,order,include_tangent=False):
 def bytes64(seq):
  if sys.byteorder!='little': seq.byteswap()
  return base64.b64encode(seq.tobytes()).decode('ascii')
-def cinnamoroll_preview(s,min_y,relief):
- # Face-based preview colours from elevations measured in the STEP; one mesh/solid.
- rgb={'body':(255,254,244),'outline':(166,113,76),'eyes':(73,181,225),'cheeks':(248,157,185)}
- top=max(relief.values())
+def relief_color_preview(s,front_y,palette):
  vertices,triangles,colors=[],[],[]
  for f in s.Faces:
   y=f.CenterOfMass.y
-  color=(129,165,178) if y>=-1e-7 else (201,218,225)
-  if isinstance(f.Surface,Part.Plane) and y<0 and f.optimalBoundingBox(False,False).YLength<1e-5:
-   for name,height in relief.items():
-    if abs(y-(min_y+top-height))<1e-5:color=rgb[name]
-  vs,ts=f.tessellate(.035 if y<0 else .18)
+  color=(129,165,178) if y>=front_y-1e-7 else (201,218,225)
+  if isinstance(f.Surface,Part.Plane) and y<front_y and f.optimalBoundingBox(False,False).YLength<1e-5:
+   for height,rgb in palette.items():
+    if abs(y-(front_y-height))<1e-5:color=rgb
+  vs,ts=f.tessellate(.06 if y<front_y else .18)
   count=len(vertices);vertices.extend(vs);colors.extend(color*len(vs))
   triangles.extend(tuple(count+i for i in tr) for tr in ts)
  return vertices,triangles,colors
@@ -128,7 +125,7 @@ def meshes(q,bb,deflection,relief=None):
  packets=[]
  for s in q.Solids:
   colors=None
-  if relief:vs,ts,colors=cinnamoroll_preview(s,bb[2],relief)
+  if relief and kind(bbox(s))=="drawer":vs,ts,colors=relief_color_preview(s,*relief)
   else:vs,ts=s.tessellate(deflection)
   if not vs or not ts:raise ValueError('Empty STEP tessellation')
   pv=array.array('h',(round((x-o)/unit) for p in vs for x,o in zip((p.x,p.y,p.z),center)))

@@ -1,0 +1,38 @@
+{
+  "seed_sha256": "ecaec13ed8498e4b388fd599fa63b11ce8f70887a56b07a8e54bda8e08ce7a53",
+  "step_sha256": "1a6e02e02c1a1d95e484582c0bafead0ff42cf7e32c798471d19c1392098050a",
+  "volume_mm3": 151297.422711,
+  "relief_volume_mm3": 828.442354,
+  "solid_count": 1,
+  "axis_bounds_mm": [
+    0.0,
+    143.0,
+    -1.4,
+    230.0,
+    -0.0,
+    86.0
+  ],
+  "sliding_gap_total_mm": 1.7,
+  "sliding_gap_each_side_centered_mm": 0.85,
+  "lateral_method": "Aligned cut of narrow central slab, no scaling of guide sides or steps.",
+  "front_rear_wall_height_mm": 86.0,
+  "side_height_mm": 74.0,
+  "floor_thickness_mm": 2.8,
+  "housing_guide_width_mm": 144.7,
+  "front_relief_max_mm": 1.4,
+  "art_height_mm": 45.0,
+  "art_scale": 1.0,
+  "art_geometry": "Original vectors; integral Bézier, ellipse and arc BRep; no separate pull.",
+  "side_holes_each": 76,
+  "front_holes": 26,
+  "rear_holes": 54,
+  "top_side_ligament_mm": 9.6,
+  "unrelieved_rear_datum_local_y_mm": 230.0,
+  "former_tallest_side_hole_tip_mm": 73.5,
+  "origin_offset_into_frame_mm": [
+    26.150000000000006,
+    8,
+    10
+  ],
+  "verified": "STEP readback, one valid solid, relief substrate overlap only to 0.10 mm behind front plane, intact 2.8 mm floor, closed witness on all holes and rim, full rear stop height. No slicing or printing."
+}

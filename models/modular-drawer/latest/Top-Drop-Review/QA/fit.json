@@ -1,0 +1,315 @@
+{
+  "same_key_using_only_translation_and_Z_half_turn_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "base_stock_mm3": [
+    173162.93663,
+    18178.02,
+    50770.47646
+  ],
+  "final_panels_mm3": [
+    172527.0185,
+    17967.22451,
+    50348.88548
+  ],
+  "fit_nominal_gap_normal_per_side_mm": 0.12,
+  "continuous_insertion_and_removal_sweeps": {
+    "front_left": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 583.205145,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        2.001061,
+        0.0,
+        2.001061,
+        0.0
+      ],
+      "horizontal_blocking_witness_mm3": [
+        2.0896341,
+        10.8460373,
+        9.6844453,
+        9.6844453
+      ]
+    },
+    "front_right": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 583.205292,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        0.0,
+        2.001061,
+        2.001061,
+        0.0
+      ],
+      "horizontal_blocking_witness_mm3": [
+        10.8460373,
+        2.0896341,
+        9.6844453,
+        9.6844453
+      ]
+    },
+    "rear_lower_left": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 614.601289,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        2.001061,
+        0.0,
+        0.0,
+        2.001061
+      ],
+      "horizontal_blocking_witness_mm3": [
+        2.0896341,
+        10.8460373,
+        9.6844453,
+        9.6844453
+      ]
+    },
+    "rear_lower_right": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 614.601289,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        0.0,
+        2.001061,
+        0.0,
+        2.001061
+      ],
+      "horizontal_blocking_witness_mm3": [
+        10.8460373,
+        2.0896341,
+        9.6844453,
+        9.6844453
+      ]
+    },
+    "rear_upper_left": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 0.0,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        2.001061,
+        0.0,
+        0.0,
+        2.001061
+      ],
+      "horizontal_blocking_witness_mm3": [
+        2.0896341,
+        10.8460373,
+        9.6844453,
+        9.6844453
+      ]
+    },
+    "rear_upper_right": {
+      "max_overlap_mm3": 0.0,
+      "closed_drawer_path_overlap_mm3": 0.0,
+      "seated_overlap_mm3": 0.0,
+      "downward_block_per_panel_mm3": [
+        0.0,
+        2.001061,
+        0.0,
+        2.001061
+      ],
+      "horizontal_blocking_witness_mm3": [
+        10.8460373,
+        2.0896341,
+        9.6844453,
+        9.6844453
+      ]
+    }
+  },
+  "all_closed_pair_overlap_mm3": 0.0,
+  "frame_tray_straight_pull_sample_mm_and_overlap_mm3": [
+    [
+      0,
+      0.0
+    ],
+    [
+      5,
+      0.0
+    ],
+    [
+      10,
+      0.0
+    ],
+    [
+      20,
+      0.0
+    ],
+    [
+      40,
+      0.0
+    ],
+    [
+      60,
+      0.0
+    ],
+    [
+      85,
+      0.0
+    ],
+    [
+      100,
+      0.0
+    ]
+  ],
+  "shared_middle_cross_overlap_mm3": 0.0,
+  "shared_middle_new_key_insertion_overlap_mm3": 0.0,
+  "step_readback": {
+    "01_Universal_Side_Panel.step": {
+      "solids": 1,
+      "bounds_mm": [
+        11.65,
+        28.95,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "4e03365814896305ea01d48c0011c9d9fcd4c99a0426daddf487faf6aa810b6c"
+    },
+    "02_Front_Beam.step": {
+      "solids": 1,
+      "bounds_mm": [
+        28.95,
+        166.35,
+        5.0,
+        18.5,
+        0.0,
+        9.8
+      ],
+      "sha256": "f7601d7fe65f177386a5a10dad8fcf60c6f34beab20935fdc7d2c676259e5564"
+    },
+    "03_Rear_Board.step": {
+      "solids": 1,
+      "bounds_mm": [
+        25.3,
+        170.0,
+        232.7,
+        245.0,
+        0.0,
+        100.0
+      ],
+      "sha256": "57e38cd815b34f93be021d69b4859cb206d7a256234db034cf82fa6bdae02401"
+    },
+    "04_Original_Drawer_Paddle.step": {
+      "solids": 1,
+      "bounds_mm": [
+        20.54,
+        35.2,
+        123.499206,
+        126.500794,
+        94.418338,
+        99.33
+      ],
+      "sha256": "68f52840d90ba87411795e03590fab9a430fc8fb381521f56cd52f7b190948b7"
+    },
+    "05_Top_Drop_Key.step": {
+      "solids": 1,
+      "bounds_mm": [
+        25.45,
+        32.45,
+        9.7,
+        13.8,
+        2.0,
+        9.6
+      ],
+      "sha256": "4fd46f144db58e7a0a504d05a24bf9bf02f56cd410b274900e96fb1f0c9d3684"
+    },
+    "00_Top_Drop_Closed_Assembly.step": {
+      "solids": 13,
+      "bounds_mm": [
+        11.65,
+        183.65,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "364a8d4574f0bbc1d34f70578d916d1e7bc3025eacc1464caedfe62181418062"
+    },
+    "00_Top_Drop_Frame.step": {
+      "solids": 12,
+      "bounds_mm": [
+        11.65,
+        183.65,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "f38c6d2dfadb00b1d5a3096fb59a52c53f74295e6c259ab6c654eed824659407"
+    },
+    "00_Top_Drop_Two_Bay_Frame.step": {
+      "solids": 23,
+      "bounds_mm": [
+        11.65,
+        338.35,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "7416cd1210d8098f5161b29d20df3936951a2bacb22814719941dc033d0abe85"
+    },
+    "09_Rear_Upper_Coupon.step": {
+      "solids": 3,
+      "bounds_mm": [
+        19.9,
+        32.5,
+        237.4,
+        245.0,
+        90.25,
+        100.0
+      ],
+      "sha256": "cbcc2418f900e4d115b35b64b39adc8b6cef4bc283111d21fc800c3e5f7fcc18"
+    },
+    "10_Front_Lower_Coupon.step": {
+      "solids": 3,
+      "bounds_mm": [
+        23.55,
+        36.15,
+        7.25,
+        16.25,
+        0.05,
+        10.17
+      ],
+      "sha256": "4f1bdffb429c6bff70fa1f7d092aa2a309567e0a7fa8562c31bf3b5a780df5b1"
+    },
+    "11_Rear_Lower_Coupon.step": {
+      "solids": 3,
+      "bounds_mm": [
+        23.55,
+        36.15,
+        232.03,
+        245.0,
+        0.05,
+        9.8
+      ],
+      "sha256": "f04e659accc91f119757c8d38a9296e373038e685cc81b9ba24bad2c0c690b04"
+    }
+  },
+  "existing_lower_nominal_stack_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "sleeve_dimensions_mm": {
+    "key XY": [
+      7.0,
+      4.1
+    ],
+    "key height": 7.6,
+    "solid waist": 2.7,
+    "outline fillet radius": 0.28,
+    "blind floor thickness lower": 2.0,
+    "key entry lead height": 0.48,
+    "rear lower lip inside Y": 232.7,
+    "rear outside Y": 245.0,
+    "rear drawer running gap": 0.8,
+    "slide height Z": 10.0
+  }
+}

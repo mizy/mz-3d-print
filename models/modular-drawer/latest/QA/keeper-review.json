@@ -1,0 +1,131 @@
+{
+  "unchanged_core": {
+    "01_Universal_Side_Panel": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": -47.08931399983703
+    },
+    "02_Front_Beam": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": -53.53360199999952
+    },
+    "03_Rear_Board": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": -107.06720399967162
+    },
+    "04_Drawer_Stop_Paddle": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "05_Dovetail_Slide_Key": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": 0.0
+    },
+    "08_Hello_Kitty_Drawer": {
+      "delta_inside_mm3": 0.0,
+      "volume_delta_mm3": 0.0
+    }
+  },
+  "tool_probes": [
+    {
+      "y": 5,
+      "z": 0,
+      "right": false,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 5,
+      "z": 0,
+      "right": true,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 5,
+      "z": 0,
+      "right": false,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 5,
+      "z": 0,
+      "right": true,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 0,
+      "right": false,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 0,
+      "right": true,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 0,
+      "right": false,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 0,
+      "right": true,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 100,
+      "right": false,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 100,
+      "right": true,
+      "bay_offset": 0,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 100,
+      "right": false,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    },
+    {
+      "y": 245,
+      "z": 100,
+      "right": true,
+      "bay_offset": 154.7,
+      "rigid_tool_clearance_overlap_mm3": 0.0
+    }
+  ],
+  "known_restricted_access": [
+    {
+      "z": 0,
+      "y": 5,
+      "shelf_tool_overlap_mm3": 6.929999999999964
+    },
+    {
+      "z": 0,
+      "y": 245,
+      "shelf_tool_overlap_mm3": 6.929999999999964
+    },
+    {
+      "z": 100,
+      "y": 245,
+      "stack_tool_overlap_mm3": 2.169949999999991
+    }
+  ]
+}
