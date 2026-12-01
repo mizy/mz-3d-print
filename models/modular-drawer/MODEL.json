@@ -4,11 +4,14 @@
   "category": "家居收纳",
   "status": "design",
   "cls": "original",
-  "summary": "可横向扩展、共用中侧板的模块化抽屉。导览包含单格和双格骨架、装拆、零件三视图与模型下载。",
+  "summary": "通用双面槽侧板、前后梁一体燕尾榫。无需独立燕尾键；单格 6 件，双格共用中侧板。包含 3D、三视图和 STEP。",
   "gallery": [],
   "downloads": [
-    "latest/Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf",
-    "latest/Top-Drop-Review/STEP/00_Top_Drop_Frame.step",
-    "latest/Top-Drop-Review/STEP/00_Top_Drop_Two_Bay_Frame.step"
+    "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Frame.step",
+    "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Two_Bay_Frame.step",
+    "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Closed.step",
+    "latest/Integrated-Tenon/STEP/01_Universal_Side_Sockets.step",
+    "latest/Integrated-Tenon/STEP/02_Front_Integrated_Tenons.step",
+    "latest/Integrated-Tenon/STEP/03_Rear_Integrated_Tenons.step"
   ]
 }

@@ -21,9 +21,11 @@ function checkIndexLinks() {
   if (/models\/modular-drawer\/latest\/STEP\/(?:00_Rear_Key|03_Rear_Board_Slide|04_Rear_Slide_Key|05_Rear_Key_Stop)/.test(html)) fail("Drawer gallery points at a superseded lock version");
   const drawerReview = `href="${drawer}index.html"`;
   if (html.split(drawerReview).length - 1 !== 2) fail("Expected drawer review in gallery navigation and model card");
-  const drawerPrint = `${drawer}Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf`;
-  if (!html.includes(`href="${drawerPrint}"`)) fail("Missing single-bay drawer print plate on gallery");
-  if (!read(`${drawer}index.html`).includes(drawerPrint.slice(drawer.length))) fail("Missing single-bay print plate on drawer review");
+  const drawerFrame = "Integrated-Tenon/STEP/00_Integrated_Tenon_Frame.step";
+  if (!html.includes(`href="${drawer}${drawerFrame}"`)) fail("Missing current drawer assembly on gallery");
+  const guide = read(`${drawer}index.html`);
+  if (!guide.includes(drawerFrame)) fail("Missing current drawer assembly on guide");
+  if (guide.includes("Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf")) fail("Guide offers superseded drawer 3MF");
 
 
   // 只校验站内相对链接；LFS 文件走 media.githubusercontent.com 绝对地址，不在发布产物的检查范围。

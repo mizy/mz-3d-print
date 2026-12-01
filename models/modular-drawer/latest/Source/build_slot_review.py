@@ -2,24 +2,22 @@
 import gzip,hashlib,json,sys
 from pathlib import Path
 root=Path(sys.argv[1]); src=Path(__file__).parent
-approved=root/'Top-Drop-Review'
+approved=root/'Integrated-Tenon'
 source=json.loads(gzip.decompress((approved/'QA'/'review-data.json.gz').read_bytes()))
 labels={
  'frame':'单格骨架总装', 'two_bay':'双格骨架总装 · 共用中侧板',
- 'side':'通用侧板', 'front':'前梁', 'rear':'后板',
- 'paddle':'抽屉限位拨片', 'key':'实心燕尾键',
+ 'side':'通用侧板 · 双面槽', 'front':'前梁 · 一体榫', 'rear':'后板 · 一体榫',
+ 'paddle':'抽屉限位拨片',
 }
 parts={}
 for k,title in labels.items():
  p=source['parts'][k]
  f=approved/'STEP'/p['name']
  assert hashlib.sha256(f.read_bytes()).hexdigest()==p['sha256'],f
- parts['assembly' if k=='frame' else k]=dict(p,title=title,href='Top-Drop-Review/STEP/'+p['name'])
+ parts['assembly' if k=='frame' else k]=dict(p,title=title,href='Integrated-Tenon/STEP/'+p['name'])
 panels=[dict(p,title=labels[p['id']]) for p in source['panels'] if p['id'] in labels]
 menu=[dict(id=k,mesh=k,title=title) for k,title in labels.items() if k!='frame']
-frame_mf=root/'Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf'
-print_data={'top_drop_frame':dict(title='单格骨架 3MF（12 件，不含抽屉）',href='Print/'+frame_mf.name,sha256=hashlib.sha256(frame_mf.read_bytes()).hexdigest())}
-d=dict(parts=parts,panels=panels,trays=menu,print=print_data)
+d=dict(parts=parts,panels=panels,trays=menu)
 runtime=(src/'mz-viewer.runtime.js').read_text()
 a='let r=[...i.panels,...i.trays??[],...i.handles??[]];for(let M of r)e.add(new Option(M.title+"\\uFF08\\u5355\\u4EF6\\uFF09",M.id));'
 b='let r=i.trays??[];for(let M of r)e.add(new Option(M.title,M.id));'

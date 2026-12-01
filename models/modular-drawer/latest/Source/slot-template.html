@@ -62,7 +62,7 @@ section{margin-top:38px;scroll-margin-top:12px}section>h2{font-size:clamp(1.6rem
 <div class="mz-projection" role="group" aria-label="相机投影">
   <button type="button" id="mz-ortho" aria-pressed="true">正交</button>
   <button type="button" id="mz-perspective" aria-pressed="false">透视</button>
-</div></div><span class="stage-label">亮蓝绿：侧板　蓝：前梁　深蓝：后板　橙：燕尾键与抽屉拨片</span></div>
+</div></div><span class="stage-label">亮蓝绿：侧板　蓝：前梁　深蓝：后板　橙：抽屉拨片</span></div>
  <div class="control"><label for="part">显示模型</label><select id="part"></select><div class="buttonrow"><button type="button" data-camera="iso">斜视</button><button type="button" data-camera="front">从前</button><button type="button" data-camera="back">从后</button><button type="button" data-camera="top">从顶</button><button type="button" data-camera="side">从右</button><button type="button" id="reset">复位</button></div>
  <div class="buttonrow"><button type="button" id="zoom-out" aria-label="缩小">−</button><button type="button" id="zoom-in" aria-label="放大">＋</button></div>
 
@@ -72,7 +72,7 @@ section{margin-top:38px;scroll-margin-top:12px}section>h2{font-size:clamp(1.6rem
 <!-- TOP_DROP_SLOT -->
 <section id="drawings"><p class="kicker">03 / STEP 正投影</p><h2>当前部件三视图</h2>
 <div class="legend"><strong>图例</strong><span><i class="line"></i>可见边</span><span><i class="line dash"></i>遮挡边</span><span><i class="line dimension"></i>外廓尺寸（mm）</span><span><i class="line lead"></i>接口引线</span><label><input id="hidden" checked type="checkbox">显示隐藏棱线</label><small>每个零件的三视图共用同一比例，X 为左右，Y 为前后，Z 为竖直。</small></div><div id="sheets"></div></section>
-<section id="sources"><p class="kicker">04 / 模型下载</p><h2>总装、零件与打印文件</h2><div class="provenance"><ul id="filelist"></ul></div></section></main><div id="contextMenu" class="context-menu" role="menu" aria-label="模型操作" tabindex="-1" hidden></div><footer><div class="wrap">通用模块化抽屉</div></footer>
+<section id="sources"><p class="kicker">04 / 模型下载</p><h2>总装与零件 STEP</h2><div class="provenance"><ul id="filelist"></ul></div></section></main><div id="contextMenu" class="context-menu" role="menu" aria-label="模型操作" tabindex="-1" hidden></div><footer><div class="wrap">通用模块化抽屉</div></footer>
 <script type="application/json" id="cad-data"><!-- DATA_SLOT --></script>
 <script>
 'use strict';

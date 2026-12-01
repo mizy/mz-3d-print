@@ -64,7 +64,7 @@ for (const dir of fs.readdirSync(MODELS, { withFileTypes: true })) {
   const meta = JSON.parse(fs.readFileSync(metaPath, "utf8"));
   const files = walk(abs).filter(isTracked)
     .map((f) => path.relative(abs, f))
-    .filter((r) => !r.endsWith("MODEL.json") && !(dir.name === "modular-drawer" && r.startsWith("History/"))
+    .filter((r) => !r.endsWith("MODEL.json") && !(dir.name === "modular-drawer" && !new Set(["latest/index.html", "README.md", "latest/README_CN.md", meta.cover, ...(meta.downloads ?? [])]).has(r))
       && !(dir.name === "dog-bowl-lv" && r === "Design/bottom-personal-mark.png")
       && !(dir.name === "filament-spool" && !new Set(["index.html", "README.md", meta.cover, ...(meta.downloads ?? [])]).has(r)))
     .map((r) => ({ rel: r, size: fs.statSync(path.join(abs, r)).size }));

@@ -2704,642 +2704,70 @@
     "category": "家居收纳",
     "status": "design",
     "cls": "original",
-    "summary": "可横向扩展、共用中侧板的模块化抽屉。导览包含单格和双格骨架、装拆、零件三视图与模型下载。",
+    "summary": "通用双面槽侧板、前后梁一体燕尾榫。无需独立燕尾键；单格 6 件，双格共用中侧板。包含 3D、三视图和 STEP。",
     "gallery": [],
     "downloads": [
-      "latest/Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf",
-      "latest/Top-Drop-Review/STEP/00_Top_Drop_Frame.step",
-      "latest/Top-Drop-Review/STEP/00_Top_Drop_Two_Bay_Frame.step"
+      "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Frame.step",
+      "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Two_Bay_Frame.step",
+      "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Closed.step",
+      "latest/Integrated-Tenon/STEP/01_Universal_Side_Sockets.step",
+      "latest/Integrated-Tenon/STEP/02_Front_Integrated_Tenons.step",
+      "latest/Integrated-Tenon/STEP/03_Rear_Integrated_Tenons.step"
     ],
     "dir": "modular-drawer",
     "cover": null,
     "files": [
       {
-        "rel": ".gitignore",
-        "size": 73,
-        "url": "models/modular-drawer/.gitignore"
-      },
-      {
         "rel": "README.md",
-        "size": 667,
+        "size": 444,
         "url": "models/modular-drawer/README.md"
       },
       {
-        "rel": "SHA256SUMS",
-        "size": 965,
-        "url": "models/modular-drawer/SHA256SUMS"
+        "rel": "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Closed.step",
+        "size": 4628485,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Closed.step"
       },
       {
-        "rel": "latest/FEA/Source/README.md",
-        "size": 1146,
-        "url": "models/modular-drawer/latest/FEA/Source/README.md"
+        "rel": "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Frame.step",
+        "size": 1413658,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Frame.step"
       },
       {
-        "rel": "latest/FEA/Source/frame_proxy.py",
-        "size": 623,
-        "url": "models/modular-drawer/latest/FEA/Source/frame_proxy.py"
+        "rel": "latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Two_Bay_Frame.step",
+        "size": 2453638,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/00_Integrated_Tenon_Two_Bay_Frame.step"
       },
       {
-        "rel": "latest/FEA/Source/keeper-study.md",
-        "size": 767,
-        "url": "models/modular-drawer/latest/FEA/Source/keeper-study.md"
+        "rel": "latest/Integrated-Tenon/STEP/01_Universal_Side_Sockets.step",
+        "size": 378189,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/01_Universal_Side_Sockets.step"
       },
       {
-        "rel": "latest/FEA/Source/render.py",
-        "size": 1956,
-        "url": "models/modular-drawer/latest/FEA/Source/render.py"
+        "rel": "latest/Integrated-Tenon/STEP/02_Front_Integrated_Tenons.step",
+        "size": 76375,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/02_Front_Integrated_Tenons.step"
       },
       {
-        "rel": "latest/FEA/Source/render_keeper.py",
-        "size": 1807,
-        "url": "models/modular-drawer/latest/FEA/Source/render_keeper.py"
-      },
-      {
-        "rel": "latest/FEA/Source/render_straight.py",
-        "size": 1692,
-        "url": "models/modular-drawer/latest/FEA/Source/render_straight.py"
-      },
-      {
-        "rel": "latest/FEA/Source/run.py",
-        "size": 5444,
-        "url": "models/modular-drawer/latest/FEA/Source/run.py"
-      },
-      {
-        "rel": "latest/FEA/Source/straight_study.py",
-        "size": 2904,
-        "url": "models/modular-drawer/latest/FEA/Source/straight_study.py"
-      },
-      {
-        "rel": "latest/FEA/Source/study.py",
-        "size": 3183,
-        "url": "models/modular-drawer/latest/FEA/Source/study.py"
-      },
-      {
-        "rel": "latest/FEA/Source/tipping.py",
-        "size": 1238,
-        "url": "models/modular-drawer/latest/FEA/Source/tipping.py"
-      },
-      {
-        "rel": "latest/FEA/drawer-closed.png",
-        "size": 346195,
-        "url": "models/modular-drawer/latest/FEA/drawer-closed.png"
-      },
-      {
-        "rel": "latest/FEA/drawer-open60.png",
-        "size": 341869,
-        "url": "models/modular-drawer/latest/FEA/drawer-open60.png"
-      },
-      {
-        "rel": "latest/FEA/frame-before.png",
-        "size": 268922,
-        "url": "models/modular-drawer/latest/FEA/frame-before.png"
-      },
-      {
-        "rel": "latest/FEA/frame-revised.png",
-        "size": 266878,
-        "url": "models/modular-drawer/latest/FEA/frame-revised.png"
-      },
-      {
-        "rel": "latest/FEA/keeper-axial.png",
-        "size": 156544,
-        "url": "models/modular-drawer/latest/FEA/keeper-axial.png"
-      },
-      {
-        "rel": "latest/FEA/keeper-comparison.json",
-        "size": 8677,
-        "url": "models/modular-drawer/latest/FEA/keeper-comparison.json"
-      },
-      {
-        "rel": "latest/FEA/keeper-loose.png",
-        "size": 163316,
-        "url": "models/modular-drawer/latest/FEA/keeper-loose.png"
-      },
-      {
-        "rel": "latest/FEA/key-spread.png",
-        "size": 259329,
-        "url": "models/modular-drawer/latest/FEA/key-spread.png"
-      },
-      {
-        "rel": "latest/FEA/key-vertical.png",
-        "size": 203583,
-        "url": "models/modular-drawer/latest/FEA/key-vertical.png"
-      },
-      {
-        "rel": "latest/FEA/new-axial-2.87.png",
-        "size": 140832,
-        "url": "models/modular-drawer/latest/FEA/new-axial-2.87.png"
-      },
-      {
-        "rel": "latest/FEA/new-press.png",
-        "size": 84095,
-        "url": "models/modular-drawer/latest/FEA/new-press.png"
-      },
-      {
-        "rel": "latest/FEA/paddle-stop.png",
-        "size": 140144,
-        "url": "models/modular-drawer/latest/FEA/paddle-stop.png"
-      },
-      {
-        "rel": "latest/FEA/rail-open.png",
-        "size": 115624,
-        "url": "models/modular-drawer/latest/FEA/rail-open.png"
-      },
-      {
-        "rel": "latest/FEA/rear-after.png",
-        "size": 233959,
-        "url": "models/modular-drawer/latest/FEA/rear-after.png"
-      },
-      {
-        "rel": "latest/FEA/results.json",
-        "size": 33466,
-        "url": "models/modular-drawer/latest/FEA/results.json"
-      },
-      {
-        "rel": "latest/FEA/review.inc",
-        "size": 13440,
-        "url": "models/modular-drawer/latest/FEA/review.inc"
-      },
-      {
-        "rel": "latest/FEA/straight-axial-2.87.png",
-        "size": 168779,
-        "url": "models/modular-drawer/latest/FEA/straight-axial-2.87.png"
-      },
-      {
-        "rel": "latest/FEA/straight-results.json",
-        "size": 2608,
-        "url": "models/modular-drawer/latest/FEA/straight-results.json"
-      },
-      {
-        "rel": "latest/Print/Hello_Kitty_Drawer_P1S_PETG_UNSLICED.3mf",
-        "size": 256099,
-        "url": "models/modular-drawer/latest/Print/Hello_Kitty_Drawer_P1S_PETG_UNSLICED.3mf"
-      },
-      {
-        "rel": "latest/Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf",
-        "size": 936140,
-        "url": "models/modular-drawer/latest/Print/Top_Drop_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf"
-      },
-      {
-        "rel": "latest/QA/Hello_Kitty_Drawer_P1S_PETG_UNSLICED.json",
-        "size": 800,
-        "url": "models/modular-drawer/latest/QA/Hello_Kitty_Drawer_P1S_PETG_UNSLICED.json"
-      },
-      {
-        "rel": "latest/QA/hello-kitty-front.png",
-        "size": 116462,
-        "url": "models/modular-drawer/latest/QA/hello-kitty-front.png"
-      },
-      {
-        "rel": "latest/QA/hello-kitty-rail-fit.json",
-        "size": 5539,
-        "url": "models/modular-drawer/latest/QA/hello-kitty-rail-fit.json"
-      },
-      {
-        "rel": "latest/QA/keeper-review.json",
-        "size": 2618,
-        "url": "models/modular-drawer/latest/QA/keeper-review.json"
-      },
-      {
-        "rel": "latest/QA/rear-cleanup-comparison.json",
-        "size": 4928,
-        "url": "models/modular-drawer/latest/QA/rear-cleanup-comparison.json"
-      },
-      {
-        "rel": "latest/QA/slot-fit.json",
-        "size": 10693,
-        "url": "models/modular-drawer/latest/QA/slot-fit.json"
-      },
-      {
-        "rel": "latest/QA/straight-keeper.json",
-        "size": 1801,
-        "url": "models/modular-drawer/latest/QA/straight-keeper.json"
+        "rel": "latest/Integrated-Tenon/STEP/03_Rear_Integrated_Tenons.step",
+        "size": 185602,
+        "url": "models/modular-drawer/latest/Integrated-Tenon/STEP/03_Rear_Integrated_Tenons.step"
       },
       {
         "rel": "latest/README_CN.md",
-        "size": 1359,
+        "size": 821,
         "url": "models/modular-drawer/latest/README_CN.md"
       },
       {
-        "rel": "latest/SHA256SUMS",
-        "size": 11969,
-        "url": "models/modular-drawer/latest/SHA256SUMS"
-      },
-      {
-        "rel": "latest/STEP/00_Closed_Assembly.step",
-        "size": 5008210,
-        "url": "models/modular-drawer/latest/STEP/00_Closed_Assembly.step"
-      },
-      {
-        "rel": "latest/STEP/00_Slot_Frame_Assembly.step",
-        "size": 1781672,
-        "url": "models/modular-drawer/latest/STEP/00_Slot_Frame_Assembly.step"
-      },
-      {
-        "rel": "latest/STEP/00_Two_Bay_Slot_Frame.step",
-        "size": 3171882,
-        "url": "models/modular-drawer/latest/STEP/00_Two_Bay_Slot_Frame.step"
-      },
-      {
-        "rel": "latest/STEP/01_Universal_Side_Panel.step",
-        "size": 396218,
-        "url": "models/modular-drawer/latest/STEP/01_Universal_Side_Panel.step"
-      },
-      {
-        "rel": "latest/STEP/02_Front_Beam.step",
-        "size": 66739,
-        "url": "models/modular-drawer/latest/STEP/02_Front_Beam.step"
-      },
-      {
-        "rel": "latest/STEP/03_Rear_Board.step",
-        "size": 166717,
-        "url": "models/modular-drawer/latest/STEP/03_Rear_Board.step"
-      },
-      {
-        "rel": "latest/STEP/04_Drawer_Stop_Paddle.step",
-        "size": 173066,
-        "url": "models/modular-drawer/latest/STEP/04_Drawer_Stop_Paddle.step"
-      },
-      {
-        "rel": "latest/STEP/05_Dovetail_Slide_Key.step",
-        "size": 39261,
-        "url": "models/modular-drawer/latest/STEP/05_Dovetail_Slide_Key.step"
-      },
-      {
-        "rel": "latest/STEP/06_Transverse_Keeper.step",
-        "size": 17063,
-        "url": "models/modular-drawer/latest/STEP/06_Transverse_Keeper.step"
-      },
-      {
-        "rel": "latest/STEP/07_Right_Bay_Expansion.step",
-        "size": 1367078,
-        "url": "models/modular-drawer/latest/STEP/07_Right_Bay_Expansion.step"
-      },
-      {
-        "rel": "latest/STEP/08_Hello_Kitty_Drawer.step",
-        "size": 3184775,
-        "url": "models/modular-drawer/latest/STEP/08_Hello_Kitty_Drawer.step"
-      },
-      {
-        "rel": "latest/STEP/09_Upper_Rear_Fit_Coupon.step",
-        "size": 122542,
-        "url": "models/modular-drawer/latest/STEP/09_Upper_Rear_Fit_Coupon.step"
-      },
-      {
-        "rel": "latest/STEP/10_Front_Lower_Fit_Coupon.step",
-        "size": 120733,
-        "url": "models/modular-drawer/latest/STEP/10_Front_Lower_Fit_Coupon.step"
-      },
-      {
-        "rel": "latest/Source/27_Hello_Kitty_Low_Side_Drawer.json",
-        "size": 1294,
-        "url": "models/modular-drawer/latest/Source/27_Hello_Kitty_Low_Side_Drawer.json"
-      },
-      {
-        "rel": "latest/Source/build_hello_kitty_3mf.py",
-        "size": 9182,
-        "url": "models/modular-drawer/latest/Source/build_hello_kitty_3mf.py"
-      },
-      {
-        "rel": "latest/Source/build_hello_kitty_drawer.py",
-        "size": 9543,
-        "url": "models/modular-drawer/latest/Source/build_hello_kitty_drawer.py"
-      },
-      {
-        "rel": "latest/Source/build_slot_frame.py",
-        "size": 13344,
-        "url": "models/modular-drawer/latest/Source/build_slot_frame.py"
-      },
-      {
-        "rel": "latest/Source/build_slot_review.py",
-        "size": 2818,
-        "url": "models/modular-drawer/latest/Source/build_slot_review.py"
-      },
-      {
-        "rel": "latest/Source/check_hello_kitty_rail.py",
-        "size": 1829,
-        "url": "models/modular-drawer/latest/Source/check_hello_kitty_rail.py"
-      },
-      {
-        "rel": "latest/Source/check_hello_kitty_views.py",
-        "size": 1227,
-        "url": "models/modular-drawer/latest/Source/check_hello_kitty_views.py"
-      },
-      {
-        "rel": "latest/Source/draw_hello_kitty_front.py",
-        "size": 1135,
-        "url": "models/modular-drawer/latest/Source/draw_hello_kitty_front.py"
-      },
-      {
-        "rel": "latest/Source/merge_review.py",
-        "size": 1898,
-        "url": "models/modular-drawer/latest/Source/merge_review.py"
-      },
-      {
-        "rel": "latest/Source/mz-viewer-runtime.json",
-        "size": 629,
-        "url": "models/modular-drawer/latest/Source/mz-viewer-runtime.json"
-      },
-      {
-        "rel": "latest/Source/mz-viewer.runtime.js",
-        "size": 1680353,
-        "url": "models/modular-drawer/latest/Source/mz-viewer.runtime.js"
-      },
-      {
-        "rel": "latest/Source/report_geometry.py",
-        "size": 6497,
-        "url": "models/modular-drawer/latest/Source/report_geometry.py"
-      },
-      {
-        "rel": "latest/Source/slot-template.html",
-        "size": 19438,
-        "url": "models/modular-drawer/latest/Source/slot-template.html"
-      },
-      {
-        "rel": "latest/Source/step_units.py",
-        "size": 777,
-        "url": "models/modular-drawer/latest/Source/step_units.py"
-      },
-      {
-        "rel": "latest/Source/verify_hello_kitty_3mf.py",
-        "size": 1388,
-        "url": "models/modular-drawer/latest/Source/verify_hello_kitty_3mf.py"
-      },
-      {
-        "rel": "latest/Source/verify_keeper.py",
-        "size": 2413,
-        "url": "models/modular-drawer/latest/Source/verify_keeper.py"
-      },
-      {
-        "rel": "latest/Source/verify_slot_review.cjs",
-        "size": 5466,
-        "url": "models/modular-drawer/latest/Source/verify_slot_review.cjs"
-      },
-      {
-        "rel": "latest/Source/verify_straight.py",
-        "size": 1345,
-        "url": "models/modular-drawer/latest/Source/verify_straight.py"
-      },
-      {
-        "rel": "latest/Source/复现.md",
-        "size": 1621,
-        "url": "models/modular-drawer/latest/Source/复现.md"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/QA/fit.json",
-        "size": 6449,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/QA/fit.json"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/QA/print-layout.json",
-        "size": 3989,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/QA/print-layout.json"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/QA/review-data.json.gz",
-        "size": 2430447,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/QA/review-data.json.gz"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/SHA256SUMS",
-        "size": 1949,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/SHA256SUMS"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/00_Top_Drop_Closed_Assembly.step",
-        "size": 5007187,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/00_Top_Drop_Closed_Assembly.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/00_Top_Drop_Frame.step",
-        "size": 1781040,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/00_Top_Drop_Frame.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/00_Top_Drop_Two_Bay_Frame.step",
-        "size": 3188636,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/00_Top_Drop_Two_Bay_Frame.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/01_Universal_Side_Panel.step",
-        "size": 378189,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/01_Universal_Side_Panel.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/02_Front_Beam.step",
-        "size": 55698,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/02_Front_Beam.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/03_Rear_Board.step",
-        "size": 143918,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/03_Rear_Board.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/04_Original_Drawer_Paddle.step",
-        "size": 173066,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/04_Original_Drawer_Paddle.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/05_Top_Drop_Key.step",
-        "size": 67406,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/05_Top_Drop_Key.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/09_Rear_Upper_Coupon.step",
-        "size": 125852,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/09_Rear_Upper_Coupon.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/10_Front_Lower_Coupon.step",
-        "size": 127191,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/10_Front_Lower_Coupon.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/STEP/11_Rear_Lower_Coupon.step",
-        "size": 125105,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/STEP/11_Rear_Lower_Coupon.step"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/build_top_drop.py",
-        "size": 8631,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/build_top_drop.py"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/build_top_drop_3mf.py",
-        "size": 9780,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/build_top_drop_3mf.py"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/build_top_review.py",
-        "size": 4895,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/build_top_review.py"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/review.inc",
-        "size": 1351,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/review.inc"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/step_units.py",
-        "size": 777,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/step_units.py"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/verify_top_drop_3mf.py",
-        "size": 1631,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/verify_top_drop_3mf.py"
-      },
-      {
-        "rel": "latest/Top-Drop-Review/Source/复现.md",
-        "size": 1614,
-        "url": "models/modular-drawer/latest/Top-Drop-Review/Source/复现.md"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Print/Upper_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf",
-        "size": 644960,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Print/Upper_Single_Bay_Frame_P1S_PETG_UNSLICED.3mf"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/QA/review-data.json.gz",
-        "size": 2436007,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/QA/review-data.json.gz"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/QA/slot-fit.json",
-        "size": 10464,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/QA/slot-fit.json"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/QA/stack-and-parts.json",
-        "size": 6805,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/QA/stack-and-parts.json"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/QA/upper-print-layout.json",
-        "size": 5186,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/QA/upper-print-layout.json"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/SHA256SUMS",
-        "size": 2472,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/SHA256SUMS"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/00_Closed_Assembly.step",
-        "size": 5031529,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/00_Closed_Assembly.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/00_Slot_Frame_Assembly.step",
-        "size": 1803845,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/00_Slot_Frame_Assembly.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/00_Two_Bay_Slot_Frame.step",
-        "size": 3205041,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/00_Two_Bay_Slot_Frame.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/01_Universal_Side_Panel.step",
-        "size": 406780,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/01_Universal_Side_Panel.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/02_Front_Beam.step",
-        "size": 66667,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/02_Front_Beam.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/03_Rear_Board.step",
-        "size": 166561,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/03_Rear_Board.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/04_Drawer_Stop_Paddle.step",
-        "size": 173066,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/04_Drawer_Stop_Paddle.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/05_Dovetail_Slide_Key.step",
-        "size": 39262,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/05_Dovetail_Slide_Key.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/06_Transverse_Keeper.step",
-        "size": 17070,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/06_Transverse_Keeper.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/07_Right_Bay_Expansion.step",
-        "size": 1378063,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/07_Right_Bay_Expansion.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/08_Hello_Kitty_Drawer.step",
-        "size": 3184775,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/08_Hello_Kitty_Drawer.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/09_Upper_Rear_Fit_Coupon.step",
-        "size": 122519,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/09_Upper_Rear_Fit_Coupon.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/STEP/10_Front_Lower_Fit_Coupon.step",
-        "size": 120746,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/STEP/10_Front_Lower_Fit_Coupon.step"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/build_slot_frame.py",
-        "size": 13574,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/build_slot_frame.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/build_slot_review.py",
-        "size": 8645,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/build_slot_review.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/build_upper_frame_3mf.py",
-        "size": 9640,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/build_upper_frame_3mf.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/report_geometry.py",
-        "size": 6497,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/report_geometry.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/step_units.py",
-        "size": 777,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/step_units.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/verify_stack.py",
-        "size": 2230,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/verify_stack.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/verify_upper_frame_3mf.py",
-        "size": 1396,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/verify_upper_frame_3mf.py"
-      },
-      {
-        "rel": "latest/Upper-Single-Bay/Source/复现.md",
-        "size": 1110,
-        "url": "models/modular-drawer/latest/Upper-Single-Bay/Source/复现.md"
-      },
-      {
         "rel": "latest/index.html",
-        "size": 7047967,
+        "size": 6527970,
         "url": "models/modular-drawer/latest/index.html"
       }
     ],
-    "bytes": 61255741,
+    "bytes": 15665182,
     "html": [
       {
         "rel": "models/modular-drawer/latest/index.html",
-        "size": 7047967,
+        "size": 6527970,
         "title": "通用模块化抽屉｜项目导览"
       }
     ]

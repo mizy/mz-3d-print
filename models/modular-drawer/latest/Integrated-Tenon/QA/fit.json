@@ -1,0 +1,187 @@
+{
+  "no_independent_joiners": true,
+  "parts_single_double": [
+    6,
+    11
+  ],
+  "closed_overlap_mm3": 0.0,
+  "whole_beam_vertical_paths_with_drawer_removed": {
+    "front": {
+      "step_mm": 0.25,
+      "extra_near_entry_mm": [
+        0.05,
+        0.1,
+        0.48
+      ],
+      "samples": 421,
+      "max_overlap_mm3": 0.0,
+      "downward_witness_mm3": 2.001061,
+      "horizontal_contact_witnesses_mm3": [
+        66.172237,
+        9.684445,
+        9.684445
+      ]
+    },
+    "rear": {
+      "step_mm": 0.25,
+      "extra_near_entry_mm": [
+        0.05,
+        0.1,
+        0.48
+      ],
+      "samples": 421,
+      "max_overlap_mm3": 0.0,
+      "downward_witness_mm3": 8.528122,
+      "horizontal_contact_witnesses_mm3": [
+        339.934165,
+        19.368891,
+        19.368891
+      ]
+    }
+  },
+  "protected_original_slide_surface_difference_mm3": 0.0,
+  "two_bay_overlap_mm3": 0.0,
+  "front_middle_bay_separation_mm": 10.3,
+  "rear_middle_bay_separation_mm": 3.0,
+  "drawer_straight_draw_samples_mm_and_overlap_mm3": [
+    [
+      0,
+      0.0
+    ],
+    [
+      5,
+      0.0
+    ],
+    [
+      10,
+      0.0
+    ],
+    [
+      20,
+      0.0
+    ],
+    [
+      40,
+      0.0
+    ],
+    [
+      60,
+      0.0
+    ],
+    [
+      85,
+      0.0
+    ],
+    [
+      100,
+      0.0
+    ]
+  ],
+  "readback": {
+    "01_Universal_Side_Sockets.step": {
+      "solids": 1,
+      "bounds_mm": [
+        11.65,
+        28.95,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "8dd518bc2985e0cf05eeb6f3e347cbc88da3a79ed4ee7faf022d2cb0f1a11338"
+    },
+    "02_Front_Integrated_Tenons.step": {
+      "solids": 1,
+      "bounds_mm": [
+        25.45,
+        169.85,
+        5.0,
+        18.5,
+        0.0,
+        9.8
+      ],
+      "sha256": "19c897191c23285254d8ac2b5d896c521af82d0a58e1c4abc45a834c910a928f"
+    },
+    "03_Rear_Integrated_Tenons.step": {
+      "solids": 1,
+      "bounds_mm": [
+        21.8,
+        173.5,
+        232.7,
+        245.0,
+        0.0,
+        100.0
+      ],
+      "sha256": "3849bfc895f6fc9964135ccf26bd66146b4f5a451c8f188dbb6467c276a89fac"
+    },
+    "04_Original_Drawer_Paddle.step": {
+      "solids": 1,
+      "bounds_mm": [
+        20.54,
+        35.2,
+        123.499206,
+        126.500794,
+        94.418338,
+        99.33
+      ],
+      "sha256": "a84b2cfa5f4ca34240a3249cdba15a68ce479fc3b46ae0ec9affb5e8c24ba88f"
+    },
+    "00_Integrated_Tenon_Frame.step": {
+      "solids": 6,
+      "bounds_mm": [
+        11.65,
+        183.65,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "9d2e9ee3cde79b4b4ce633a6d4ae9e521dbbcd8b51f6b13dee5d0e75a63504b5"
+    },
+    "00_Integrated_Tenon_Two_Bay_Frame.step": {
+      "solids": 11,
+      "bounds_mm": [
+        11.65,
+        338.35,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "ae5963cdb181a8bfd82e849718601d6265d452dbeeac6466f0e3c318e8af3d64"
+    },
+    "00_Integrated_Tenon_Closed.step": {
+      "solids": 7,
+      "bounds_mm": [
+        11.65,
+        183.65,
+        5.0,
+        245.0,
+        -0.0,
+        102.7
+      ],
+      "sha256": "3eb6f7931624cd7bd6f74ac88796477e8ba69c08b866edb216e424b2f48f767c"
+    },
+    "09_Rear_Upper_Assembly_Coupon.step": {
+      "solids": 2,
+      "bounds_mm": [
+        19.9,
+        31.0,
+        237.2,
+        245.0,
+        90.2,
+        100.0
+      ],
+      "sha256": "363490a8172e6019790adeb68ba4436ac68d81e1639d43bc1c5449f5a26afb59"
+    }
+  },
+  "dimensions": {
+    "socket_normal_side_clearance_mm": 0.12,
+    "tenon_height_mm": 7.6,
+    "lead_height_mm": 0.48,
+    "draw_plane_z_mm": 10.0,
+    "bay_pitch_mm": 154.7
+  },
+  "readback_closed_pairwise_overlap_mm3": 0,
+  "stacked_on_previous_single_bay_top_drop_overlap_mm3": 0.0
+}
