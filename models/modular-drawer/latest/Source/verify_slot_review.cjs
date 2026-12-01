@@ -11,7 +11,8 @@ try{
  await p.route(/^https?:\/\//,r=>r.abort());
  await p.goto(url);
  const d=JSON.parse(await p.locator('#cad-data').textContent());
- const modelKeys=Object.keys(expected);
+ const counts=expected;
+ const modelKeys=Object.keys(counts);
  assert.deepEqual(Object.keys(d.parts),modelKeys);
  const hashes=[...Object.values(d.parts),...Object.values(d.print??{})];
  assert.equal(await p.locator('#filelist a').count(),hashes.length);
@@ -32,7 +33,7 @@ try{
  for(const id of modelKeys){
   await p.locator('#part').selectOption(id);
   await p.waitForFunction(h=>document.querySelector('#view-file a')?.getAttribute('href')===h,d.parts[id].href);
-  await visible(expected[id]);
+  await visible(counts[id]);
  }
  await p.locator('#part').selectOption('rear');
  await p.waitForFunction(h=>document.querySelector('#view-file a')?.getAttribute('href')===h,d.parts.rear.href);await visible(1);
@@ -50,9 +51,10 @@ try{
  for(const b of await p.locator('button[data-show]').all()){
   const id=await b.getAttribute('data-show');await b.click();
   await p.waitForFunction(h=>document.querySelector('#view-file a')?.getAttribute('href')===h,d.parts[id].href);
-  await visible(expected[id]);
+  await visible(counts[id]);
  }
- assert.doesNotMatch(await p.locator('main').innerText(),/Kitty|库洛米|小样|试验记录|WebGPU|mz-3d-viewer/);
+ assert.doesNotMatch(await p.locator('main').innerText(),/试验记录|WebGPU|mz-3d-viewer/);
+ assert.equal(await p.locator('#styles').count(),0);
  let viewCount=0;
  const axes={side:[1,2],side_top:[1,0],front:[0,2],rear_end:[0,2],top:[0,1]};
  assert.equal(d.panels.length,4);
@@ -70,5 +72,5 @@ try{
  const fallback=await browser.newPage();
  await fallback.addInitScript(()=>Object.defineProperty(navigator,'gpu',{configurable:true,value:undefined}));
  await fallback.goto(url);assert.equal(await fallback.locator('#sheets .sheet').count(),4);
- console.log('PASS 6 general frame models, default frame assembly, 14 equal-scale STEP views, exact downloads, offline WebGPU and fallback, hover/select/context menu, NavCube and mobile.');
+ console.log('PASS',modelKeys.length,'models,',viewCount,'equal-scale STEP projections, exact downloads, offline WebGPU/fallback, hover/select/context menu, NavCube and mobile.');
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

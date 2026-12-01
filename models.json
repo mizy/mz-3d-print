@@ -1542,15 +1542,15 @@
       },
       {
         "rel": "index.html",
-        "size": 23435521,
+        "size": 23589793,
         "url": "models/filament-spool/index.html"
       }
     ],
-    "bytes": 48935834,
+    "bytes": 49090106,
     "html": [
       {
         "rel": "models/filament-spool/index.html",
-        "size": 23435521,
+        "size": 23589793,
         "title": "模块化料盘｜项目导览"
       }
     ]
@@ -2719,7 +2719,7 @@
     "files": [
       {
         "rel": "README.md",
-        "size": 444,
+        "size": 797,
         "url": "models/modular-drawer/README.md"
       },
       {
@@ -2754,20 +2754,20 @@
       },
       {
         "rel": "latest/README_CN.md",
-        "size": 821,
+        "size": 823,
         "url": "models/modular-drawer/latest/README_CN.md"
       },
       {
         "rel": "latest/index.html",
-        "size": 6527970,
+        "size": 6682233,
         "url": "models/modular-drawer/latest/index.html"
       }
     ],
-    "bytes": 15665182,
+    "bytes": 15819800,
     "html": [
       {
         "rel": "models/modular-drawer/latest/index.html",
-        "size": 6527970,
+        "size": 6682233,
         "title": "通用模块化抽屉｜项目导览"
       }
     ]

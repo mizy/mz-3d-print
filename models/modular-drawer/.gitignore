@@ -1,3 +1,10 @@
 # Python regeneration cache is not a CAD source file.
 __pycache__/
 *.pyc
+
+# 用户只在本机使用的装饰款与打印工程
+/latest/Styles/*/
+!/latest/Styles/Hello-Kitty/
+/latest/Styles/styles-data.json
+/latest/Print/
+/History/Archived/*-Original-Prototype/

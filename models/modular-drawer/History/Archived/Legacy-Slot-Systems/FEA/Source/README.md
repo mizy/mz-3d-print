@@ -5,7 +5,7 @@
 F="$HOME/projects/cad-surface-mesher"
 export PYTHONPATH="$F/.agents/skills/structural-solver/scripts"
 export DRAWER_FEA_OUT="$(mktemp -d)"
-# 当前脚本位于 latest/FEA/Source；默认读取 latest/STEP，可用 DRAWER_STEP_DIR 指定其他 STEP。
+# 历史脚本位于 Legacy-Slot-Systems/FEA/Source；默认读取同一归档下的 STEP，可用 DRAWER_STEP_DIR 指定其他 STEP。
 "$F/.venv/bin/python" run.py key .36 --fields
 "$F/.venv/bin/python" run.py keeper .24 --fields
 "$F/.venv/bin/python" run.py panel 2.4 --fields

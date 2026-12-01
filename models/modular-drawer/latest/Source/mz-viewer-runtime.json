@@ -1,15 +1,15 @@
 {
   "library": "@mizy/mz-3d-viewer",
-  "version": "1.0.0",
-  "revision": "57c845d162ae5bc6bcd5f5ff925dde688c30ce9a",
-  "integrity": "sha512-ief5E8x+Yxfx8ZVbBlRRKDKPr5xEwdnwW7fi9sisLdJHn+hcrX4UV673ENfxK4cVEgkvcWmrujW+7UFpSnG9Mg==",
+  "version": "1.2.1",
+  "revision": "32f963325f6a6a9f0884ec0a93b7f0b3cc1d51a0",
+  "integrity": "sha512-XP1vdUXnidmu7w+D/rWe3/p30REOtMRjHBn9lOQ+t/oYdB/ATP0vnL62nCPjT7svpcfjF5EKYohibApMph729g==",
   "registry": "https://npm.pkg.github.com",
   "renderer": "WebGPU",
   "three": "0.187.0",
   "esbuild": "0.28.2",
-  "byteLength": 1680353,
-  "sha256": "2f3b3e6e82c5040500f0dead7c86c96609cf2dd5aefee74d51c0bdef53922934",
+  "byteLength": 1834279,
+  "sha256": "d2166a2b5f60935c82e9b01bb4715fde98ab754852f3c5c51691d91877311d5f",
   "offline": true,
-  "uiSources": "matching release commit: native NavCube and context menu; drawer adapter assembly caption updated",
+  "uiSources": "NavCube, context menu and canvas selection from the package revision",
   "meshSource": "current signed STEP mesh"
 }

@@ -17,6 +17,7 @@ try{
  assert.equal(await p.locator('#sheets svg').count(),3);
  const scene=p.locator('#scene');await p.waitForFunction(()=>document.querySelector('#scene').dataset.visibleParts==='1',null,{timeout:60000});
  assert.equal(await scene.getAttribute('data-renderer'),'webgpu');
+ await p.waitForFunction(()=>document.querySelector('#scene').dataset.displayMode==='edges'&&Number(document.querySelector('#scene').dataset.edgeMeshes)>0);
  assert(await p.locator('#navCube .cube-region').count()>10);
  for(const [id,m] of Object.entries(d.parts)){
   await p.locator('#part').selectOption(id);

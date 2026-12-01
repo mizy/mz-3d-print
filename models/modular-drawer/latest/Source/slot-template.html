@@ -134,7 +134,7 @@ for(const p of CAD.panels){
  const c=el('div','callouts');for(const [i,a] of p.anchor.entries()){const d=el('div','callout');d.append(el('span','dot',i+1),el('strong',null,a.name),el('div',null,a.text));c.append(d)}
  s.append(c);$('sheets').append(s);
 }
-$('hidden').onchange=()=>$('sheets').classList.toggle('hide-hidden',!$('hidden').checked);
+$('hidden').onchange=()=>{$('sheets').classList.toggle('hide-hidden',!$('hidden').checked);};
 for(const b of document.querySelectorAll('[data-show]'))b.onclick=()=>{const s=$('part');if(s.disabled)return;s.value=b.dataset.show;s.dispatchEvent(new Event('change'));$('review3d').scrollIntoView({block:'start'});};
 for(const p of Object.values(CAD.parts)){const li=el('li'),a=el('a',null,p.title+'：'+p.name);a.href=p.href||'STEP/'+p.name;li.append(a);$('filelist').append(li);}
 for(const p of Object.values(CAD.print||{})){const li=el('li'),a=el('a',null,p.title);a.href=p.href;li.append(a);$('filelist').prepend(li)}
