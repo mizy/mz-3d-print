@@ -55,6 +55,15 @@ updated, count = re.subn(worker_call, "new Worker(mzEdgeWorkerUrl())", text)
 assert count == 1, "unexpected SDK edge worker call"
 entry.write_text(updated)
 PREPARE
+# Expose the existing internal face binding to our pre-tessellated offline data.
+# This uses the same WeakMap as the released stage, not a second copy of it.
+python3 - <<'EXPORT'
+from pathlib import Path
+p = Path("node_modules/@mizy/mz-3d-viewer/dist-lib/index.js")
+s = p.read_text()
+assert s.count("function bindCadPart(geometry, part)") == 1
+p.write_text(s + "\nexport { bindCadPart };\n")
+EXPORT
 "$esbuild" review-viewer.mjs --bundle --minify --format=iife --target=chrome113 \
   --define:import.meta.url=mzReviewBaseUrl --banner:js='const mzReviewBaseUrl = document.baseURI;' \
   --inject:./inline-worker.mjs --alias:@viewer-ui="$work/src" --outfile="$out/mz-viewer.runtime.js"

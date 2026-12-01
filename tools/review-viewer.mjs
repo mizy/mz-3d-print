@@ -1,4 +1,4 @@
-import { createModelViewer } from '@mizy/mz-3d-viewer';
+import { bindCadPart, createModelViewer } from '@mizy/mz-3d-viewer';
 import { Group, BufferGeometry, BufferAttribute, Color, Mesh, MeshStandardMaterial, DoubleSide, SRGBColorSpace } from 'three/webgpu';
 // These UI controls are from the same source revision as the published SDK.
 import { createNavCube } from '@viewer-ui/ui/navCube';
@@ -23,7 +23,8 @@ function makeMesh(model) {
     }
     const geometry = new BufferGeometry();
     geometry.setAttribute('position',new BufferAttribute(vertices,3));
-    geometry.setIndex(new BufferAttribute(new Uint32Array(decode(mesh.i)),1));
+    const index = new Uint32Array(decode(mesh.i));
+    geometry.setIndex(new BufferAttribute(index,1));
     if (mesh.rgb) {
       const rgb = new Uint8Array(decode(mesh.rgb));
       if (rgb.length !== vertices.length) throw new Error('预览顶点和颜色数不一致');
@@ -37,6 +38,16 @@ function makeMesh(model) {
       roughness:.79,metalness:0,flatShading:true,side:DoubleSide
     }));
     part.name = (kinds[mesh.kind]??'部件')+' '+(root.children.length+1);
+    if (mesh.faces) {
+      const faceRanges = new Uint32Array(decode(mesh.faces));
+      const position = geometry.getAttribute('position').array;
+      if (faceRanges.length < 2 || faceRanges.length % 2 ||
+          faceRanges[0] !== 0 || (faceRanges.at(-1)+1)*3 !== index.length ||
+          faceRanges.some((x,i) => i%2 ? x < faceRanges[i-1] : i>0 && x !== faceRanges[i-1]+1)) {
+        throw new Error('CAD 面范围与预览三角面不一致');
+      }
+      bindCadPart(geometry,{name:part.name,position,index,faceRanges});
+    }
     root.add(part);
   }
   return root;

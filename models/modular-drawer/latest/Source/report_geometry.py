@@ -2,8 +2,10 @@
 """Build a self-contained Chinese review HTML from released analytic STEP sources.
 Use Python with FreeCAD/Part/TechDraw importable. No STEP is generated/changed here.
 """
-import argparse, array, base64, hashlib,json,math,re,sys
+import argparse, hashlib,json,math,re,sys
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "tools"))
+from review_face_mesh import encode_solid
 import FreeCAD as A
 import Part,TechDraw as T
 V=A.Vector
@@ -103,34 +105,21 @@ def views(q,order,include_tangent=False):
    visible_full_circles=[[round(x-x0,5),round(y-y0,5),rad] for x,y,rad in circles],
    layers=[[[[round(x-x0,5),round(y-y0,5)] for x,y in edge] for edge in layer] for layer in layers]))
  return r
-def bytes64(seq):
- if sys.byteorder!='little': seq.byteswap()
- return base64.b64encode(seq.tobytes()).decode('ascii')
-def relief_color_preview(s,front_y,palette):
- vertices,triangles,colors=[],[],[]
- for f in s.Faces:
-  y=f.CenterOfMass.y
-  color=(129,165,178) if y>=front_y-1e-7 else (201,218,225)
-  if isinstance(f.Surface,Part.Plane) and y<front_y and f.optimalBoundingBox(False,False).YLength<1e-5:
-   for height,rgb in palette.items():
-    if abs(y-(front_y-height))<1e-5:color=rgb
-  vs,ts=f.tessellate(.06 if y<front_y else .18)
-  count=len(vertices);vertices.extend(vs);colors.extend(color*len(vs))
-  triangles.extend(tuple(count+i for i in tr) for tr in ts)
- return vertices,triangles,colors
-
 def meshes(q,bb,deflection,relief=None):
- # Signed int16 at 0.02 mm around scene center. All meshes are visualization only.
+ # Signed int16 positions; face ranges encode original CAD boundaries.
  center=[(bb[i]+bb[i+1])/2 for i in (0,2,4)];unit=.02
  packets=[]
- for s in q.Solids:
-  colors=None
-  if relief and kind(bbox(s))=="drawer":vs,ts,colors=relief_color_preview(s,*relief)
-  else:vs,ts=s.tessellate(deflection)
-  if not vs or not ts:raise ValueError('Empty STEP tessellation')
-  pv=array.array('h',(round((x-o)/unit) for p in vs for x,o in zip((p.x,p.y,p.z),center)))
-  ix=array.array('I',(int(i) for t in ts for i in t))
-  packet=dict(v=bytes64(pv),i=bytes64(ix),n=len(ts),kind=kind(bbox(s)))
-  if colors:packet['rgb']=base64.b64encode(bytes(colors)).decode('ascii')
-  packets.append(packet)
+ for solid in q.Solids:
+  category=kind(bbox(solid))
+  face_style=None
+  if relief and category=="drawer":
+   front_y,palette=relief
+   def face_style(face):
+    y=face.CenterOfMass.y
+    color=(129,165,178) if y>=front_y-1e-7 else (201,218,225)
+    if isinstance(face.Surface,Part.Plane) and y<front_y and face.optimalBoundingBox(False,False).YLength<1e-5:
+     for height,rgb in palette.items():
+      if abs(y-(front_y-height))<1e-5:color=rgb
+    return (.06 if y<front_y else .18),color
+  packets.append(encode_solid(solid,center,unit,deflection,category,face_style))
  return dict(meshes=packets,quantum=unit,center=center,deflection=deflection)
