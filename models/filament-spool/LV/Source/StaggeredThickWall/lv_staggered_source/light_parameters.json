@@ -57,6 +57,9 @@
     "narrow_inner_wall": 4.0,
     "outer_wall": 4.0,
     "thick_top": 19.5,
-    "taper_top": 22.5
+    "taper_top": 22.5,
+    "ribs_enabled": true,
+    "rib_width": 1.2,
+    "rib_overlap": 0.5
   }
 }

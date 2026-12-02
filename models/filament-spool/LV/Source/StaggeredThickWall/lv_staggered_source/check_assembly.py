@@ -8,6 +8,7 @@ new={part:cq.Shape.importBrep(str(O/(part+'_hub.brep'))) for part in ('wide','na
 report={'checks':{},'limits':['Nominal CAD fit only, not physical fit or strength certification.','Actual paper-core inner diameter and refill width not supplied; compatibility cannot be certified.','Insertion sampled at axial offsets and original clocking; elastic latch behavior not simulated.']}
 for part in new:
  s=new[part];ref=old[part];c={'valid':s.isValid(),'solids':len(s.Solids())};assert c['valid'] and c['solids']==1
+ mid=s.intersect(cq.Solid.makeBox(200,200,.2,cq.Vector(-100,-100,9.9)));c['mid_section_solids_z10']=len(mid.Solids());assert c['mid_section_solids_z10']==1
  zone=cq.Solid.makeCylinder(35.8,30,cq.Vector(0,0,29)).fuse(cq.Solid.makeCylinder(44,30,cq.Vector(0,0,37.5 if part=='wide' else 24.3)).cut(cq.Solid.makeCylinder(35.8,60)));a=s.intersect(zone);b=ref.intersect(zone);d=a.cut(b).Volume()+b.cut(a).Volume();assert d<1e-5;c['upper_interface_difference_mm3']=d
  rinner=(h['wide_bore_radius'] if part=='wide' else h['shaft_bore_radius'])+2;router=h[part+'_outer_tube_outer_radius']-2
  probes=[]

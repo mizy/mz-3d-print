@@ -58,7 +58,10 @@
       "narrow_inner_wall": 4.0,
       "outer_wall": 4.0,
       "thick_top": 19.5,
-      "taper_top": 22.5
+      "taper_top": 22.5,
+      "ribs_enabled": true,
+      "rib_width": 1.2,
+      "rib_overlap": 0.5
     }
   },
   "baseline_parameters": {
@@ -171,26 +174,26 @@
     "wide": {
       "valid": true,
       "solids": 1,
-      "faces": 2027,
-      "volume_mm3": 87823.0531854362,
+      "faces": 2167,
+      "volume_mm3": 88805.99819681459,
       "bbox_mm": [
         200.0,
         200.0,
         40.700000100000004
       ],
-      "step_bytes": 9472394
+      "step_bytes": 9715329
     },
     "narrow": {
       "valid": true,
       "solids": 1,
-      "faces": 1946,
-      "volume_mm3": 80784.78220691376,
+      "faces": 2042,
+      "volume_mm3": 82577.32367722271,
       "bbox_mm": [
         200.0,
         200.0,
         34.100000200000004
       ],
-      "step_bytes": 9266924
+      "step_bytes": 9432582
     }
   },
   "limitations": [

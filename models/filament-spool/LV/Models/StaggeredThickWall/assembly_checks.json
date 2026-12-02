@@ -3,6 +3,7 @@
     "wide": {
       "valid": true,
       "solids": 1,
+      "mid_section_solids_z10": 1,
       "upper_interface_difference_mm3": 0.0,
       "window_probes": [
         {
@@ -106,6 +107,7 @@
     "narrow": {
       "valid": true,
       "solids": 1,
+      "mid_section_solids_z10": 1,
       "upper_interface_difference_mm3": 0.0,
       "window_probes": [
         {
@@ -223,9 +225,9 @@
       {
         "axial_offset_mm": 0,
         "twist_deg": 0,
-        "baseline_interference_mm3": 69.98642470166051,
-        "new_interference_mm3": 69.98642470166689,
-        "new_minus_baseline_mm3": 6.3806737671257e-12
+        "baseline_interference_mm3": 69.98642472388474,
+        "new_interference_mm3": 69.98642472389136,
+        "new_minus_baseline_mm3": 6.622258297284134e-12
       },
       {
         "axial_offset_mm": 0,

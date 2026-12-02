@@ -33,11 +33,12 @@
         200.0,
         40.7
       ],
+      "volume_mm3": 90422.08,
       "protected_zone_difference_mm3": {
         "hub_bore_and_upper_interface": 0.0,
         "rolling_surface": 0.0
       },
-      "sha256": "2fdcc04957c21df885249a9a919a952f5b8bf0faa6f38b0fffe19c1c1b28a8c8"
+      "sha256": "294a85b15d250d7786987181139b3c0aff9a569b154e1c27bc7025ea1c0c4996"
     },
     "narrow": {
       "file": "LV_Scale_QuarterParking_narrow.step",
@@ -48,12 +49,12 @@
         200.0,
         34.1
       ],
+      "volume_mm3": 84191.409,
       "protected_zone_difference_mm3": {
         "hub_bore_and_upper_interface": 0.0,
         "rolling_surface": 0.0
       },
-      "sha256": "aaaf182f769215c3597051f43beaf60f42a08cc0047ed7cd5cebcb01c006614b",
-      "step_readback_volume_delta_mm3": 0.017017
+      "sha256": "87e22268314a3712912eae8386343d4092afe22bbad452ac800c191f287d9379"
     }
   },
   "tick_radii_mm": {
