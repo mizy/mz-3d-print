@@ -1,0 +1,24 @@
+{
+  "file": "Snack_Organizer_B_D_P1S_PETG.3mf",
+  "sha256": "f3b218957dbd9570832ee2a1558c27af3901ec583d90ec2d3c4aadb03c95b212",
+  "bambu_studio_cli": "02.09.02.62 --info, exit 0; both beds and exact face counts confirmed",
+  "plates": [
+    [
+      "B signed box",
+      "Shared divider"
+    ],
+    [
+      "D signed box",
+      "Shared divider"
+    ]
+  ],
+  "profile": "P1S 0.4 / Generic PETG / global settings only",
+  "sliced": false,
+  "source_faces": [
+    243016,
+    212,
+    41942,
+    212
+  ],
+  "D_mesh_note": "Filled one enclosed eight-facet sub-resolution void (0.000276 mm\u00b3); CAD unchanged."
+}

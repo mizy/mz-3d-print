@@ -1,0 +1,28 @@
+{
+  "B": {
+    "name": "苗壮",
+    "face": "+Y",
+    "depth_mm": 0.35,
+    "remaining_wall_mm": 1.85,
+    "logo_width_mm": 15.5,
+    "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+    "removed_volume_mm3": 70.69185,
+    "signature_width_mm": 35.9768,
+    "signature_height_mm": 20.7206,
+    "before_body_sha256": "5d6bf0a92d8f44b7691a657a4ec74345543a560f6c829d2f7ed2acb18c2cdd75",
+    "body_sha256": "2ba95840c23304bbb8204a02b4ff7e37aa981fec67a98dbaf3d0665b230e744d"
+  },
+  "D": {
+    "name": "苗壮",
+    "face": "+Y",
+    "depth_mm": 0.35,
+    "remaining_wall_mm": 1.85,
+    "logo_width_mm": 15.5,
+    "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+    "removed_volume_mm3": 70.69185,
+    "signature_width_mm": 35.9768,
+    "signature_height_mm": 20.7206,
+    "before_body_sha256": "fc5c2ba734846eb27713f0430704cfaadf13158f36c0d70d8dae6d7d8452b430",
+    "body_sha256": "85ce4c0e315833ba218ce9e6875f6b628cbae838e62908fc5a25caafdc1c7587"
+  }
+}

@@ -1,0 +1,59 @@
+#!/bin/bash
+set -euo pipefail
+root="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+py="${RELIEF_PYTHON:-}"
+if [[ -z "$py" ]]; then
+  if [[ -x "$root/.venv/bin/python" ]]; then py="$root/.venv/bin/python"
+  elif [[ -r "$root/.runtime/geometry-python" ]]; then IFS= read -r py < "$root/.runtime/geometry-python"
+  else py=python3
+  fi
+fi
+if [[ -z "${RELIEF_INFERENCE_PYTHON:-}" && "$py" != "$root/.venv/bin/python" && -r "$root/.runtime/inference-python" ]]; then
+  IFS= read -r RELIEF_INFERENCE_PYTHON < "$root/.runtime/inference-python"
+  export RELIEF_INFERENCE_PYTHON
+fi
+if [[ "${1:-}" == train ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_detail.py" train "$@"
+fi
+if [[ "${1:-}" == train-intuition-detail ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_native_detail.py" "$@"
+fi
+if [[ "${1:-}" == intuition-native ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/intuition_native.py" "$@"
+fi
+if [[ "${1:-}" == train-intuition ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_intuition.py" "$@"
+fi
+if [[ "${1:-}" == intuition ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/intuition_relief.py" "$@"
+fi
+if [[ "${1:-}" == mesh-labels ]]; then
+  shift
+  exec "$py" "$root/scripts/mesh_relief_labels.py" "$@"
+fi
+if [[ "${1:-}" == train-mesh ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_mesh_relief.py" "$@"
+fi
+if [[ "${1:-}" == train-single ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_single.py" train "$@"
+fi
+if [[ "${1:-}" == single ]]; then
+  shift
+  exec "$py" "$root/scripts/single_relief.py" "$@"
+fi
+if [[ "${1:-}" == train-opposed ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_opposed.py" train "$@"
+fi
+if [[ "${1:-}" == opposed ]]; then
+  shift
+  exec "$py" "$root/scripts/opposed_relief.py" "$@"
+fi
+exec "$py" "$root/scripts/relief.py" "$@"

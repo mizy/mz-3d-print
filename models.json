@@ -186,17 +186,17 @@
       },
       {
         "rel": "Models/Chanel_CC_print_flat.step",
-        "size": 132,
+        "size": 6801521,
         "url": "models/dog-bowl-chanel/Models/Chanel_CC_print_flat.step"
       },
       {
         "rel": "Models/Chanel_assembly.step",
-        "size": 133,
+        "size": 11539181,
         "url": "models/dog-bowl-chanel/Models/Chanel_assembly.step"
       },
       {
         "rel": "Models/Chanel_clip_fit_test.step",
-        "size": 130,
+        "size": 29038,
         "url": "models/dog-bowl-chanel/Models/Chanel_clip_fit_test.step"
       },
       {
@@ -545,7 +545,7 @@
         "url": "models/dog-bowl-chanel/Source/voxel_fuse--4f229288e3.py"
       }
     ],
-    "bytes": 53743472
+    "bytes": 72112817
   },
   {
     "id": "dog-bowl-lv",
@@ -802,12 +802,12 @@
       },
       {
         "rel": "Models/Bowl.3mf",
-        "size": 132,
+        "size": 1713408,
         "url": "models/dog-bowl-lv/Models/Bowl.3mf"
       },
       {
         "rel": "Models/LV_bowl_and_logo.step",
-        "size": 133,
+        "size": 10984971,
         "url": "models/dog-bowl-lv/Models/LV_bowl_and_logo.step"
       },
       {
@@ -1397,7 +1397,7 @@
       },
       {
         "rel": "Source/source--eda50631ae.ai",
-        "size": 132,
+        "size": 1070672,
         "url": "models/dog-bowl-lv/Source/source--eda50631ae.ai"
       },
       {
@@ -1421,7 +1421,7 @@
         "url": "models/dog-bowl-lv/Source/voxel_fuse--4f229288e3.py"
       }
     ],
-    "bytes": 66336566
+    "bytes": 80105220
   },
   {
     "id": "doubao-figure",
@@ -1512,12 +1512,12 @@
       },
       {
         "rel": "LV/Latest/LV_Scale_QuarterParking_narrow.step",
-        "size": 9203120,
+        "size": 9370548,
         "url": "models/filament-spool/LV/Latest/LV_Scale_QuarterParking_narrow.step"
       },
       {
         "rel": "LV/Latest/LV_Scale_QuarterParking_wide.step",
-        "size": 9412407,
+        "size": 9633021,
         "url": "models/filament-spool/LV/Latest/LV_Scale_QuarterParking_wide.step"
       },
       {
@@ -1542,15 +1542,15 @@
       },
       {
         "rel": "index.html",
-        "size": 23589793,
+        "size": 25168492,
         "url": "models/filament-spool/index.html"
       }
     ],
-    "bytes": 49090106,
+    "bytes": 51056847,
     "html": [
       {
         "rel": "models/filament-spool/index.html",
-        "size": 23589793,
+        "size": 25168492,
         "title": "模块化料盘｜项目导览"
       }
     ]
@@ -2754,21 +2754,227 @@
       },
       {
         "rel": "latest/README_CN.md",
-        "size": 823,
+        "size": 1002,
         "url": "models/modular-drawer/latest/README_CN.md"
       },
       {
         "rel": "latest/index.html",
-        "size": 6682233,
+        "size": 6530617,
         "url": "models/modular-drawer/latest/index.html"
       }
     ],
-    "bytes": 15819800,
+    "bytes": 15668363,
     "html": [
       {
         "rel": "models/modular-drawer/latest/index.html",
-        "size": 6682233,
+        "size": 6530617,
         "title": "通用模块化抽屉｜项目导览"
+      }
+    ]
+  },
+  {
+    "id": "snack-organizer",
+    "title": "国风零食栏",
+    "category": "家居收纳 / 零食",
+    "status": "design",
+    "cls": "original",
+    "summary": "76 × 170 × 48 mm 的矮窄单列盒体，B 双夔、D 三星堆栖枝共用五档挡片，含参数源和本地评审页。尚未试印。",
+    "cover": "snack-organizer/Design/D_Sanxingdui_Bronze_Bird_Framed.png",
+    "downloads": [
+      "latest/Print/Snack_Organizer_B_D_P1S_PETG.3mf",
+      "latest/STEP/B_Snack_Bin.step",
+      "latest/STEP/D_Snack_Bin.step",
+      "latest/STEP/Shared_Divider.step"
+    ],
+    "dir": "snack-organizer",
+    "files": [
+      {
+        "rel": "Design/Chinese_Relief_Concepts.png",
+        "size": 2410261,
+        "url": "models/snack-organizer/Design/Chinese_Relief_Concepts.png"
+      },
+      {
+        "rel": "Design/D_Sanxingdui_Bronze_Bird.png",
+        "size": 2063554,
+        "url": "models/snack-organizer/Design/D_Sanxingdui_Bronze_Bird.png"
+      },
+      {
+        "rel": "Design/D_Sanxingdui_Bronze_Bird_Framed.png",
+        "size": 1943601,
+        "url": "models/snack-organizer/Design/D_Sanxingdui_Bronze_Bird_Framed.png"
+      },
+      {
+        "rel": "Design/D_Sanxingdui_Concept.png",
+        "size": 2195120,
+        "url": "models/snack-organizer/Design/D_Sanxingdui_Concept.png"
+      },
+      {
+        "rel": "Design/Museum_Inspired_Concepts.png",
+        "size": 2398996,
+        "url": "models/snack-organizer/Design/Museum_Inspired_Concepts.png"
+      },
+      {
+        "rel": "Design/Museum_References.md",
+        "size": 1712,
+        "url": "models/snack-organizer/Design/Museum_References.md"
+      },
+      {
+        "rel": "README.md",
+        "size": 2133,
+        "url": "models/snack-organizer/README.md"
+      },
+      {
+        "rel": "latest/Print/Snack_Organizer_B_D_P1S_PETG.3mf",
+        "size": 3309109,
+        "url": "models/snack-organizer/latest/Print/Snack_Organizer_B_D_P1S_PETG.3mf"
+      },
+      {
+        "rel": "latest/QA/B-rear-signature.png",
+        "size": 28804,
+        "url": "models/snack-organizer/latest/QA/B-rear-signature.png"
+      },
+      {
+        "rel": "latest/QA/D-rear-signature.png",
+        "size": 30410,
+        "url": "models/snack-organizer/latest/QA/D-rear-signature.png"
+      },
+      {
+        "rel": "latest/QA/Relief-Comparison/B-front.png",
+        "size": 512550,
+        "url": "models/snack-organizer/latest/QA/Relief-Comparison/B-front.png"
+      },
+      {
+        "rel": "latest/QA/Relief-Comparison/B-side.png",
+        "size": 531653,
+        "url": "models/snack-organizer/latest/QA/Relief-Comparison/B-side.png"
+      },
+      {
+        "rel": "latest/QA/Relief-Comparison/D-front.png",
+        "size": 503259,
+        "url": "models/snack-organizer/latest/QA/Relief-Comparison/D-front.png"
+      },
+      {
+        "rel": "latest/QA/Relief-Comparison/D-side.png",
+        "size": 470692,
+        "url": "models/snack-organizer/latest/QA/Relief-Comparison/D-side.png"
+      },
+      {
+        "rel": "latest/QA/geometry.json",
+        "size": 2981,
+        "url": "models/snack-organizer/latest/QA/geometry.json"
+      },
+      {
+        "rel": "latest/QA/print-package.json",
+        "size": 612,
+        "url": "models/snack-organizer/latest/QA/print-package.json"
+      },
+      {
+        "rel": "latest/QA/rear-signature.json",
+        "size": 1017,
+        "url": "models/snack-organizer/latest/QA/rear-signature.json"
+      },
+      {
+        "rel": "latest/QA/relief-fit.json",
+        "size": 417,
+        "url": "models/snack-organizer/latest/QA/relief-fit.json"
+      },
+      {
+        "rel": "latest/STEP/B_Assembly_REFERENCE.step",
+        "size": 12538974,
+        "url": "models/snack-organizer/latest/STEP/B_Assembly_REFERENCE.step"
+      },
+      {
+        "rel": "latest/STEP/B_Snack_Bin.step",
+        "size": 12529333,
+        "url": "models/snack-organizer/latest/STEP/B_Snack_Bin.step"
+      },
+      {
+        "rel": "latest/STEP/D_Assembly_REFERENCE.step",
+        "size": 2462025,
+        "url": "models/snack-organizer/latest/STEP/D_Assembly_REFERENCE.step"
+      },
+      {
+        "rel": "latest/STEP/D_Snack_Bin.step",
+        "size": 2452730,
+        "url": "models/snack-organizer/latest/STEP/D_Snack_Bin.step"
+      },
+      {
+        "rel": "latest/STEP/Shared_Divider.step",
+        "size": 9739,
+        "url": "models/snack-organizer/latest/STEP/Shared_Divider.step"
+      },
+      {
+        "rel": "latest/Source/build.py",
+        "size": 13977,
+        "url": "models/snack-organizer/latest/Source/build.py"
+      },
+      {
+        "rel": "latest/Source/parameters.json",
+        "size": 299,
+        "url": "models/snack-organizer/latest/Source/parameters.json"
+      },
+      {
+        "rel": "latest/Source/rear_signature.py",
+        "size": 2584,
+        "url": "models/snack-organizer/latest/Source/rear_signature.py"
+      },
+      {
+        "rel": "latest/Source/rectify_reference.py",
+        "size": 1236,
+        "url": "models/snack-organizer/latest/Source/rectify_reference.py"
+      },
+      {
+        "rel": "latest/Source/relief_compare.py",
+        "size": 3660,
+        "url": "models/snack-organizer/latest/Source/relief_compare.py"
+      },
+      {
+        "rel": "latest/Source/relief_trace.py",
+        "size": 5646,
+        "url": "models/snack-organizer/latest/Source/relief_trace.py"
+      },
+      {
+        "rel": "latest/Source/render_rear_signature.py",
+        "size": 1049,
+        "url": "models/snack-organizer/latest/Source/render_rear_signature.py"
+      },
+      {
+        "rel": "latest/Source/review-template.html",
+        "size": 12067,
+        "url": "models/snack-organizer/latest/Source/review-template.html"
+      },
+      {
+        "rel": "latest/Source/review.py",
+        "size": 4892,
+        "url": "models/snack-organizer/latest/Source/review.py"
+      },
+      {
+        "rel": "latest/Source/sign_existing.py",
+        "size": 1313,
+        "url": "models/snack-organizer/latest/Source/sign_existing.py"
+      },
+      {
+        "rel": "latest/Source/verify_relief_revision.py",
+        "size": 1371,
+        "url": "models/snack-organizer/latest/Source/verify_relief_revision.py"
+      },
+      {
+        "rel": "latest/index.html",
+        "size": 27151853,
+        "url": "models/snack-organizer/latest/index.html"
+      }
+    ],
+    "bytes": 73599629,
+    "html": [
+      {
+        "rel": "models/snack-organizer/latest/Source/review-template.html",
+        "size": 12067,
+        "title": "国风零食栏 · 模型评审"
+      },
+      {
+        "rel": "models/snack-organizer/latest/index.html",
+        "size": 27151853,
+        "title": "国风零食栏 · 模型评审"
       }
     ]
   },

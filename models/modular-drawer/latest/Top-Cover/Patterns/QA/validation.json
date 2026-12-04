@@ -1,0 +1,124 @@
+{
+  "A": {
+    "triangles": 1035372,
+    "vertices": 517688,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "bounds_mm": [
+      154.3,
+      240.0,
+      5.23
+    ],
+    "volume_mm3": 168083.01,
+    "sha256": "a6d4e381e586621c325f80781313a0d6391507518d1551e7c5ed2c426887a810",
+    "stock_underside_exact_tessellation": true,
+    "upper_decile_edge_gradient_gain_on_relief_heightfield": 1.5254,
+    "interior_grid_step_mm": 0.26,
+    "file": "A_Lotus_Scroll_Image_Relief_Top_Cover.stl",
+    "source_inner_px": [
+      33,
+      64,
+      749,
+      472
+    ],
+    "source_crop_px": [
+      25,
+      55,
+      757,
+      480
+    ],
+    "levels": [
+      0.0388692688765426,
+      0.18100519383245595,
+      0.22079055638502648
+    ],
+    "radius_mm": 4.6,
+    "rim_width_mm": 2.6,
+    "rim_rise_mm": 0.96,
+    "source_sha256": "6a7ee59acb6416484c45e4534d7eb2ba204d241afd68466ba2057ff5a2c7fa14",
+    "base_sha256": "67765be123f98bf9f01f41d0a2303cf71ff30baee344047e83302d0b64bd2151",
+    "unchanged_rim_vertices": 15136,
+    "unchanged_stock_shell_triangles": 490
+  },
+  "B": {
+    "triangles": 1035372,
+    "vertices": 517688,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "bounds_mm": [
+      154.3,
+      240.0,
+      5.96
+    ],
+    "volume_mm3": 166621.73,
+    "sha256": "b0f64eddc9e0338178712e650f1b2a0d2635ba172e7e209d6fb4e1548a378f6d",
+    "stock_underside_exact_tessellation": true,
+    "interior_grid_step_mm": 0.26,
+    "file": "B_Paired_Kui_Brocade_Generated_3D_Top_Cover.stl",
+    "source_inner_px": [
+      795,
+      65,
+      1511,
+      472
+    ],
+    "source_crop_px": [
+      787,
+      56,
+      1519,
+      480
+    ],
+    "radius_mm": 4.6,
+    "rim_width_mm": 2.6,
+    "rim_rise_mm": 0.96,
+    "source_sha256": "6a7ee59acb6416484c45e4534d7eb2ba204d241afd68466ba2057ff5a2c7fa14",
+    "base_sha256": "67765be123f98bf9f01f41d0a2303cf71ff30baee344047e83302d0b64bd2151",
+    "unchanged_rim_vertices": 15136,
+    "unchanged_stock_shell_triangles": 490,
+    "geometry_source": "user supplied image-to-3D STL, +Y surface",
+    "generated_source_sha256": "bfb1f70684eb479471919d1c2f0fba2d1e7c274b906f4e104fa1b6a119f13cf5",
+    "unchanged_bottom_triangles": 490,
+    "mesh_projection_open_fraction": 0.4045,
+    "rim_exact_through_mm": 3.8
+  },
+  "C": {
+    "triangles": 1035372,
+    "vertices": 517688,
+    "connected_components": 1,
+    "boundary_edges": 0,
+    "bounds_mm": [
+      154.3,
+      240.0,
+      5.23
+    ],
+    "volume_mm3": 167923.72,
+    "sha256": "4bcbf94027a8199779ccde60eead536f2665708767ce104ac93b4859d417e489",
+    "stock_underside_exact_tessellation": true,
+    "upper_decile_edge_gradient_gain_on_relief_heightfield": 1.5483,
+    "interior_grid_step_mm": 0.26,
+    "file": "C_Swallows_Clouds_Image_Relief_Top_Cover.stl",
+    "source_inner_px": [
+      33,
+      554,
+      749,
+      961
+    ],
+    "source_crop_px": [
+      25,
+      545,
+      757,
+      970
+    ],
+    "levels": [
+      0.028801806468803925,
+      0.13432069552565823,
+      0.16706275722820296
+    ],
+    "radius_mm": 4.6,
+    "rim_width_mm": 2.6,
+    "rim_rise_mm": 0.96,
+    "source_sha256": "6a7ee59acb6416484c45e4534d7eb2ba204d241afd68466ba2057ff5a2c7fa14",
+    "base_sha256": "67765be123f98bf9f01f41d0a2303cf71ff30baee344047e83302d0b64bd2151",
+    "unchanged_rim_vertices": 15136,
+    "unchanged_stock_shell_triangles": 490
+  }
+}

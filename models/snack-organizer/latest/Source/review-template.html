@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>国风零食栏 · 模型评审</title>
+<style>
+:root{color-scheme:light;--ink:#242821;--muted:#5c6657;--line:#dadccf;--bg:#f5f3ea;--panel:#fffef8}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 system-ui,sans-serif}main{max-width:1260px;padding:24px clamp(16px,4vw,50px);margin:auto}
+h1,h2{line-height:1.2}h1{font-size:clamp(32px,5vw,54px);margin:.25em 0}h2{font-size:22px;margin:.1em 0 .7em}p{margin:.5em 0 1em}a{color:#34543b}section{border:1px solid var(--line);background:var(--panel);padding:18px;border-radius:16px;margin:18px 0}.eyebrow,small{color:var(--muted)}.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}button,select{font:inherit;padding:.2em .65em;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink)}.surface[hidden],.toolbar[hidden]{display:none}.surface{position:relative;border-radius:9px;overflow:hidden;background:#e9ebdf;height:360px}canvas{width:100%;height:100%;display:block;touch-action:none}figure{margin:0;min-width:0}figcaption small{display:block}.views{overflow:auto;display:grid;grid-template-columns:repeat(3,minmax(270px,1fr));gap:8px}.views svg{display:block;width:100%;background:#faf9f1}.views svg text{font:12px system-ui;fill:#255741}.vis,.hid,.dim,.ext{fill:none;stroke:#293a2c;stroke-width:.7}.hid{stroke:#999e8d;stroke-dasharray:3 2;stroke-width:.48}.ext,.dim{stroke:#3b775c}.concepts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.concepts img{display:block;width:100%;height:auto;border-radius:8px}footer{color:var(--muted)}
+.navcube { position: relative; width: 108px; height: 108px; perspective: 500px; touch-action: none; cursor: grab; border-radius: 16px; }
+.navcube:active { cursor: grabbing; }
+.cube { pointer-events: none; position: absolute; width: 56px; height: 56px; top: 26px; left: 26px; transform-style: preserve-3d; }
+.cube-region { pointer-events: auto; position: absolute; top: 50%; left: 50%; display: grid; place-items: center; padding: 0; border: 0; background: #253934; color: #d1e5de; box-shadow: inset 0 0 0 .5px #ffffff2b; font-size: 11px; backface-visibility: hidden; -webkit-backface-visibility: hidden; touch-action: none; user-select: none; }
+.cube-region.edge-region { background: #435b53; }
+.cube-region.corner-region { background: #62776d; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.cube-region:hover, .cube-region:active { background: #8dcbb0; color: #142a22; }
+.axis-overlay { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
+.axis-edge { stroke-width: 1.7; stroke-linecap: round; }
+.axis-edge.axis-x, .axis-dot.axis-x { stroke: #ff8080; fill: #ff8080; }
+.axis-edge.axis-y, .axis-dot.axis-y { stroke: #8ee6a8; fill: #8ee6a8; }
+.axis-edge.axis-z, .axis-dot.axis-z { stroke: #7fb0ff; fill: #7fb0ff; }
+.axis-label { font-size: 9px; font-weight: 700; text-anchor: middle; dominant-baseline: middle; }
+.axis-label.axis-x { fill: #ff8080; }
+.axis-label.axis-y { fill: #8ee6a8; }
+.axis-label.axis-z { fill: #7fb0ff; }
+.context-menu { position: fixed; z-index: 6; min-width: 212px; max-width: min(288px, calc(100vw - 16px)); padding: 6px; border-radius: 14px; display: grid; gap: 2px; font-size: 12px; }
+.context-menu-title { padding: 7px 10px 6px; color: var(--muted); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.context-menu-item { display: flex; align-items: center; min-height: 38px; padding: 8px 10px; border: 0; border-radius: 9px; background: transparent; color: var(--text); text-align: left; font-size: 12px; }
+.context-menu-item:hover:not(:disabled), .context-menu-item:focus-visible { background: #ffffff12; outline: none; }
+.context-menu-sep { height: 1px; margin: 4px 6px; background: var(--line); }
+.context-menu-styles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 2px 4px 4px; }
+.context-menu-styles button { min-height: 34px; padding: 4px 2px; border: 1px solid #ffffff12; border-radius: 8px; background: #0f161c; color: #b9c6cc; font-size: 11px; }
+.context-menu-styles button:hover { background: #1b262e; }
+.context-menu-styles button[aria-pressed="true"] { border-color: #b7fbd855; background: #16241f; color: var(--accent); }
+#navCube{position:absolute;right:10px;top:10px;width:108px;height:108px;background:#e8f0eeb8;border:1px solid #a3b9b1}
+#navCube .cube-region{border-radius:0;line-height:1}
+#contextMenu{z-index:100;background:#15222a;color:#e4eef0;--line:#3d515b;--text:#e4eef0;--muted:#a7b8c1;--accent:#b7fbd8;border:1px solid #53717c;box-shadow:0 10px 28px #0a1b2960}
+#contextMenu[hidden]{display:none}
+#contextMenu button{margin:0;width:100%;cursor:pointer}
+.comparison{display:grid;gap:16px}.comparison img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}.comparison figcaption{font-size:.92rem;margin:.35em 0 0}
+</style></head><body><main>
+<header><p class="eyebrow">3D 打印 · 原型评审</p><h1>国风零食栏</h1><p>一套矮窄盒体，两种浮雕。开放单列、前部取物缺口、平底，适合独立包装零食。</p></header>
+<section id="print"><h2>打印工程</h2><p><a href="Print/Snack_Organizer_B_D_P1S_PETG.3mf">打开 B / D 两盘 3MF</a>。第 1 盘双夔菱锦，第 2 盘三星堆栖枝鸟，每盘各一只带落款的盒体和一片通用挡板。盒底贴床，挡片放平。</p><small>P1S 0.4 mm · Generic PETG · 0.20 mm 层高 · 全局 2 圈墙、15% 陀螺填充。未切片。</small></section>
+<section><h2>模型预览与 STEP</h2>
+<div class="toolbar" hidden><label>模型 <select id="part"></select></label><button data-camera="front">正面</button><button data-camera="top">俯视</button><button data-camera="side">侧面</button><button data-camera="back">背面</button><button id="reset">复位</button><button id="zoom-in" aria-label="放大">＋</button><button id="zoom-out" aria-label="缩小">−</button><button id="mz-ortho">正交</button><button id="mz-perspective">透视</button></div>
+<div class="surface" hidden><canvas id="scene" tabindex="0" aria-label="零食栏模型"></canvas><div id="navCube" class="navcube" tabindex="0" role="group" aria-label="导航立方体：点击面、棱或角切换视角，拖动或按方向键旋转。数字 1 到 6 切换六面，Home 回到等轴视图。">
+      <div class="cube"></div>
+      <svg class="axis-overlay" aria-hidden="true" focusable="false">
+        <line class="axis-edge axis-x" /><line class="axis-edge axis-y" /><line class="axis-edge axis-z" />
+        <circle class="axis-dot axis-x" r="2.6" /><circle class="axis-dot axis-y" r="2.6" /><circle class="axis-dot axis-z" r="2.6" />
+        <text class="axis-label axis-x">X</text>
+        <text class="axis-label axis-y">Z</text>
+        <text class="axis-label axis-z">−Y</text>
+      </svg>
+    </div></div>
+<p id="status" role="status">载入模型…</p><noscript>启用 JavaScript 后可查看 3D 模型；也可直接查看下方三视图和 STEP。</noscript><span id="view-file"></span> <span id="pick-state"></span>
+<p><a href="STEP/B_Snack_Bin.step">B 双夔盒体</a> · <a href="STEP/D_Snack_Bin.step">D 栖枝盒体</a> · <a href="STEP/Shared_Divider.step">通用挡片</a> · <a href="STEP/B_Assembly_REFERENCE.step">B 装配</a> · <a href="STEP/D_Assembly_REFERENCE.step">D 装配</a></p>
+<small>总装 STEP 用于查看挡片位置，打印请分别导入盒体和挡片。</small></section>
+<section><h2>装法和尺寸</h2><p>把独立包装竖着放，挡片从上往下插入五个档位之一。移到贴近最后一包装的位置，少量饼干也能靠住。两个款式用的是同一个挡片。</p><p>初版包络 76 × 170 × 48 mm；盒体壁厚 2.2 mm，平底厚 2.4 mm。取物口宽 37 mm、最大下凹 10 mm。挡片在槽宽方向总间隙 0.45 mm，横向总间隙 0.70 mm。虚线为隐藏轮廓，图中尺寸为毫米。</p><small>已做 STEP 回读与挡片插入干涉检查；未切片、未实打和试配。对照图中的深浅由实际 STEP 几何显示；单张透视图不能提供可测深度。</small></section>
+<section id="rear-signature"><h2>背面落款</h2><p>两款均沿用「芽＋立方体」原标志，旁刻「苗壮」。从盒外看为正读，阴刻 0.35 mm，不突出背面。</p><div class="concepts">
+<figure><a href="QA/B-rear-signature.png"><img src="QA/B-rear-signature.png" alt="B 双夔 STEP 背面签名细节"></a><figcaption>B · 双夔背面</figcaption></figure>
+<figure><a href="QA/D-rear-signature.png"><img src="QA/D-rear-signature.png" alt="D 栖枝 STEP 背面签名细节"></a><figcaption>D · 栖枝背面</figcaption></figure>
+</div><small>图片由实际 STEP 渲染。<a href="QA/rear-signature.json">背面几何核验</a></small></section>
+<section><h2>浮雕与确认图对照</h2><p>从左到右：拉正后的原图、前一版 STEP、新版 STEP。两版 STEP 使用相同视向、尺寸及光线。点击可放大检查细纹。</p>
+<div class="comparison">
+<figure><a href="QA/Relief-Comparison/B-front.png"><img src="QA/Relief-Comparison/B-front.png" loading="lazy" alt="双夔正面：原图、旧 CAD、新 CAD"></a><figcaption>B 正面：相向双夔、眼口、盘绕兽身、满铺雷纹。</figcaption></figure>
+<figure><a href="QA/Relief-Comparison/B-side.png"><img src="QA/Relief-Comparison/B-side.png" loading="lazy" alt="双夔侧面：原图、旧 CAD、新 CAD"></a><figcaption>B 侧面：两组对兽与连续边框。</figcaption></figure>
+<figure><a href="QA/Relief-Comparison/D-front.png"><img src="QA/Relief-Comparison/D-front.png" loading="lazy" alt="三星堆栖枝正面：原图、旧 CAD、新 CAD"></a><figcaption>D 正面：喙眼、叠羽、分尾、趾爪和卷枝，保留随缺口走向的细框。</figcaption></figure>
+<figure><a href="QA/Relief-Comparison/D-side.png"><img src="QA/Relief-Comparison/D-side.png" loading="lazy" alt="三星堆栖枝侧面：原图、旧 CAD、新 CAD"></a><figcaption>D 侧面：放大的双太阳轮与连续回纹。</figcaption></figure>
+</div><small>未拍到的一侧沿用可见侧纹样；背面仅加个人落款。保留实物 CAD 的开口、厚度和挡片配合，不照抄概念图的透视变形。</small></section>
+<!-- INJECT VIEWS -->
+<section><h2>确认过的外观参考</h2><div class="concepts"><figure><img src="../Design/Museum_Inspired_Concepts.png" alt="三款国风概念，中间为 B"><figcaption>B 取中间的成对双夔与低雷纹底。</figcaption></figure><figure><img src="../Design/D_Sanxingdui_Bronze_Bird_Framed.png" alt="D 栖枝与薄边框"><figcaption>D 保留单鸟、顺缺口的细圆框、侧面太阳轮。</figcaption></figure></div><p><a href="../Design/Museum_References.md">馆藏来源</a> · <a href="QA/geometry.json">几何核验</a> · <a href="Source/parameters.json">建模参数</a></p></section>
+<footer>STEP 用于交换几何。改尺寸以参数文件和 CAD 构建源为准。</footer></main><div id="contextMenu" class="context-menu" role="menu" aria-label="模型操作" tabindex="-1" hidden></div>
+<script id="cad-data" type="application/json">/* INJECT DATA */</script><script>
+(() => {
+  const status = document.getElementById('status');
+  const toolbar = document.querySelector('.toolbar');
+  const surface = document.querySelector('.surface');
+  // The SDK needs a laid-out canvas at startup. Only the shared SDK draws 3D.
+  toolbar.hidden = false;
+  surface.hidden = false;
+  const observer = new MutationObserver(() => {
+    if (!status.dataset.error) return;
+    toolbar.hidden = true;
+    surface.hidden = true;
+    observer.disconnect();
+    status.textContent = '此浏览器暂时无法显示 3D，可继续查看下方三视图或打开 STEP。';
+  });
+  observer.observe(status, {attributes:true, attributeFilter:['data-error']});
+})();
+</script><script id="mz-viewer-runtime">/* INJECT VIEWER */</script>
+</body></html>
