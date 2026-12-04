@@ -37,8 +37,8 @@ h1,h2{line-height:1.2}h1{font-size:clamp(32px,5vw,54px);margin:.25em 0}h2{font-s
 #contextMenu button{margin:0;width:100%;cursor:pointer}
 .comparison{display:grid;gap:16px}.comparison img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:8px}.comparison figcaption{font-size:.92rem;margin:.35em 0 0}
 </style></head><body><main>
-<header><p class="eyebrow">3D 打印 · 原型评审</p><h1>国风零食栏</h1><p>一套加大薄壁盒体，两款浮雕与一款镂空花窗。开放单列、前部取物缺口、平底，适合独立包装零食。</p></header>
-<section id="print"><h2>打印工程</h2><p><a href="Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf">打开 B / D 两盘 3MF</a>。第 1 盘双夔菱锦，第 2 盘三星堆栖枝鸟，每盘各一只带落款的盒体和一片通用挡板。盒底贴床，挡片放平。</p><small>P1S 0.4 mm · Generic PETG · 0.20 mm 层高 · 全局 2 圈墙、顶壳 5 层、底壳 3 层、15% 陀螺填充。未切片。</small><p><a href="Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf">打开菱纹花窗单盘 3MF</a>。镂空位置只在侧壁和前壁，平底、后墙和隔板卡位都保留。孔顶为斜边，底面贴床。</p></section>
+<header><p class="eyebrow">3D 打印 · 原型评审</p><h1>国风零食栏</h1><p>一套加大薄壁盒体，两款国风纹样，各有浮雕和原纹样镂空版。开放单列、前部取物缺口、平底，适合独立包装零食。</p></header>
+<section id="print"><h2>打印工程</h2><p><a href="Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf">打开浮雕版 B / D 两盘 3MF</a>。第 1 盘双夔菱锦，第 2 盘三星堆栖枝鸟，每盘各一只带落款的盒体和一片通用挡板。盒底贴床，挡片放平。</p><small>P1S 0.4 mm · Generic PETG · 0.20 mm 层高 · 全局 2 圈墙、顶壳 5 层、底壳 3 层、15% 陀螺填充。未切片。</small><p><a href="Print/Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf">打开原纹样镂空版 B / D 两盘 3MF</a>。第 1 盘是双夔菱锦，第 2 盘是三星堆栖枝鸟，各带一片挡板。前壁和双侧壁沿原纹样贯穿，平底、后壁和挡片卡位不变。曲线孔顶的桥接与支撑请在自己切片时确认。</p></section>
 <section><h2>模型预览与 STEP</h2>
 <div class="toolbar" hidden><label>模型 <select id="part"></select></label><button data-camera="front">正面</button><button data-camera="top">俯视</button><button data-camera="side">侧面</button><button data-camera="back">背面</button><button id="reset">复位</button><button id="zoom-in" aria-label="放大">＋</button><button id="zoom-out" aria-label="缩小">−</button><button id="mz-ortho">正交</button><button id="mz-perspective">透视</button></div>
 <div class="surface" hidden><canvas id="scene" tabindex="0" aria-label="零食栏模型"></canvas><div id="navCube" class="navcube" tabindex="0" role="group" aria-label="导航立方体：点击面、棱或角切换视角，拖动或按方向键旋转。数字 1 到 6 切换六面，Home 回到等轴视图。">
@@ -53,12 +53,13 @@ h1,h2{line-height:1.2}h1{font-size:clamp(32px,5vw,54px);margin:.25em 0}h2{font-s
     </div></div>
 <p id="status" role="status">载入模型…</p><noscript>启用 JavaScript 后可查看 3D 模型；也可直接查看下方三视图和 STEP。</noscript><span id="view-file"></span> <span id="pick-state"></span>
 <p><a href="STEP/B_Snack_Bin.step">B 双夔盒体</a> · <a href="STEP/D_Snack_Bin.step">D 栖枝盒体</a> · <a href="STEP/Shared_Divider.step">通用挡片</a> · <a href="STEP/B_Assembly_REFERENCE.step">B 装配</a> · <a href="STEP/D_Assembly_REFERENCE.step">D 装配</a></p>
-<small>总装 STEP 用于查看挡片位置，打印请分别导入盒体和挡片。</small></section>
-<section><h2>装法和尺寸</h2><p>把独立包装竖着放，挡片从上往下插入五个档位之一。移到贴近最后一包装的位置，少量饼干也能靠住。两个款式用的是同一个挡片。</p><p>外尺寸：长 250 × 宽 100 × 高 100 mm。盒体壁厚 1.4 mm、平底厚 1.6 mm；取物口宽 49 mm、最大下凹 24 mm。挡片在槽宽方向总间隙 0.45 mm，横向总间隙 0.70 mm。虚线为隐藏轮廓，图中尺寸为毫米。</p><small>此尺寸已做 STEP 回读与挡片插入干涉检查；未切片或实物试配。对照图中的深浅由实际 STEP 几何显示；单张透视图不能提供可测深度。</small></section>
-<section id="rear-signature"><h2>背面落款</h2><p>三款均沿用「芽＋立方体」原标志，旁刻「苗壮」。从盒外看为正读，阴刻 0.25 mm，局部余壁 1.15 mm，不突出背面。</p><div class="concepts">
+<p><a href="STEP/BO_Pattern_Openwork_Snack_Bin.step">B 双夔菱锦镂空</a> · <a href="STEP/DO_Pattern_Openwork_Snack_Bin.step">D 三星堆栖枝鸟镂空</a> · <a href="STEP/BO_Pattern_Openwork_Assembly_REFERENCE.step">B 镂空装配</a> · <a href="STEP/DO_Pattern_Openwork_Assembly_REFERENCE.step">D 镂空装配</a></p><small>总装 STEP 用于查看挡片位置，打印请分别导入盒体和挡片。</small></section>
+<section><h2>装法和尺寸</h2><p>把独立包装竖着放，挡片从上往下插入五个档位之一。移到贴近最后一包装的位置，少量饼干也能靠住。四款共用同一个挡片。</p><p>外尺寸：长 250 × 宽 100 × 高 100 mm。盒体壁厚 1.4 mm、平底厚 1.6 mm；取物口宽 49 mm、最大下凹 24 mm。挡片在槽宽方向总间隙 0.45 mm，横向总间隙 0.70 mm。虚线为隐藏轮廓，图中尺寸为毫米。</p><small>此尺寸已做 STEP 回读与挡片插入干涉检查；未切片或实物试配。对照图中的深浅由实际 STEP 几何显示；单张透视图不能提供可测深度。</small></section>
+<section id="rear-signature"><h2>背面落款</h2><p>四款均沿用「芽＋立方体」原标志，旁刻「苗壮」。从盒外看为正读，阴刻 0.25 mm，局部余壁 1.15 mm，不突出背面。</p><div class="concepts">
 <figure><a href="QA/B-rear-signature.png"><img src="QA/B-rear-signature.png" alt="B 双夔 STEP 背面签名细节"></a><figcaption>B · 双夔背面</figcaption></figure>
 <figure><a href="QA/D-rear-signature.png"><img src="QA/D-rear-signature.png" alt="D 栖枝 STEP 背面签名细节"></a><figcaption>D · 栖枝背面</figcaption></figure>
 </div><small>图片由实际 STEP 渲染。<a href="QA/geometry.json">背面几何核验</a></small></section>
+<section><h2>原纹样贯穿镂空</h2><p>浅色为开口或开口后方的几何。两款保持原纹样轮廓，太阳轮的辐条与鸟翼做了连筋；两侧挡片卡位处留实。</p><div class="concepts"><figure><a href="QA/Openwork/BO.png"><img src="QA/Openwork/BO.png" alt="双夔菱锦贯穿镂空版的 STEP 正面与侧面"></a><figcaption>B · 成对双夔和雷纹</figcaption></figure><figure><a href="QA/Openwork/DO.png"><img src="QA/Openwork/DO.png" alt="三星堆栖枝鸟贯穿镂空版的 STEP 正面与侧面"></a><figcaption>D · 栖枝鸟、太阳轮与回纹</figcaption></figure></div></section>
 <!-- INJECT VIEWS -->
 
 <section><h2>确认过的外观参考</h2><div class="concepts"><figure><img src="../Design/Museum_Inspired_Concepts.png" alt="三款国风概念，中间为 B"><figcaption>B 取中间的成对双夔与低雷纹底。</figcaption></figure><figure><img src="../Design/D_Sanxingdui_Bronze_Bird_Framed.png" alt="D 栖枝与薄边框"><figcaption>D 保留单鸟、顺缺口的细圆框、侧面太阳轮。</figcaption></figure></div><p><a href="../Design/Museum_References.md">馆藏来源</a> · <a href="QA/geometry.json">几何核验</a> · <a href="Source/parameters.json">建模参数</a></p></section>

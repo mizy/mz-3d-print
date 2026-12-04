@@ -2778,14 +2778,15 @@
     "category": "家居收纳 / 零食",
     "status": "design",
     "cls": "original",
-    "summary": "长 250 × 宽 100 × 高 100 mm 的薄壁零食盒。双夔、三星堆栖枝和镂空菱纹花窗，共用封闭平底和五档挡片。",
+    "summary": "长 250 × 宽 100 × 高 100 mm 的薄壁零食盒。双夔菱锦和三星堆栖枝鸟各含浮雕和原纹样镂空版，共用封闭平底和五档挡片。",
     "cover": "snack-organizer/Design/D_Sanxingdui_Bronze_Bird_Framed.png",
     "downloads": [
       "latest/Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf",
-      "latest/Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf",
+      "latest/Print/Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf",
       "latest/STEP/B_Snack_Bin.step",
       "latest/STEP/D_Snack_Bin.step",
-      "latest/STEP/L_Lattice_Snack_Bin.step",
+      "latest/STEP/BO_Pattern_Openwork_Snack_Bin.step",
+      "latest/STEP/DO_Pattern_Openwork_Snack_Bin.step",
       "latest/STEP/Shared_Divider.step"
     ],
     "dir": "snack-organizer",
@@ -2822,13 +2823,13 @@
       },
       {
         "rel": "README.md",
-        "size": 2692,
+        "size": 3047,
         "url": "models/snack-organizer/README.md"
       },
       {
-        "rel": "latest/Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf",
-        "size": 117503,
-        "url": "models/snack-organizer/latest/Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf"
+        "rel": "latest/Print/Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf",
+        "size": 820265,
+        "url": "models/snack-organizer/latest/Print/Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf"
       },
       {
         "rel": "latest/Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf",
@@ -2846,19 +2847,39 @@
         "url": "models/snack-organizer/latest/QA/D-rear-signature.png"
       },
       {
+        "rel": "latest/QA/Openwork/BO.png",
+        "size": 9542,
+        "url": "models/snack-organizer/latest/QA/Openwork/BO.png"
+      },
+      {
+        "rel": "latest/QA/Openwork/DO.png",
+        "size": 12989,
+        "url": "models/snack-organizer/latest/QA/Openwork/DO.png"
+      },
+      {
         "rel": "latest/QA/geometry.json",
-        "size": 4445,
+        "size": 6345,
         "url": "models/snack-organizer/latest/QA/geometry.json"
       },
       {
-        "rel": "latest/QA/lattice-print-package.json",
-        "size": 465,
-        "url": "models/snack-organizer/latest/QA/lattice-print-package.json"
+        "rel": "latest/QA/openwork-print-package.json",
+        "size": 632,
+        "url": "models/snack-organizer/latest/QA/openwork-print-package.json"
       },
       {
         "rel": "latest/QA/print-package.json",
         "size": 963,
         "url": "models/snack-organizer/latest/QA/print-package.json"
+      },
+      {
+        "rel": "latest/STEP/BO_Pattern_Openwork_Assembly_REFERENCE.step",
+        "size": 3574392,
+        "url": "models/snack-organizer/latest/STEP/BO_Pattern_Openwork_Assembly_REFERENCE.step"
+      },
+      {
+        "rel": "latest/STEP/BO_Pattern_Openwork_Snack_Bin.step",
+        "size": 3565085,
+        "url": "models/snack-organizer/latest/STEP/BO_Pattern_Openwork_Snack_Bin.step"
       },
       {
         "rel": "latest/STEP/B_Assembly_REFERENCE.step",
@@ -2871,6 +2892,16 @@
         "url": "models/snack-organizer/latest/STEP/B_Snack_Bin.step"
       },
       {
+        "rel": "latest/STEP/DO_Pattern_Openwork_Assembly_REFERENCE.step",
+        "size": 2045364,
+        "url": "models/snack-organizer/latest/STEP/DO_Pattern_Openwork_Assembly_REFERENCE.step"
+      },
+      {
+        "rel": "latest/STEP/DO_Pattern_Openwork_Snack_Bin.step",
+        "size": 2036057,
+        "url": "models/snack-organizer/latest/STEP/DO_Pattern_Openwork_Snack_Bin.step"
+      },
+      {
         "rel": "latest/STEP/D_Assembly_REFERENCE.step",
         "size": 2478412,
         "url": "models/snack-organizer/latest/STEP/D_Assembly_REFERENCE.step"
@@ -2879,16 +2910,6 @@
         "rel": "latest/STEP/D_Snack_Bin.step",
         "size": 2469105,
         "url": "models/snack-organizer/latest/STEP/D_Snack_Bin.step"
-      },
-      {
-        "rel": "latest/STEP/L_Lattice_Assembly_REFERENCE.step",
-        "size": 1868553,
-        "url": "models/snack-organizer/latest/STEP/L_Lattice_Assembly_REFERENCE.step"
-      },
-      {
-        "rel": "latest/STEP/L_Lattice_Snack_Bin.step",
-        "size": 1859246,
-        "url": "models/snack-organizer/latest/STEP/L_Lattice_Snack_Bin.step"
       },
       {
         "rel": "latest/STEP/Shared_Divider.step",
@@ -2906,14 +2927,24 @@
         "url": "models/snack-organizer/latest/Source/check_dimensions.py"
       },
       {
-        "rel": "latest/Source/lattice.py",
-        "size": 3713,
-        "url": "models/snack-organizer/latest/Source/lattice.py"
+        "rel": "latest/Source/openwork_pack.py",
+        "size": 5433,
+        "url": "models/snack-organizer/latest/Source/openwork_pack.py"
+      },
+      {
+        "rel": "latest/Source/openwork_tessellate.py",
+        "size": 668,
+        "url": "models/snack-organizer/latest/Source/openwork_tessellate.py"
       },
       {
         "rel": "latest/Source/parameters.json",
-        "size": 658,
+        "size": 647,
         "url": "models/snack-organizer/latest/Source/parameters.json"
+      },
+      {
+        "rel": "latest/Source/pattern_openwork.py",
+        "size": 9456,
+        "url": "models/snack-organizer/latest/Source/pattern_openwork.py"
       },
       {
         "rel": "latest/Source/rear_signature.py",
@@ -2936,13 +2967,18 @@
         "url": "models/snack-organizer/latest/Source/relief_trace.py"
       },
       {
+        "rel": "latest/Source/render_openwork.py",
+        "size": 1472,
+        "url": "models/snack-organizer/latest/Source/render_openwork.py"
+      },
+      {
         "rel": "latest/Source/render_rear_signature.py",
         "size": 1122,
         "url": "models/snack-organizer/latest/Source/render_rear_signature.py"
       },
       {
         "rel": "latest/Source/review.py",
-        "size": 4979,
+        "size": 5094,
         "url": "models/snack-organizer/latest/Source/review.py"
       },
       {
@@ -2957,15 +2993,15 @@
       },
       {
         "rel": "latest/index.html",
-        "size": 29850188,
+        "size": 35158235,
         "url": "models/snack-organizer/latest/index.html"
       }
     ],
-    "bytes": 79132409,
+    "bytes": 92674690,
     "html": [
       {
         "rel": "models/snack-organizer/latest/index.html",
-        "size": 29850188,
+        "size": 35158235,
         "title": "国风零食栏 · 模型评审"
       }
     ]

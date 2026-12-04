@@ -1,0 +1,30 @@
+{
+  "file": "Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf",
+  "sha256": "96a63e1d748208ccda3739a101e4e5db8162e3a4bdc6a1a4cffac2b87cdd10db",
+  "method": "Bambu Studio CLI --info only",
+  "plates": 2,
+  "count_per_plate": [
+    2,
+    2
+  ],
+  "facets": [
+    43186,
+    212,
+    27654,
+    212
+  ],
+  "manifold_each": true,
+  "sliced": false,
+  "plate_names": [
+    "双夔菱锦镂空",
+    "三星堆栖枝鸟镂空"
+  ],
+  "global_print_settings": {
+    "layer_height": "0.2",
+    "wall_loops": "2",
+    "top_shell_layers": "5",
+    "bottom_shell_layers": "3",
+    "sparse_infill_density": "15%",
+    "enable_support": "0"
+  }
+}

@@ -34,7 +34,18 @@
       "signature_width_mm": 35.9768,
       "signature_height_mm": 20.7206
     },
-    "L": {
+    "BO": {
+      "name": "苗壮",
+      "face": "+Y",
+      "depth_mm": 0.25,
+      "remaining_wall_mm": 1.15,
+      "logo_width_mm": 15.5,
+      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+      "removed_volume_mm3": 50.49418,
+      "signature_width_mm": 35.9768,
+      "signature_height_mm": 20.7206
+    },
+    "DO": {
       "name": "苗壮",
       "face": "+Y",
       "depth_mm": 0.25,
@@ -116,7 +127,7 @@
       "top",
       "side"
     ],
-    "views_total": 9,
+    "views_total": 15,
     "assembly_step_solids_each": 2
   },
   "size_revision_checks": {
@@ -141,42 +152,96 @@
       "recess_wall_mm": 1.15
     }
   },
-  "L": {
-    "file": "L_Lattice_Snack_Bin.step",
-    "sha256": "38475c8b453cd7365b99482dfca22ee87d1297df9eaef3d60e8c0c014ee13305",
+  "openwork": {
+    "BO": {
+      "front_openings": 2,
+      "openings_per_side": 9,
+      "planar_open_area_mm2": 14105.96,
+      "removed_mm3": 19748.348,
+      "min_window_to_window_web_mm": 3.082,
+      "floor_closed": true,
+      "rear_signature": {
+        "name": "苗壮",
+        "face": "+Y",
+        "depth_mm": 0.25,
+        "remaining_wall_mm": 1.15,
+        "logo_width_mm": 15.5,
+        "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+        "removed_volume_mm3": 50.49418,
+        "signature_width_mm": 35.9768,
+        "signature_height_mm": 20.7206
+      },
+      "tested_divider_insert_poses": 25,
+      "divider_overlap_mm3": 0
+    },
+    "DO": {
+      "front_openings": 2,
+      "openings_per_side": 18,
+      "planar_open_area_mm2": 9152.3,
+      "removed_mm3": 12813.225,
+      "min_window_to_window_web_mm": 3.0,
+      "floor_closed": true,
+      "rear_signature": {
+        "name": "苗壮",
+        "face": "+Y",
+        "depth_mm": 0.25,
+        "remaining_wall_mm": 1.15,
+        "logo_width_mm": 15.5,
+        "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+        "removed_volume_mm3": 50.49418,
+        "signature_width_mm": 35.9768,
+        "signature_height_mm": 20.7206
+      },
+      "tested_divider_insert_poses": 25,
+      "divider_overlap_mm3": 0
+    }
+  },
+  "BO": {
+    "file": "BO_Pattern_Openwork_Snack_Bin.step",
+    "sha256": "d5be8c7ed0c2202f8b64e90fa5bf8ef95084c7ef47dec5784646a58acbe0e5c9",
     "solid_count": 1,
-    "volume_mm3": 120435.905,
+    "volume_mm3": 116413.543,
     "bounds": [
       100.0,
       250.0,
       100.0
     ],
-    "face_count": 1140
+    "face_count": 1014
   },
-  "Lset": {
-    "file": "L_Lattice_Assembly_REFERENCE.step",
-    "sha256": "b510fd965df591e61f699db794e3e1619745625996abc8a2d55ab53370bce483",
+  "BOset": {
+    "file": "BO_Pattern_Openwork_Assembly_REFERENCE.step",
+    "sha256": "fede5f019d84f01d08b8a12845ae473327833bb86b820d2d19ebf2a55ef2bb84",
     "solid_count": 2,
-    "volume_mm3": 130598.198,
+    "volume_mm3": 126575.835,
     "bounds": [
       100.0,
       250.0,
       100.0
     ],
-    "face_count": 1148
+    "face_count": 1022
   },
-  "lattice": {
-    "holes_per_side": 62,
-    "holes_front": 16,
-    "opening_width_mm": 11.6,
-    "opening_height_mm": 14.0,
-    "min_hole_to_hole_ligament_mm": 4.4,
-    "roof_angle_from_horizontal_deg": 50.36,
-    "open_area_mm2": 11368.0,
-    "cut_volume_mm3": 15915.203,
-    "floor_closed": true,
-    "divider_insert_poses": 25,
-    "divider_overlap_mm3": 0,
-    "estimated_saved_petg_g_vs_solid_parent": 20.1
+  "DO": {
+    "file": "DO_Pattern_Openwork_Snack_Bin.step",
+    "sha256": "ef4f2cda50f6ddf3d536eb0a884e76de9cd45d72e0fd7045ebb3d28a48255a9a",
+    "solid_count": 1,
+    "volume_mm3": 123344.313,
+    "bounds": [
+      100.0,
+      250.0,
+      100.0
+    ],
+    "face_count": 1047
+  },
+  "DOset": {
+    "file": "DO_Pattern_Openwork_Assembly_REFERENCE.step",
+    "sha256": "8d26703cac7ad243dec980418efa23cfc6d8a9d7a1f8e5c74ea82f05d86f4139",
+    "solid_count": 2,
+    "volume_mm3": 133506.605,
+    "bounds": [
+      100.0,
+      250.0,
+      100.0
+    ],
+    "face_count": 1055
   }
 }

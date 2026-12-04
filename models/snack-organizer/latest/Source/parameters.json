@@ -20,24 +20,15 @@
     0.75,
     0.87
   ],
-  "lattice": {
-    "hole_width": 11.6,
-    "hole_height": 14.0,
-    "pitch": 16.65,
-    "side_rows": [
-      14,
-      28,
-      42,
-      56,
-      70,
-      83
-    ],
-    "front_rows": [
-      13,
-      29,
-      45,
-      61
-    ],
-    "minimum_ligament": 2.4
+  "openwork": {
+    "bottom_land": 7,
+    "top_land": 8,
+    "front_notch_land": 6,
+    "minimum_web": 2.1,
+    "minimum_window_area": 7,
+    "minimum_window_dimension": 1.45,
+    "key_width": 1.6,
+    "bird_tie_width": 3.1,
+    "wheel_spoke_width": 3
   }
 }

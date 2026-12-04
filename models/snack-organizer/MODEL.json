@@ -4,14 +4,15 @@
   "category": "家居收纳 / 零食",
   "status": "design",
   "cls": "original",
-  "summary": "长 250 × 宽 100 × 高 100 mm 的薄壁零食盒。双夔、三星堆栖枝和镂空菱纹花窗，共用封闭平底和五档挡片。",
+  "summary": "长 250 × 宽 100 × 高 100 mm 的薄壁零食盒。双夔菱锦和三星堆栖枝鸟各含浮雕和原纹样镂空版，共用封闭平底和五档挡片。",
   "cover": "Design/D_Sanxingdui_Bronze_Bird_Framed.png",
   "downloads": [
     "latest/Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf",
-    "latest/Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf",
+    "latest/Print/Pattern_Openwork_B_D_250x100x100_P1S_PETG.3mf",
     "latest/STEP/B_Snack_Bin.step",
     "latest/STEP/D_Snack_Bin.step",
-    "latest/STEP/L_Lattice_Snack_Bin.step",
+    "latest/STEP/BO_Pattern_Openwork_Snack_Bin.step",
+    "latest/STEP/DO_Pattern_Openwork_Snack_Bin.step",
     "latest/STEP/Shared_Divider.step"
   ]
 }
