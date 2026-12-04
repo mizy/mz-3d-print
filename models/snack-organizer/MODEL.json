@@ -4,12 +4,14 @@
   "category": "家居收纳 / 零食",
   "status": "design",
   "cls": "original",
-  "summary": "76 × 170 × 48 mm 的矮窄单列盒体，B 双夔、D 三星堆栖枝共用五档挡片，含参数源和本地评审页。尚未试印。",
+  "summary": "长 250 × 宽 100 × 高 100 mm 的薄壁零食盒。双夔、三星堆栖枝和镂空菱纹花窗，共用封闭平底和五档挡片。",
   "cover": "Design/D_Sanxingdui_Bronze_Bird_Framed.png",
   "downloads": [
-    "latest/Print/Snack_Organizer_B_D_P1S_PETG.3mf",
+    "latest/Print/Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf",
+    "latest/Print/Lattice_Snack_Bin_250x100x100_P1S_PETG.3mf",
     "latest/STEP/B_Snack_Bin.step",
     "latest/STEP/D_Snack_Bin.step",
+    "latest/STEP/L_Lattice_Snack_Bin.step",
     "latest/STEP/Shared_Divider.step"
   ]
 }

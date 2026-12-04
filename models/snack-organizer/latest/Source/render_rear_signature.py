@@ -1,5 +1,6 @@
 """Render the engraved rear surface from STEP, not from the logo image."""
 from pathlib import Path
+import json
 import numpy as np
 from PIL import Image
 from scipy.ndimage import gaussian_filter
@@ -11,9 +12,9 @@ for k in ('B','D'):
  path=root/'STEP'/f'{k}_Snack_Bin.step'
  xyz,tri=read_step(path);xyz[:,0]*=-1
  h=draw_height((xyz,tri),spec)
- wall=170
+ wall=json.loads((root/'Source/parameters.json').read_text())['depth']
  assert np.isfinite(h).all() and abs(h.max()-wall)<.002
- assert abs(h.min()-(wall-.35))<.002,(k,h.min())
+ assert abs(h.min()-(wall-.25))<.002,(k,h.min())
  height=gaussian_filter(h,.8)
  dy,dx=np.gradient(height,.05,.05)
  lighting=np.clip((.81+.33*dx+.50*dy)/np.sqrt(1+dx*dx+dy*dy),.1,1)

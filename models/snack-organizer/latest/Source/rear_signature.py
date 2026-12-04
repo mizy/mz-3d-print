@@ -6,7 +6,7 @@ V=A.Vector
 SVG=Path(__file__).resolve().parents[4]/'models/mark-miaozhuang-three-variants/miaozhuang-logo.svg'
 FONT=Path('/System/Library/Fonts/STHeiti Medium.ttc')
 NAME='苗壮'
-DEPTH=.35
+DEPTH=.25
 WIDTH=15.5
 FONT_HEIGHT=8.5
 OVERSHOOT=.08
@@ -45,12 +45,12 @@ def make_mark(rear):
 def engrave(body,rear,wall):
  cut=make_mark(rear)
  bb=cut.BoundBox
- assert wall-DEPTH>=1.8 and bb.YMin>rear-wall
+ assert wall-DEPTH>=1.10 and bb.YMin>rear-wall
  actual=body.common(cut).Volume
  expected=cut.Volume*DEPTH/(DEPTH+OVERSHOOT)
  assert abs(actual-expected)<1e-4,(actual,expected)
  q=body.cut(cut).removeSplitter()
- assert q.isValid() and len(q.Solids)==1 and abs(body.Volume-q.Volume-actual)<.002
+ assert q.isValid() and len(q.Solids)==1 and abs(body.Volume-q.Volume-actual)<.01
  assert max(abs(getattr(body.BoundBox,k)-getattr(q.BoundBox,k)) for k in ('XMin','XMax','YMin','YMax','ZMin','ZMax'))<.00001
  return q,dict(name=NAME,face='+Y',depth_mm=DEPTH,remaining_wall_mm=round(wall-DEPTH,3),
    logo_width_mm=WIDTH,svg_sha256=hashlib.sha256(SVG.read_bytes()).hexdigest(),

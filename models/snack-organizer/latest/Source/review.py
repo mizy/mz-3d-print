@@ -11,13 +11,13 @@ from report_geometry import views,bbox,size,encode_solid
 V=A.Vector
 audit=json.loads((root/'QA/geometry.json').read_text())
 parts={}
-names={'B':'B｜双夔','D':'D｜三星堆 · 栖枝','divider':'通用挡片','Bset':'B｜装配参考','Dset':'D｜装配参考'}
+names={'B':'B｜双夔','D':'D｜三星堆 · 栖枝','L':'镂空｜菱纹花窗','Lset':'镂空｜装配参考','divider':'通用挡片','Bset':'B｜装配参考','Dset':'D｜装配参考'}
 qmap={}
-for key in ('B','D','divider'):
+for key in ('B','D','L','divider'):
  m=audit[key]; p=root/'STEP'/m['file']; q=Part.read(str(p))
  assert q.isValid() and len(q.Solids)==1 and hashlib.sha256(p.read_bytes()).hexdigest()==m['sha256']
  qmap[key]=q
-for k in ('B','D'):
+for k in ('B','D','L'):
  q=qmap[k]; plate=qmap['divider'].copy();plate.translate(V(0,audit['slot']['centers_y_mm'][2],0))
  assert q.common(plate).Volume<1e-7
  m=audit[k+'set']; p=root/'STEP'/m['file']; qset=Part.read(str(p))
@@ -27,7 +27,7 @@ for k in ('B','D'):
  qmap[k+'set']=qset
 sections=[]
 def plot(v):
- w,h=v['extent']; scale=2.0; ox=43; oy=375
+ w,h=v['extent']; scale=1.35; ox=43; oy=375
  def path(coords):
   return 'M'+'L'.join(f'{ox+x*scale:.3f} {oy-y*scale:.3f}' for x,y in coords)
  def dim(x,y,x1,y1,t,vertical=False):
@@ -57,7 +57,7 @@ for k,q in qmap.items():
   return .12,tuple(v+lift for v in base)
  packets=[encode_solid(s,center,.02,.12,'drawer',style) for s in q.Solids]
  parts[k]=dict(name=m['file'],href='STEP/'+m['file'],nSolids=len(q.Solids),title=names[k],extent=ext,quantum=.02,meshes=packets)
- if k not in ('B','D','divider'):continue
+ if k not in ('B','D','L','divider'):continue
  proj=views(q,('front','top','side'),include_tangent=True)
  for v in proj:
   expected={'front':[ext[0],ext[2]],'top':ext[:2],'side':ext[1:]}[v['key']]
@@ -65,7 +65,7 @@ for k,q in qmap.items():
  units=' / '.join(f'{x:g}' for x in ext)
  sections.append(f'<section><h2>{names[k]}</h2><p>真实 STEP 回读包络：{units} mm · <a href="STEP/{m["file"]}">下载 STEP</a></p><div class="views">'+
  ''.join(f'<figure><figcaption>{v["title"]} <small>{v["axes"]}</small></figcaption>{plot(v)}</figure>' for v in proj)+'</div></section>')
-data={'parts':{'assembly':parts['B'],**{k:v for k,v in parts.items() if k!='B'}},'trays':[dict(id=k,mesh=k,title=names[k]) for k in ('D','divider','Bset','Dset')]}
+data={'parts':{'assembly':parts['B'],**{k:v for k,v in parts.items() if k!='B'}},'trays':[dict(id=k,mesh=k,title=names[k]) for k in ('D','L','divider','Bset','Dset','Lset')]}
 model_info=''.join(sections)
 runtime_file=other/'mz-viewer.runtime.js'
 runtime_bytes=runtime_file.read_bytes()
@@ -76,5 +76,5 @@ p=root/'Source'/'review-template.html'
 out=p.read_text().replace('/* INJECT DATA */',json.dumps(data,separators=(',',':'),ensure_ascii=False)).replace('/* INJECT VIEWER */',runtime).replace('<!-- INJECT VIEWS -->',model_info)
 assert 'INJECT' not in p.read_text().replace('/* INJECT DATA */','').replace('/* INJECT VIEWER */','').replace('<!-- INJECT VIEWS -->','') and '<script' in out
 (root/'index.html').write_text(out)
-audit['review']={'projection':'FreeCAD TechDraw HLR from the delivered STEP, orthographic, common 2 px/mm','validated':['front','top','side'],'views_total':9,'assembly_step_solids_each':2}
+audit['review']={'projection':'FreeCAD TechDraw HLR from the delivered STEP, orthographic, common 1.35 px/mm','validated':['front','top','side'],'views_total':12,'assembly_step_solids_each':2}
 (root/'QA'/'geometry.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')

@@ -1,24 +1,63 @@
 {
-  "file": "Snack_Organizer_B_D_P1S_PETG.3mf",
-  "sha256": "f3b218957dbd9570832ee2a1558c27af3901ec583d90ec2d3c4aadb03c95b212",
-  "bambu_studio_cli": "02.09.02.62 --info, exit 0; both beds and exact face counts confirmed",
-  "plates": [
-    [
-      "B signed box",
-      "Shared divider"
-    ],
-    [
-      "D signed box",
-      "Shared divider"
-    ]
-  ],
-  "profile": "P1S 0.4 / Generic PETG / global settings only",
-  "sliced": false,
-  "source_faces": [
-    243016,
+  "file": "Snack_Organizer_250x100x100_B_D_P1S_PETG.3mf",
+  "sha256": "27f4656b3065814c96e505e7d8369942b3750aba2fb65dbee953492bbac741e3",
+  "plate_count": 2,
+  "objects_per_plate": 2,
+  "facet_counts_info": [
+    260904,
     212,
-    41942,
+    44038,
     212
   ],
-  "D_mesh_note": "Filled one enclosed eight-facet sub-resolution void (0.000276 mm\u00b3); CAD unchanged."
+  "manifold": true,
+  "bbox_bed_xy_mm": [
+    [
+      [
+        41.0,
+        3.0
+      ],
+      [
+        141.0,
+        253.0
+      ]
+    ],
+    [
+      [
+        147.549999,
+        94.500001
+      ],
+      [
+        242.450001,
+        161.499999
+      ]
+    ],
+    [
+      [
+        41.0,
+        3.0
+      ],
+      [
+        141.0,
+        253.0
+      ]
+    ],
+    [
+      [
+        147.549999,
+        94.500001
+      ],
+      [
+        242.450001,
+        161.499999
+      ]
+    ]
+  ],
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "material": [
+    "Generic PETG"
+  ],
+  "verification": "Bambu Studio CLI --info",
+  "sliced": false,
+  "global_top_shell_layers": 5,
+  "global_bottom_shell_layers": 3
 }

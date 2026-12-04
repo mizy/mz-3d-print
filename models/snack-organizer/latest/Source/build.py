@@ -295,6 +295,7 @@ def save(name,q):
    volume_mm3=round(s.Volume,3),bounds=[round(getattr(bb,k),5) for k in ('XLength','YLength','ZLength')],face_count=len(s.Faces))
 def main():
  body,div,ys,slot,inner=make_divider(common())
+ body,mark=engrave(body,L,T)
  stats={}
  for variant in ('B','D'):
   extras,cut=b_front() if variant=='B' else d_front()
@@ -306,7 +307,6 @@ def main():
    final=checked(final.cut(cut).removeSplitter())
   assert final.common(Part.makeBox(X-2*T-4,L-2*T-y0-4,H-F+1,
         V(-X/2+T+2,y0+T+2,F+.0001))).Volume<1e-5
-  final,mark=engrave(final,L,T)
   stats[variant]=save(variant+'_Snack_Bin.step',final)
   stats.setdefault('rear_signature',{})[variant]=mark
   seated=div.copy();seated.translate(V(0,round(ys[2],3),0))

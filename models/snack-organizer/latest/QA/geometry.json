@@ -1,81 +1,116 @@
 {
   "B": {
     "file": "B_Snack_Bin.step",
-    "sha256": "2ba95840c23304bbb8204a02b4ff7e37aa981fec67a98dbaf3d0665b230e744d",
+    "sha256": "19bda55c74a9fbb8dbcbe2670bfd67811e475ebaa5050528b83a2c7e30822cb4",
     "solid_count": 1,
-    "volume_mm3": 82743.571,
+    "volume_mm3": 147705.955,
     "bounds": [
-      76.0,
-      170.0,
-      48.0
+      100.0,
+      250.0,
+      100.0
     ],
-    "face_count": 6384
+    "face_count": 6457
+  },
+  "rear_signature": {
+    "B": {
+      "name": "苗壮",
+      "face": "+Y",
+      "depth_mm": 0.25,
+      "remaining_wall_mm": 1.15,
+      "logo_width_mm": 15.5,
+      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+      "removed_volume_mm3": 50.49418,
+      "signature_width_mm": 35.9768,
+      "signature_height_mm": 20.7206
+    },
+    "D": {
+      "name": "苗壮",
+      "face": "+Y",
+      "depth_mm": 0.25,
+      "remaining_wall_mm": 1.15,
+      "logo_width_mm": 15.5,
+      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+      "removed_volume_mm3": 50.49418,
+      "signature_width_mm": 35.9768,
+      "signature_height_mm": 20.7206
+    },
+    "L": {
+      "name": "苗壮",
+      "face": "+Y",
+      "depth_mm": 0.25,
+      "remaining_wall_mm": 1.15,
+      "logo_width_mm": 15.5,
+      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
+      "removed_volume_mm3": 50.49418,
+      "signature_width_mm": 35.9768,
+      "signature_height_mm": 20.7206
+    }
   },
   "Bset": {
     "file": "B_Assembly_REFERENCE.step",
-    "sha256": "d16b21ffb108f59889bb4d41994a424fd797d9e38bbeaee6b50c19a39bdbdf47",
+    "sha256": "3e1b91773cb3c945e00eabf0c30c1c81aafa632e9bf1dcf4e855e31818146849",
     "solid_count": 2,
-    "volume_mm3": 87631.577,
+    "volume_mm3": 157868.248,
     "bounds": [
-      76.0,
-      170.0,
-      48.0
+      100.0,
+      250.0,
+      100.0
     ],
-    "face_count": 6392
+    "face_count": 6465
   },
   "D": {
     "file": "D_Snack_Bin.step",
-    "sha256": "85ce4c0e315833ba218ce9e6875f6b628cbae838e62908fc5a25caafdc1c7587",
+    "sha256": "077f98799604a5fd18c4187607901be6f1ef01aa800046cd8b52b7ebd4812e56",
     "solid_count": 1,
-    "volume_mm3": 81269.692,
+    "volume_mm3": 140308.013,
     "bounds": [
-      76.0,
-      170.0,
-      48.0
+      100.0,
+      250.0,
+      100.0
     ],
-    "face_count": 1336
+    "face_count": 1337
   },
   "Dset": {
     "file": "D_Assembly_REFERENCE.step",
-    "sha256": "7227dfaa4e39fb79c6d8610c29c3331b7aa4d0136b71625fff35a085a2849752",
+    "sha256": "446b1af264f62204a1c1261f11d858a9879ac1b1e13b6484327545e7643887bb",
     "solid_count": 2,
-    "volume_mm3": 86157.698,
+    "volume_mm3": 150470.305,
     "bounds": [
-      76.0,
-      170.0,
-      48.0
+      100.0,
+      250.0,
+      100.0
     ],
-    "face_count": 1344
+    "face_count": 1345
   },
   "divider": {
     "file": "Shared_Divider.step",
-    "sha256": "bb68c151d1177dd1104473000aceecfef55db7de879c90c65af5cc469bfd544e",
+    "sha256": "e59b8899afd6427e45e3640cadb62cd03799ddf6e0a4aadada9e37911528c671",
     "solid_count": 1,
-    "volume_mm3": 4888.006,
+    "volume_mm3": 10162.292,
     "bounds": [
-      69.3,
-      2.2,
-      32.16
+      94.9,
+      1.6,
+      67.0
     ],
     "face_count": 8
   },
   "slot": {
     "centers_y_mm": [
-      47.496,
-      73.864,
-      100.232,
-      126.6,
-      146.376
+      68.728,
+      108.152,
+      147.576,
+      187.0,
+      216.568
     ],
-    "actual_width_y": 2.65,
+    "actual_width_y": 2.05,
     "total_clearance_y": 0.45,
-    "body_inner_nominal_width_x": 70.0,
+    "body_inner_nominal_width_x": 95.6,
     "total_clearance_x": 0.7,
     "insert_pose_intersections_mm3": 0,
     "pose_count_per_slot": 5
   },
   "review": {
-    "projection": "FreeCAD TechDraw HLR from the delivered STEP, orthographic, common 2 px/mm",
+    "projection": "FreeCAD TechDraw HLR from the delivered STEP, orthographic, common 1.35 px/mm",
     "validated": [
       "front",
       "top",
@@ -84,32 +119,64 @@
     "views_total": 9,
     "assembly_step_solids_each": 2
   },
-  "rear_signature": {
+  "size_revision_checks": {
     "B": {
-      "name": "苗壮",
-      "face": "+Y",
-      "depth_mm": 0.35,
-      "remaining_wall_mm": 1.85,
-      "logo_width_mm": 15.5,
-      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
-      "removed_volume_mm3": 70.69185,
-      "signature_width_mm": 35.9768,
-      "signature_height_mm": 20.7206,
-      "before_body_sha256": "5d6bf0a92d8f44b7691a657a4ec74345543a560f6c829d2f7ed2acb18c2cdd75",
-      "body_sha256": "2ba95840c23304bbb8204a02b4ff7e37aa981fec67a98dbaf3d0665b230e744d"
+      "envelope_width_depth_height_mm": [
+        100.0000002,
+        250.0000002,
+        100.00000019999999
+      ],
+      "measured_floor_mm": 1.6,
+      "measured_rear_wall_mm": 1.4,
+      "recess_wall_mm": 1.15
     },
     "D": {
-      "name": "苗壮",
-      "face": "+Y",
-      "depth_mm": 0.35,
-      "remaining_wall_mm": 1.85,
-      "logo_width_mm": 15.5,
-      "svg_sha256": "da64a6e0b6ae3edc979473b7986154b944df171a2ac0f5d520205e88e43e13c1",
-      "removed_volume_mm3": 70.69185,
-      "signature_width_mm": 35.9768,
-      "signature_height_mm": 20.7206,
-      "before_body_sha256": "fc5c2ba734846eb27713f0430704cfaadf13158f36c0d70d8dae6d7d8452b430",
-      "body_sha256": "85ce4c0e315833ba218ce9e6875f6b628cbae838e62908fc5a25caafdc1c7587"
+      "envelope_width_depth_height_mm": [
+        100.0,
+        250.0000002,
+        100.00000019999999
+      ],
+      "measured_floor_mm": 1.6,
+      "measured_rear_wall_mm": 1.4,
+      "recess_wall_mm": 1.15
     }
+  },
+  "L": {
+    "file": "L_Lattice_Snack_Bin.step",
+    "sha256": "38475c8b453cd7365b99482dfca22ee87d1297df9eaef3d60e8c0c014ee13305",
+    "solid_count": 1,
+    "volume_mm3": 120435.905,
+    "bounds": [
+      100.0,
+      250.0,
+      100.0
+    ],
+    "face_count": 1140
+  },
+  "Lset": {
+    "file": "L_Lattice_Assembly_REFERENCE.step",
+    "sha256": "b510fd965df591e61f699db794e3e1619745625996abc8a2d55ab53370bce483",
+    "solid_count": 2,
+    "volume_mm3": 130598.198,
+    "bounds": [
+      100.0,
+      250.0,
+      100.0
+    ],
+    "face_count": 1148
+  },
+  "lattice": {
+    "holes_per_side": 62,
+    "holes_front": 16,
+    "opening_width_mm": 11.6,
+    "opening_height_mm": 14.0,
+    "min_hole_to_hole_ligament_mm": 4.4,
+    "roof_angle_from_horizontal_deg": 50.36,
+    "open_area_mm2": 11368.0,
+    "cut_volume_mm3": 15915.203,
+    "floor_closed": true,
+    "divider_insert_poses": 25,
+    "divider_overlap_mm3": 0,
+    "estimated_saved_petg_g_vs_solid_parent": 20.1
   }
 }

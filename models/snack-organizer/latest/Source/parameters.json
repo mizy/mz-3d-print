@@ -1,1 +1,43 @@
-{"width":76,"depth":170,"height":48,"wall":2.2,"floor":2.4,"corner":5,"relief":0.8,"mouth_width":37,"mouth_depth":10,"frame_line":1.15,"frame_inset":2.65,"divider_thick":2.2,"divider_clearance_x_total":0.7,"divider_slot_clearance_total":0.45,"divider_positions_fraction":[0.27,0.43,0.59,0.75,0.87]}
+{
+  "width": 100,
+  "depth": 250,
+  "height": 100,
+  "wall": 1.4,
+  "floor": 1.6,
+  "corner": 5,
+  "relief": 0.8,
+  "mouth_width": 49,
+  "mouth_depth": 24,
+  "frame_line": 1.15,
+  "frame_inset": 2.65,
+  "divider_thick": 1.6,
+  "divider_clearance_x_total": 0.7,
+  "divider_slot_clearance_total": 0.45,
+  "divider_positions_fraction": [
+    0.27,
+    0.43,
+    0.59,
+    0.75,
+    0.87
+  ],
+  "lattice": {
+    "hole_width": 11.6,
+    "hole_height": 14.0,
+    "pitch": 16.65,
+    "side_rows": [
+      14,
+      28,
+      42,
+      56,
+      70,
+      83
+    ],
+    "front_rows": [
+      13,
+      29,
+      45,
+      61
+    ],
+    "minimum_ligament": 2.4
+  }
+}
