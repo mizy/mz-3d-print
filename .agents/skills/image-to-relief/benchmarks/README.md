@@ -153,3 +153,20 @@ blender --factory-startup --background --disable-autoexec --python-exit-code 1 \
 ```
 
 [结果](cast-shadow-v1.json)：两个位置的阴影互不重叠。默认模型分别把约 63% 和 63% 的阴影像素误挖超过 0.005 mm；未约束细纹模型既挖沟也起凸，阴影区 95 分位绝对误差约 0.081–0.083 mm。粗形的误差有时方向相反，所以只看“误挖率”会漏掉假凸纹。这里是模型输出毫米值，不是物理实测。
+
+### 实测微凹坑：NASA Langley 钛圆片
+
+[NASA NTRS 20240002767](https://ntrs.nasa.gov/citations/20240002767) 将光学纹理和轮廓高度测在同一块 21 mm 圆片并配准；7.4 µm/像素，实测高度量化间隔 0.01 mm。发布的高度 TIFF 虽文档称单精度，实际为 float64，需要 `tifffile`。高度 CSV 的单位为毫米，凹坑低于参考平面。整件只作外部留出；不训练、不从图片亮度推导真值。这里是仪器采集的真实光学图，不是自然光拍摄的人像或石雕。
+
+从 NASA 数据说明链接下载 `TTT_AM_315400_profilometry.zip`（SHA-256 `f64d9139042ba7adc0a7d6a4174a52c9745a7264d0dc1ddb6866d2f1d19913b0`）及 `disk_profilometry_top_height_metadata.csv`；不要下载 CT。将两个原始 TIFF 解压到 `/tmp/nasa-source`，并将高度 CSV 原样保存为 `height.csv`。准备器校验三份源文件哈希。几何 Python 需有 Pillow、NumPy、SciPy 和 tifffile。
+
+```sh
+./relief prepare-nasa-pits /tmp/nasa-source /tmp/nasa-pits
+./relief benchmark-nasa-pits /tmp/nasa-pits .runtime/mesh-v2/labels \
+  .runtime/model benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors /tmp/nasa-pits-report.json
+```
+
+测前锁定 15 个 256×256 原分辨率裁片，共 58 个凹坑连通区域（真实深度至少 0.03 mm，保留内部有足够像素的区域，不是论文手描的 18 个）。对照在凹坑附近选真值距参考平面 ≤ 0.01 mm、亮度与坑内落在相同分箱的暗区。每次推理只给一张光学裁片；测凹坑内的中位高度减同裁片平面中位高度，各坑等权。阈值设为 0.03 mm，是测量量化间隔的三倍。模型值是导出前的标称毫米值，**不是这台打印机的可打印精度或已交付 STL 的实测值**。
+
+[固定结果](nasa-pits-v1.json)：真凹坑中位深度 0.050 mm，默认 Native 反而预测为中位凸起 0.030 mm，58 个无一过检出线。较早的细纹实验头检出 33 个（56.9%），同时误挖 16.2% 的暗平面；后来加入实拍坡向的实验头只检出 8 个（13.8%），深度误差还不如全平。独立的采样审计显示，居中 2304 像素视野缩为 256 时，806 个触及凹坑的采样格只有 250 格被面积平均后仍达到 0.03 mm；这不是模型或 STL 的分数，不能把裁片分数当成整图分数。不改应用权重，后续用它补充而不是替代曲面纹样、错光与公制校准板。
