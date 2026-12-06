@@ -48,3 +48,13 @@
 ```
 
 输入校准板照片，并把 STL 宽度设为校准板的 40 mm。脚本独立回读送去打印的三角面：校验字节哈希、单一封闭实体、整面平背和最小底厚，再重投影量取局部槽深。它不看模型内部的高度阵列，不做切片。Native 基线两个光向生成的 STL 都通过几何检查，但 0.219 mm 的裸槽实际成为约 0.002–0.003 mm 微凸，带漆槽只剩不到 0.005 mm。说明损失在预测，不是 STL 的网格精度。
+
+### 控制粗形滤波尺度
+
+```bash
+./relief benchmark-prior-scale .runtime/mesh-v2/labels .runtime/model .runtime/opposed-calibration \
+  /tmp/prior-scale.json --native-coarse checkpoints/native-coarse.safetensors \
+  --native-detail checkpoints/native-detail.safetensors --scan /tmp/smk2032 --scan /tmp/smk2033
+```
+
+旧方法固定 13 像素，换图尺寸就会改变粗细分界。仅在六个训练对象上做留一对象交叉验证，同时模拟三种画幅和采样；比较固定像素、比例尺度和两个物理尺度。由训练验证选出约 18% 画面宽度的分界，锁定尺度和权重后才跑馆藏组和凹槽板。相同渲染、相同评分：两件 SMK 的中心高度 MAE 对固定尺度分别从 0.2160 → 0.2110 mm、0.2363 → 0.2300 mm（降低 2.3%、2.7%）。边坡只小幅改善，仍比未校准通用深度弱；两种光照下的槽方向仍不对。不替换任何网页权重。
