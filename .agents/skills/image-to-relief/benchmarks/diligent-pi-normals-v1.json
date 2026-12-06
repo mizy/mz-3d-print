@@ -1,0 +1,290 @@
+{
+  "method": "real-photo-scan-normal-directions-v1",
+  "fixture": {
+    "source": "https://photometricstereo.github.io/diligentpi.html",
+    "download": "https://www.kaggle.com/datasets/zaiyanyang/diligent-pi",
+    "split": "external_holdout_only",
+    "input_kind": "real registered single light photographs",
+    "license_reported_by_distribution": "CC BY-SA 4.0",
+    "note": "Uses measured normals, not absolute depth. No downloaded pixel or scan assets are included in the repository.",
+    "objects": [
+      {
+        "object": "Astro",
+        "group": "DiLiGenT-Pi held out",
+        "frames": [
+          {
+            "exposure": "001",
+            "rgb_sha256": "a2eda49dd3d56b41525f0fe7acb419ae6a97ba99480622174c676fb208135aaa",
+            "local_photo_sha256": "8c6b46580ab9a2e11a8843e20c4e91ad6dbe3c28b66a249a62e0c50f5fd281b3",
+            "direction_camera": [
+              0.0701722,
+              0.154964,
+              0.985425
+            ],
+            "exposure_clip": 1.0
+          },
+          {
+            "exposure": "018",
+            "rgb_sha256": "8a966fe231d7dbe73a4671cc4b2136b227696bf6875c82644a31d14b30489dfd",
+            "local_photo_sha256": "fe5d11a3684a998ffe883ce2341f63099142262cd8973d1b943eaf521e65a558",
+            "direction_camera": [
+              -0.0558367,
+              0.583494,
+              0.810196
+            ],
+            "exposure_clip": 0.24841666221618652
+          },
+          {
+            "exposure": "030",
+            "rgb_sha256": "146e2ef9f6a8256155e1666ae643b09aa4bd5c5054013926c5b47326c3abfeee",
+            "local_photo_sha256": "8a71dc95f22211d6cb0721f322ff3c4fd70353529571f2b08a242b8ca73c8ee4",
+            "direction_camera": [
+              0.0752643,
+              0.731139,
+              0.678064
+            ],
+            "exposure_clip": 0.2175000011920929
+          }
+        ],
+        "original_normal_sha256": "ee290469a857dfc49d82a7d9175b9573631a80adf88b853fa663da973baf2fc2",
+        "native_mask_sha256": "a4b3371e33a44b663eb1f8b2272ef5ccbc58d7dc924b63b50cbb01a04736d08d",
+        "evaluated_normal_sha256": "115a2ab138fdc1507d6c5d2c02fc6d46a47aeaf0651200145dd4c9a7ea266604",
+        "camera_curl_check": {
+          "camera_y_up": 0.043708495795726776,
+          "alternate_camera_y_down": 0.10389164090156555
+        },
+        "valid_pixels": 54506,
+        "grid_xy": [
+          448,
+          448
+        ]
+      },
+      {
+        "object": "Bagua-R",
+        "group": "DiLiGenT-Pi held out",
+        "frames": [
+          {
+            "exposure": "001",
+            "rgb_sha256": "509f7f2b2b675ae65b91e3862c19957d14cfc7a04357a7d7bd8de060c133bf37",
+            "local_photo_sha256": "c98e653011e97c26ca5da475bff9b7653825bcb509d9894cc5023d9badf68a3d",
+            "direction_camera": [
+              0.0643779,
+              0.137535,
+              0.988403
+            ],
+            "exposure_clip": 0.7872495651245117
+          },
+          {
+            "exposure": "018",
+            "rgb_sha256": "95360e759aa288dca7c0c3ca7c3ce898fe38d9a2e6112082aba7352ea62f41fd",
+            "local_photo_sha256": "eb38d906a44d5bdf074e37c0f85439eb4f7654c685d8e367d0778e326bae7d47",
+            "direction_camera": [
+              -0.0447464,
+              0.576109,
+              0.816147
+            ],
+            "exposure_clip": 0.635767936706543
+          },
+          {
+            "exposure": "030",
+            "rgb_sha256": "ebccb3d94976b4c663a609eae89189631a23d29f08bb60b14a37fca56a6f8cef",
+            "local_photo_sha256": "76aefa85c64a976dc0fb4a70c1ecc70ab0bff3bf3437d6f3c7bb4d8fe0e68a5a",
+            "direction_camera": [
+              0.0995954,
+              0.724085,
+              0.682482
+            ],
+            "exposure_clip": 0.5627712607383728
+          }
+        ],
+        "original_normal_sha256": "ae2159a0112f095f7386ec889d4d7ac5451362dc9e965fb6dca2e2e8a7509526",
+        "native_mask_sha256": "8f07391f053fbd7175e2dfd80382e651b63c55fabcf29195a312d1cb5d356e22",
+        "evaluated_normal_sha256": "f0d417021869a64880b398c833345e971136d9d2a0160290a733467e47b9943f",
+        "camera_curl_check": {
+          "camera_y_up": 0.0949649065732956,
+          "alternate_camera_y_down": 0.21829400956630707
+        },
+        "valid_pixels": 47918,
+        "grid_xy": [
+          448,
+          448
+        ]
+      }
+    ]
+  },
+  "checkpoint_sha256": {
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "weights": "4c532b77eb42789b9379b38588d9addc357d3cd421eac30c37fbe6f4e63504ec",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "depth_model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "results": {
+    "Astro": {
+      "001": {
+        "baseline": {
+          "gradient_cosine_mean": 0.16136325895786285,
+          "signed_gradient_agreement": 0.5881254169446297,
+          "active_predicted_slope_fraction": 0.9999733155436958,
+          "valid_edge_pixels": 37475
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": 0.15814897418022156,
+          "signed_gradient_agreement": 0.5799866577718479,
+          "active_predicted_slope_fraction": 0.9987725150100066,
+          "valid_edge_pixels": 37475
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.10114780813455582,
+          "signed_gradient_agreement": 0.44405603735823884,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 37475
+        },
+        "guard": {
+          "gradient_cosine_mean": 0.006466987077146769,
+          "signed_gradient_agreement": 0.4999066044029353,
+          "active_predicted_slope_fraction": 0.9999466310873916,
+          "valid_edge_pixels": 37475
+        }
+      },
+      "018": {
+        "baseline": {
+          "gradient_cosine_mean": -0.08641377836465836,
+          "signed_gradient_agreement": 0.45155436957971984,
+          "active_predicted_slope_fraction": 0.9999733155436958,
+          "valid_edge_pixels": 37475
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": 0.23374103009700775,
+          "signed_gradient_agreement": 0.6196664442961974,
+          "active_predicted_slope_fraction": 0.9992261507671781,
+          "valid_edge_pixels": 37475
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.24445317685604095,
+          "signed_gradient_agreement": 0.3685390260173449,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 37475
+        },
+        "guard": {
+          "gradient_cosine_mean": -0.07912140339612961,
+          "signed_gradient_agreement": 0.45686457638425615,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 37475
+        }
+      },
+      "030": {
+        "baseline": {
+          "gradient_cosine_mean": -0.1740504801273346,
+          "signed_gradient_agreement": 0.4013075383589059,
+          "active_predicted_slope_fraction": 0.9999733155436958,
+          "valid_edge_pixels": 37475
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": 0.2489936202764511,
+          "signed_gradient_agreement": 0.6325817211474316,
+          "active_predicted_slope_fraction": 0.9988258839226151,
+          "valid_edge_pixels": 37475
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.1942836344242096,
+          "signed_gradient_agreement": 0.39671781187458305,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 37475
+        },
+        "guard": {
+          "gradient_cosine_mean": -0.033380813896656036,
+          "signed_gradient_agreement": 0.48226817878585726,
+          "active_predicted_slope_fraction": 0.9999733155436958,
+          "valid_edge_pixels": 37475
+        }
+      }
+    },
+    "Bagua-R": {
+      "001": {
+        "baseline": {
+          "gradient_cosine_mean": 0.18383240699768066,
+          "signed_gradient_agreement": 0.6045537240200672,
+          "active_predicted_slope_fraction": 0.9993935718617344,
+          "valid_edge_pixels": 36278
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": -0.06163332611322403,
+          "signed_gradient_agreement": 0.4513479243618722,
+          "active_predicted_slope_fraction": 0.9804013451678704,
+          "valid_edge_pixels": 36278
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.235233873128891,
+          "signed_gradient_agreement": 0.3625337670213352,
+          "active_predicted_slope_fraction": 0.9999448701692486,
+          "valid_edge_pixels": 36278
+        },
+        "guard": {
+          "gradient_cosine_mean": -0.2524692118167877,
+          "signed_gradient_agreement": 0.35266552731683115,
+          "active_predicted_slope_fraction": 0.9997519157616186,
+          "valid_edge_pixels": 36278
+        }
+      },
+      "018": {
+        "baseline": {
+          "gradient_cosine_mean": 0.05283680930733681,
+          "signed_gradient_agreement": 0.5255251116379073,
+          "active_predicted_slope_fraction": 0.9995865262693644,
+          "valid_edge_pixels": 36278
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": 0.19195011258125305,
+          "signed_gradient_agreement": 0.602872264182149,
+          "active_predicted_slope_fraction": 0.9955069187937593,
+          "valid_edge_pixels": 36278
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.1706615835428238,
+          "signed_gradient_agreement": 0.39800981310987377,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 36278
+        },
+        "guard": {
+          "gradient_cosine_mean": -0.11138975620269775,
+          "signed_gradient_agreement": 0.4327967363140195,
+          "active_predicted_slope_fraction": 0.9998621754231215,
+          "valid_edge_pixels": 36278
+        }
+      },
+      "030": {
+        "baseline": {
+          "gradient_cosine_mean": 0.006022217217832804,
+          "signed_gradient_agreement": 0.49815315066982746,
+          "active_predicted_slope_fraction": 0.9994211367771101,
+          "valid_edge_pixels": 36278
+        },
+        "frozen_prior": {
+          "gradient_cosine_mean": 0.22247670590877533,
+          "signed_gradient_agreement": 0.619686862561332,
+          "active_predicted_slope_fraction": 0.9976018523623132,
+          "valid_edge_pixels": 36278
+        },
+        "gated": {
+          "gradient_cosine_mean": -0.10181958973407745,
+          "signed_gradient_agreement": 0.4341198522520536,
+          "active_predicted_slope_fraction": 1.0,
+          "valid_edge_pixels": 36278
+        },
+        "guard": {
+          "gradient_cosine_mean": -0.06608864665031433,
+          "signed_gradient_agreement": 0.455262142345223,
+          "active_predicted_slope_fraction": 0.9999448701692486,
+          "valid_edge_pixels": 36278
+        }
+      }
+    }
+  },
+  "mean_capture_agreement": {
+    "baseline": 0.5115365518685097,
+    "frozen_prior": 0.5843569790534716,
+    "gated": 0.4006627179389049,
+    "guard": 0.44662729425818704
+  }
+}

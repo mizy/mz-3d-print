@@ -28,6 +28,14 @@ if [[ "${1:-}" == train-gated-detail ]]; then
   shift
   exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_gated_detail.py" "$@"
 fi
+if [[ "${1:-}" == prepare-pi-normals ]]; then
+  shift
+  exec "$py" "$root/scripts/prepare_pi_normals.py" "$@"
+fi
+if [[ "${1:-}" == benchmark-pi-normals ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_pi_normals.py" "$@"
+fi
 if [[ "${1:-}" == benchmark-gradient-guard ]]; then
   shift
   RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_gradient_guard.py" "$@"

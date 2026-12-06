@@ -100,3 +100,18 @@
 用事先锁定的坡度前 20% 作为保护边，要求修正后保持同向且至少保留 30% 坡度。直接投影到同一张可积高度场；迭代未达到约束时向冻结粗形衰减残差。报告同时列出原样 Native、冻结粗形、无约束细纹和加约束四个结果，不在实拍留出上选参数。
 
 实拍坡向一致率较无约束细纹从 62.6% 到 69.2%，但还低于冻结粗形的 72.3%，超出 2 个百分点回退容限。纯漆误槽缩小，裸槽仍然没量准，两块带漆槽深度也退步。在 164 个测试输入中有 68 个使用衰减回退；不能把这种压低修正量的做法当作真正找回细纹。保留实验和对照，不更换网页权重。下轮优先使用可独立解释的实测坡向训练信号，不调整留出门槛。
+
+### 同机位真实光照与实测法线：DiLiGenT-Pi
+
+[Wang 等 ICCV 数据集说明](https://photometricstereo.github.io/diligentpi.html) 和 [公开分发](https://www.kaggle.com/datasets/zaiyanyang/diligent-pi) 提供近似平面的实拍和扫描注册法线。分发页标记 CC BY-SA 4.0。只取两个对象 Astro、Bagua-R，每件固定三张不同灯向 001 / 018 / 030，每次只给模型一张图；6 次评估不是 6 件独立对象。对象和光源都未参与训练。对每张图应用统一曝光增益和 gamma，不用合成灯光。测量的是扫描给出的坡向而非法线积分伪造的公制深度，裸槽毫米门槛仍由原校准板检查。通过法线场可积性单独核验了行轴方向，不用模型结果决定真值符号。
+
+每个目录（例如 `/tmp/pi-source/Astro/`）放分发包中对应 `DiLiGenT-Pi_gt/对象/Normal_gt.mat`、`mask.png`，以及 `DiLiGenT-Pi_release_mat/对象/` 下的 3 张 MAT、`filenames.txt`、`light_directions.txt`。不随仓库发布图像或扫描，只记录下载校验和与评分。
+
+```bash
+./relief prepare-pi-normals /tmp/pi-source /tmp/pi-held
+./relief benchmark-pi-normals /tmp/pi-held .runtime/mesh-v2/labels .runtime/model \
+  benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors /tmp/pi-report.json
+```
+
+这组实拍的有效边缘坡向一致率：Native 51.2%，冻结粗形 58.4%，无约束细纹 40.1%，加方向约束 44.7%。与 RRD 的结论同向：约束能挡掉一部分细纹错误，但不能让细纹预测胜过原粗形。两套实测数据继续仅用于外部评估，不用于调参；模型和网页权重保持。
