@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from torch.nn import functional as F
-from safetensors.torch import save_file
+from safetensors.torch import load_file, save_file
 from intuition_relief import load_model
 from intuition_native import ARCH,Local,global_stage,smooth
 from train_mesh_relief import assets
@@ -77,10 +77,20 @@ def illustration(rng):
         sal=np.maximum(sal,np.hypot(*np.gradient(m)))
     return rgb.transpose(2,0,1).astype(np.float32),z,np.clip(sal*2,0,1)
 
+def flank_profile(field, mask):
+    # Broad local context, not unrelated background, defines the groove shoulder.
+    center = (mask >= .72).float()
+    inside = (mask >= .08).float()
+    shoulder = F.max_pool2d(inside, 13, stride=1, padding=6) - inside
+    average = lambda w: (field*w).sum((-2,-1)) / w.sum((-2,-1)).clamp_min(1)
+    return average(center)-average(shoulder)
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for n in ('labels','coarse','output'):p.add_argument(n,type=Path)
     p.add_argument('--steps',type=int,default=680)
+    p.add_argument('--profile-focus',action='store_true')
+    p.add_argument('--start',type=Path,help='Warm start from a matching detail checkpoint')
     a=p.parse_args()
     if a.steps<1 or a.output.exists():p.error('Provide a new output and positive steps')
     a.output.parent.mkdir(parents=True,exist_ok=True)
@@ -90,9 +100,16 @@ def main():
     data=assets(a.labels)
     fields=[r[2] for r in data['train']]
     net=Local()
+    weights_from_parts=sha256(a.coarse.read_bytes()).hexdigest()
+    if a.start:
+        from safetensors import safe_open
+        with safe_open(a.start, framework="pt", device="cpu") as f:
+            meta = f.metadata() or {}
+        if meta.get("architecture") != ARCH or meta.get("coarse_sha256") != weights_from_parts:
+            p.error("Warm start does not match architecture and coarse weights")
+        net.load_state_dict(load_file(a.start))
     opt=torch.optim.AdamW(net.parameters(),lr=.0015)
     sched=torch.optim.lr_scheduler.CosineAnnealingLR(opt,a.steps,.0003)
-    weights_from_parts=sha256(a.coarse.read_bytes()).hexdigest()
     for i in range(a.steps):
         rows=lines(rng)
         rows.extend((mesh(rng,fields,i),mesh(rng,fields,i+3),illustration(rng)))
@@ -107,10 +124,17 @@ def main():
         loss=loss+.27*sum((torch.diff(e,dim=t).abs()*(1+8*torch.diff(z,dim=t).abs())).mean() for t in (-1,-2))
         loss=loss+.5*((e[:8]*m[:8]).sum((-2,-1))/m[:8].sum((-2,-1)).clamp_min(1)).abs().mean()
         loss=loss+.09*(d[:4]-d[4:8]).abs().mean()
+        if a.profile_focus:
+            # Equal attention to paint/non-geometric, groove and ridge. The network
+            # still receives each illumination as an independent single image.
+            loss=loss+2.2*F.smooth_l1_loss(
+                flank_profile((c+d)[:8],m[:8]),flank_profile(z[:8],m[:8]),beta=.045)
         opt.zero_grad(set_to_none=True);loss.backward();opt.step();sched.step()
         if (i+1)%max(1,a.steps//5)==0:print(i+1,float(loss.detach()),flush=True)
     save_file(net.eval().state_dict(),a.output,metadata={'architecture':ARCH,
         'coarse_sha256':weights_from_parts,'steps':str(a.steps),'seed':'4309',
+        'objective':'profile-focus' if a.profile_focus else 'v2',
+        'start_sha256':sha256(a.start.read_bytes()).hexdigest() if a.start else '',
         'assets':','.join(x[0] for x in data['train'])})
 if __name__=='__main__':
     main()

@@ -44,6 +44,16 @@ description: 在本机离线把照片、国风纹样或已知深度图转换为�
 
 该后端保留预测的相对凹凸，不用分位裁剪来把对比度拉满；浮雕跨度超限才统一缩幅。保留最小底厚并输出预览、16 位图和 JSON，其中记录底面参考高度与缩放比。毫米标定来自训练，不代表从任意照片恢复了真实尺寸。实验后端不替换默认。
 
+## 本机网页
+
+```bash
+./relief web
+```
+
+打开 <http://127.0.0.1:8766/>。选择 PNG/JPEG/WebP，输入宽、最小底厚和浮雕高度上限。默认使用仓库自训的实验权重（细槽尚未过几何验收）；也可选已经安装在本机的通用深度模型。在本机 WebGPU 浏览器中用原版 mz-3d-viewer 查看与下载同一份 STL。没有 WebGPU 时保留下载及两向打光图。网页只监听回环地址；不发给云服务，不应作为公网服务部署。输入图预测后删除，输出在临时目录中，在会话内保留至多 30 分钟 / 最近 8 份，服务退出即清理。没有切片或发送打印机。
+
+需重建查看器时运行 web/build-viewer.sh /path/to/mz-3d-viewer /path/to/esbuild（已安装对应 checkout 的依赖）。固定源版本、许可和构建物随网页提交。用 node web/smoke.cjs 校准图.png 验证真实页面；需要 Playwright，已有本机 Chrome 可设置 CHROME 环境变量。
+
 ## 首次部署或换机器
 
 这台 Mac 已接入本地模型。新机器可在此目录用 Python 3.12–3.14 新建 `.venv`，安装 `requirements.txt`（安装时需要联网，或使用本地包缓存）。用 `.venv/bin/python scripts/setup_model.py` 校验并复制已有权重；没有缓存时，可显式加 `--download` 下载固定版本，或以 `--from-dir` 导入校验一致的本地副本。权重放在不入 Git 的 `.runtime/model/`。需要分别指定现有环境时用 `RELIEF_PYTHON` 和 `RELIEF_INFERENCE_PYTHON`，前者需要 NumPy/Pillow，后者需要 NumPy/PyTorch/Transformers。引擎默认自动选 MPS，否则 CPU，不需要 NVIDIA。

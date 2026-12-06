@@ -12,6 +12,14 @@ if [[ -z "${RELIEF_INFERENCE_PYTHON:-}" && "$py" != "$root/.venv/bin/python" && 
   IFS= read -r RELIEF_INFERENCE_PYTHON < "$root/.runtime/inference-python"
   export RELIEF_INFERENCE_PYTHON
 fi
+if [[ "${1:-}" == benchmark-native ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_native.py" "$@"
+fi
+if [[ "${1:-}" == web ]]; then
+  shift
+  exec "$py" "$root/scripts/serve_relief.py" "$@"
+fi
 if [[ "${1:-}" == train ]]; then
   shift
   exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_detail.py" train "$@"

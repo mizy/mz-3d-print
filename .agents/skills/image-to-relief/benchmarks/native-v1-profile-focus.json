@@ -1,0 +1,115 @@
+{
+  "suite": "native-one-image-v1",
+  "synthetic_only": true,
+  "note": "The same underlying board is independently presented as one RGB image at each light. No image here was used for training.",
+  "checkpoint_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "baseline": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+    "candidate": "d2ae73fab06920550d7d437c99d6718ae076061a7b6c4eaff9781a40e9d27b5c"
+  },
+  "calibration_sha256": {
+    "truth.npz": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+    "first.png": "7b2d4aefe6ceec4c5fe522f2be49c5745859aab5255b39b97ecea2320da8a0b3",
+    "opposite.png": "1859f7b3f11df7c851058a1c710455d58602745e372a7612bf1b8b02f21bf88d"
+  },
+  "holdout_labels_sha256": {
+    "kui": "f9fc683a4ffc95b0facd5892c9f94dbaa4c59df9b0b42a68ef07ca541f6ebcbe",
+    "melody": "9a7aa0605bdca5ad679b39b87bd52d12d161941d87f7cc989d24f9fae3500c73"
+  },
+  "metric_order": [
+    "mae_mm",
+    "centered_mae_mm",
+    "edge_slope_error_mm_per_px",
+    "correlation"
+  ],
+  "calibration_profiles_mm": {
+    "first": {
+      "blank": {
+        "truth": 0.0,
+        "baseline": 0.0014139115810394287,
+        "candidate": 0.0014393366873264313
+      },
+      "paint": {
+        "truth": 0.0,
+        "baseline": -0.005575031042098999,
+        "candidate": -0.01149699091911316
+      },
+      "groove": {
+        "truth": -0.21936620771884918,
+        "baseline": 0.0022208765149116516,
+        "candidate": 0.0023410841822624207
+      },
+      "painted_groove": {
+        "truth": -0.21936620771884918,
+        "baseline": -0.004609465599060059,
+        "candidate": -0.00990632176399231
+      }
+    },
+    "opposite": {
+      "blank": {
+        "truth": 0.0,
+        "baseline": 0.0014157406985759735,
+        "candidate": 0.0014366358518600464
+      },
+      "paint": {
+        "truth": 0.0,
+        "baseline": -0.005578085780143738,
+        "candidate": -0.011504951864480972
+      },
+      "groove": {
+        "truth": -0.21936620771884918,
+        "baseline": 0.003172248601913452,
+        "candidate": 0.0027180537581443787
+      },
+      "painted_groove": {
+        "truth": -0.21936620771884918,
+        "baseline": -0.0034642070531845093,
+        "candidate": -0.009458385407924652
+      }
+    }
+  },
+  "whole_object_holdout": {
+    "kui": {
+      "category": "pattern",
+      "images": 72,
+      "baseline": [
+        0.10492320358753204,
+        0.10338261382033427,
+        0.08054240658465359,
+        -0.025081892489450756
+      ],
+      "candidate": [
+        0.10505042214774424,
+        0.10353621726648675,
+        0.08058436639193031,
+        -0.03295034392440078
+      ]
+    },
+    "melody": {
+      "category": "character",
+      "images": 72,
+      "baseline": [
+        0.23969881360729536,
+        0.10962751145578092,
+        0.1100471191522148,
+        0.12480974926602545
+      ],
+      "candidate": [
+        0.23964541984928978,
+        0.10949922694514196,
+        0.10996897084017594,
+        0.12828245873763222
+      ]
+    }
+  },
+  "acceptance": {
+    "baseline_profile_mae_mm": 0.21869607083499432,
+    "candidate_profile_mae_mm": 0.21578981541097164,
+    "profile_improved_at_least_0_01_mm": false,
+    "all_grooves_below_minus_0_03_mm": false,
+    "paint_abs_below_0_02_mm": true,
+    "no_holdout_centered_mae_regression_over_0_005_mm": true,
+    "no_holdout_edge_regression_over_0_003_mm_per_px": true
+  },
+  "passed_candidate_gate": false
+}
