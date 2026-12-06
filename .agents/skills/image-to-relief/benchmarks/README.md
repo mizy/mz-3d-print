@@ -11,3 +11,20 @@
 ```
 
 `native-v1-profile-focus.json` 是一次负结果：同一网络从基线再训练 900 步，并直接监督中心-肩部高度差。槽剖面 MAE 0.2187 → 0.2158 mm，低于改善门槛，裸槽近乎仍是平的。没有替换权重。下一优先项是加入独立的真实浮雕几何和可控照明，不在同一块板上反复调参。
+
+## 馆藏实物扫描：SMK 留出组
+
+丹麦国家美术馆馆藏 [KAS2032](https://api.smk.dk/api/v1/art/?object_number=KAS2032) 和 [KAS2033](https://api.smk.dk/api/v1/art/?object_number=KAS2033) 都来自同一组作品，合并成一个外部留出组。馆方提供的 CC0 数字资料可从 [KAS2032 原文件说明](https://commons.wikimedia.org/wiki/File:Ubekendt,_Kongernes_tilbedelse,_,_KAS2032,_Statens_Museum_for_Kunst,_3D_model.stl) 和 [KAS2033 原文件说明](https://commons.wikimedia.org/wiki/File:Ubekendt,_Fremstillingen_i_templet_og_flugten_til_Egypten,_,_KAS2033,_Statens_Museum_for_Kunst,_3D_model.stl) 下载；原始 STL 不入库。报告固定了实际下载字节的 SHA-256。单位按 STL 头为 mm，但它是数字扫描副本的坐标尺寸，不当作馆藏原件的实际尺寸。
+
+前面沿 −Y 对齐，保留扫描命中掩码和原坐标高度。用于打印的目标统一映射至 100 mm 宽、扫描第 1 至第 99 百分位相差 1.2 mm。**几何来自实物；四张输入是对原扫描正投影的合成打光，不是实拍。** 每次预测仍只看一张单图，避免把已知照明或者配对图给模型。没有用于优化模型或选超参。
+
+```bash
+./relief scan-holdout KAS2032.stl /tmp/smk2032 --facing=-y \
+  --object-id KAS2032 --group smk-pulpit-kas2032-33 \
+  --source-url 'https://api.smk.dk/api/v1/art/?object_number=KAS2032'
+./relief benchmark-scan /tmp/smk2032 checkpoints/native-coarse.safetensors \
+  checkpoints/native-detail.safetensors /path/to/candidate.safetensors \
+  /tmp/smk2032-report.json --depth-model-dir .runtime/model
+```
+
+本轮轮廓结论：旧 Native 和本次候选的中心高度误差都未胜过恒平对照。现有 Depth Anything V2 的边坡误差在两件上分别低约 15% 和 18%，但中心高度误差一好一差；不能因此升级默认。下一步优先把预训练深度用作粗形先验，再用单独的训练集学习毫米尺度和细纹残差；同时保留同一套凹槽/漆线门槛及外部留出组。

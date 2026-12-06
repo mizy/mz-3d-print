@@ -35,6 +35,10 @@ class LocalServer(ThreadingHTTPServer):
         self.results = {}
         self.lock = threading.Lock()
 
+    def service_actions(self):
+        with self.lock:
+            self.prune()
+
     def prune(self):
         for key, end in list(self.results.items()):
             if end <= time.monotonic() or len(self.results) > 8:
@@ -145,8 +149,10 @@ class Handler(BaseHTTPRequestHandler):
                         return self.json_response({"error": "图片比例超出 20:1，请先裁切"}, 400)
                     if float(width)*h/w > 250:
                         return self.json_response({"error": "等比例底板深度超过 250 mm，请减小宽度"}, 400)
-                    im.verify()
-            except Exception:
+                # Pillow may consume PNG chunks while reading EXIF. Verify a fresh decoder.
+                with Image.open(BytesIO(data)) as check:
+                    check.verify()
+            except (OSError, SyntaxError, ValueError, Image.DecompressionBombError):
                 return self.json_response({'error': '图片损坏或无法解码'}, 400)
             args = []
             if backend == 'native':

@@ -1,0 +1,189 @@
+{
+  "method": "real-surface-v1",
+  "note": "The mesh comes from a real scan; input images are synthetic relighting of a scaled front height field, not registered photographs.",
+  "fixture": {
+    "object_id": "KAS2033",
+    "holdout_group": "smk-pulpit-kas2032-33",
+    "split": "external_holdout",
+    "source_url": "https://api.smk.dk/api/v1/art/?object_number=KAS2033",
+    "scan_sha256": "4387fd5bcc151d8bc8e055acb2e767a95a95a2f27af6ca4631908a90834b6c94",
+    "input_kind": "real_scan_synthetic_relighting",
+    "facing": "-y",
+    "rect_native": [
+      4.882700146664866,
+      4.692600250244141,
+      92.69930278321262,
+      89.15940475463867
+    ],
+    "reference_native": -18.063367767333986,
+    "height_gain_mm_per_native_unit": 0.08627657710160541,
+    "bounds_native": [
+      [
+        0.004000000189989805,
+        0.0,
+        -26.34200096130371
+      ],
+      [
+        97.5780029296875,
+        93.85200500488281,
+        -0.006000000052154064
+      ]
+    ],
+    "coverage": 0.9993008369240968,
+    "grid_xy": [
+      448,
+      431
+    ],
+    "width_mm": 100.0,
+    "p01_p99_relief_span_mm": 1.2,
+    "lighting_azimuth_rad": [
+      0.24,
+      1.48,
+      3.38,
+      4.62
+    ]
+  },
+  "calibration_sha256": {
+    "height.npz": "7108696355df80bffff785c629491afdbd0ffa2d2f657d2ebb77868e89216681",
+    "lighting-0.png": "8cacfb608d05798a79e0df2a52eff8736431fc691dfb74afef27a8ac877337c5",
+    "lighting-1.png": "b1e97fe2107c1dcee4d8a443e74557121788f7d677e8e0e69cde4395cec60254",
+    "lighting-2.png": "74473851b588348bf64059c92dfdd6ac8472e25211ef7aa2d668a2cf6bb67fb2",
+    "lighting-3.png": "d09b618fbdf805a16359144f8e96e02d62778b032e20ca0d560bc7af837ba305"
+  },
+  "checkpoint_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "baseline": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+    "candidate": "d2ae73fab06920550d7d437c99d6718ae076061a7b6c4eaff9781a40e9d27b5c",
+    "depth_anything_v2_control": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+  },
+  "profiles": {
+    "baseline": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.25424978137016296,
+          "edge_slope_mae_mm_per_px": 0.029049286618828773,
+          "correlation": -0.037082672913634776
+        },
+        {
+          "centered_mae_mm": 0.2542618215084076,
+          "edge_slope_mae_mm_per_px": 0.029049044474959373,
+          "correlation": -0.03717668941305428
+        },
+        {
+          "centered_mae_mm": 0.25427865982055664,
+          "edge_slope_mae_mm_per_px": 0.029089603573083878,
+          "correlation": -0.037833057598795676
+        },
+        {
+          "centered_mae_mm": 0.2542746663093567,
+          "edge_slope_mae_mm_per_px": 0.029094690456986427,
+          "correlation": -0.03784387011302899
+        }
+      ],
+      "lighting_std_mm": 0.0001886461250251159,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.25426623225212097,
+        "edge_slope_mae_mm_per_px": 0.029070656280964613,
+        "correlation": -0.03748407250962843
+      },
+      "valid_samples": 192797,
+      "slope_samples": 74297
+    },
+    "candidate": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.25423571467399597,
+          "edge_slope_mae_mm_per_px": 0.029031522572040558,
+          "correlation": -0.037606563326810116
+        },
+        {
+          "centered_mae_mm": 0.2542763948440552,
+          "edge_slope_mae_mm_per_px": 0.029004499316215515,
+          "correlation": -0.03801544989224426
+        },
+        {
+          "centered_mae_mm": 0.25429511070251465,
+          "edge_slope_mae_mm_per_px": 0.029075799509882927,
+          "correlation": -0.03726490116889165
+        },
+        {
+          "centered_mae_mm": 0.2542523145675659,
+          "edge_slope_mae_mm_per_px": 0.02910509705543518,
+          "correlation": -0.03684690328340989
+        }
+      ],
+      "lighting_std_mm": 0.0015773993218317628,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.25426488369703293,
+        "edge_slope_mae_mm_per_px": 0.029054229613393545,
+        "correlation": -0.03743345441783898
+      },
+      "valid_samples": 192797,
+      "slope_samples": 74297
+    },
+    "flat_control": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.2535263001918793,
+          "edge_slope_mae_mm_per_px": 0.029074445366859436,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.2535263001918793,
+          "edge_slope_mae_mm_per_px": 0.029074445366859436,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.2535263001918793,
+          "edge_slope_mae_mm_per_px": 0.029074445366859436,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.2535263001918793,
+          "edge_slope_mae_mm_per_px": 0.029074445366859436,
+          "correlation": 0.0
+        }
+      ],
+      "lighting_std_mm": 0.0,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.2535263001918793,
+        "edge_slope_mae_mm_per_px": 0.029074445366859436,
+        "correlation": 0.0
+      },
+      "valid_samples": 192797,
+      "slope_samples": 74297
+    },
+    "depth_anything_v2_control": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.22875172551907796,
+          "edge_slope_mae_mm_per_px": 0.02436215569891112,
+          "correlation": 0.518536288917596
+        },
+        {
+          "centered_mae_mm": 0.28253662690845455,
+          "edge_slope_mae_mm_per_px": 0.02589298806889373,
+          "correlation": 0.4798580041798575
+        },
+        {
+          "centered_mae_mm": 0.24007137500565043,
+          "edge_slope_mae_mm_per_px": 0.023517223639616096,
+          "correlation": 0.5976109097544444
+        },
+        {
+          "centered_mae_mm": 0.2212868450278327,
+          "edge_slope_mae_mm_per_px": 0.0210812451214343,
+          "correlation": 0.6846469707836954
+        }
+      ],
+      "lighting_std_mm": 0.06535247558404131,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.2431616431152539,
+        "edge_slope_mae_mm_per_px": 0.02371340313221381,
+        "correlation": 0.5701630434088983
+      },
+      "valid_samples": 192797,
+      "slope_samples": 74297
+    }
+  }
+}

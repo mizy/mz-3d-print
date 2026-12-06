@@ -1,0 +1,189 @@
+{
+  "method": "real-surface-v1",
+  "note": "The mesh comes from a real scan; input images are synthetic relighting of a scaled front height field, not registered photographs.",
+  "fixture": {
+    "object_id": "KAS2032",
+    "holdout_group": "smk-pulpit-kas2032-33",
+    "split": "external_holdout",
+    "source_url": "https://api.smk.dk/api/v1/art/?object_number=KAS2032",
+    "scan_sha256": "4521d8203ef35fe577c400d248792e090aaa3c0e68c2135e41b44eb855696d7a",
+    "input_kind": "real_scan_synthetic_relighting",
+    "facing": "-y",
+    "rect_native": [
+      6.499900054931641,
+      5.7315002441406255,
+      123.49810104370117,
+      108.89850463867187
+    ],
+    "reference_native": -21.743287353515626,
+    "height_gain_mm_per_native_unit": 0.06796471584643039,
+    "bounds_native": [
+      [
+        0.0,
+        0.0,
+        -27.535999298095703
+      ],
+      [
+        129.9980010986328,
+        114.6300048828125,
+        -0.0
+      ]
+    ],
+    "coverage": 1.0,
+    "grid_xy": [
+      448,
+      395
+    ],
+    "width_mm": 100.0,
+    "p01_p99_relief_span_mm": 1.2,
+    "lighting_azimuth_rad": [
+      0.24,
+      1.48,
+      3.38,
+      4.62
+    ]
+  },
+  "calibration_sha256": {
+    "height.npz": "bd3a6a8f5ca2928750b9543435189e1f7ddc775f137a6aa7f141892fe71ade63",
+    "lighting-0.png": "c080a745a3270c042e8d1963eccffc5041f1936c1dc5eeedd4ab1473851aff6c",
+    "lighting-1.png": "e99836c126400444b596839f06f0d0f128ed2abe15ca73abbbb0eb9857a01b17",
+    "lighting-2.png": "a40ecb1bd97c2708d1b89bef02ac8c7cc771e98ba34dda52a5b521104a61a979",
+    "lighting-3.png": "0cb669cb0194822dcd690ced43538c8360f57841c5e81dbd55883ab566ea3071"
+  },
+  "checkpoint_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "baseline": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+    "candidate": "d2ae73fab06920550d7d437c99d6718ae076061a7b6c4eaff9781a40e9d27b5c",
+    "depth_anything_v2_control": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+  },
+  "profiles": {
+    "baseline": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.22876860201358795,
+          "edge_slope_mae_mm_per_px": 0.03430735319852829,
+          "correlation": -0.09739958260703453
+        },
+        {
+          "centered_mae_mm": 0.22876927256584167,
+          "edge_slope_mae_mm_per_px": 0.03430422395467758,
+          "correlation": -0.09740058172042054
+        },
+        {
+          "centered_mae_mm": 0.22880342602729797,
+          "edge_slope_mae_mm_per_px": 0.03435130789875984,
+          "correlation": -0.09866979600204152
+        },
+        {
+          "centered_mae_mm": 0.22881214320659637,
+          "edge_slope_mae_mm_per_px": 0.034362711012363434,
+          "correlation": -0.09888292925010816
+        }
+      ],
+      "lighting_std_mm": 0.00023466115817427635,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.228788360953331,
+        "edge_slope_mae_mm_per_px": 0.03433139901608229,
+        "correlation": -0.09808822239490118
+      },
+      "valid_samples": 176960,
+      "slope_samples": 72907
+    },
+    "candidate": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.22876521944999695,
+          "edge_slope_mae_mm_per_px": 0.034266818314790726,
+          "correlation": -0.09772305617312965
+        },
+        {
+          "centered_mae_mm": 0.22873945534229279,
+          "edge_slope_mae_mm_per_px": 0.034238625317811966,
+          "correlation": -0.09806451704596005
+        },
+        {
+          "centered_mae_mm": 0.22875645756721497,
+          "edge_slope_mae_mm_per_px": 0.0343191921710968,
+          "correlation": -0.09670113965095864
+        },
+        {
+          "centered_mae_mm": 0.22879140079021454,
+          "edge_slope_mae_mm_per_px": 0.034349679946899414,
+          "correlation": -0.09687692879020086
+        }
+      ],
+      "lighting_std_mm": 0.001989745767787099,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.2287631332874298,
+        "edge_slope_mae_mm_per_px": 0.03429357893764973,
+        "correlation": -0.0973414104150623
+      },
+      "valid_samples": 176960,
+      "slope_samples": 72907
+    },
+    "flat_control": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.22466668486595154,
+          "edge_slope_mae_mm_per_px": 0.034322623163461685,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.22466668486595154,
+          "edge_slope_mae_mm_per_px": 0.034322623163461685,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.22466668486595154,
+          "edge_slope_mae_mm_per_px": 0.034322623163461685,
+          "correlation": 0.0
+        },
+        {
+          "centered_mae_mm": 0.22466668486595154,
+          "edge_slope_mae_mm_per_px": 0.034322623163461685,
+          "correlation": 0.0
+        }
+      ],
+      "lighting_std_mm": 0.0,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.22466668486595154,
+        "edge_slope_mae_mm_per_px": 0.034322623163461685,
+        "correlation": 0.0
+      },
+      "valid_samples": 176960,
+      "slope_samples": 72907
+    },
+    "depth_anything_v2_control": {
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.25544660878780756,
+          "edge_slope_mae_mm_per_px": 0.02928884785101549,
+          "correlation": 0.2519420250083246
+        },
+        {
+          "centered_mae_mm": 0.29182137911673234,
+          "edge_slope_mae_mm_per_px": 0.032720449378357254,
+          "correlation": 0.2373310332517284
+        },
+        {
+          "centered_mae_mm": 0.26854553181157387,
+          "edge_slope_mae_mm_per_px": 0.02736768069346469,
+          "correlation": 0.39301941087795766
+        },
+        {
+          "centered_mae_mm": 0.23346586942001826,
+          "edge_slope_mae_mm_per_px": 0.027063667846054212,
+          "correlation": 0.44231820502356795
+        }
+      ],
+      "lighting_std_mm": 0.09154450436346233,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.262319847284033,
+        "edge_slope_mae_mm_per_px": 0.029110161442222914,
+        "correlation": 0.33115266854039466
+      },
+      "valid_samples": 176960,
+      "slope_samples": 72907
+    }
+  }
+}
