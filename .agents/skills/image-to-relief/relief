@@ -24,6 +24,14 @@ if [[ "${1:-}" == benchmark-prior ]]; then
   shift
   RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_prior.py" "$@"
 fi
+if [[ "${1:-}" == train-gated-detail ]]; then
+  shift
+  exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/train_gated_detail.py" "$@"
+fi
+if [[ "${1:-}" == benchmark-gated-detail ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_gated_detail.py" "$@"
+fi
 if [[ "${1:-}" == benchmark-prior-scale ]]; then
   shift
   RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_prior_scale.py" "$@"

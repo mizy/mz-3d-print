@@ -58,3 +58,19 @@
 ```
 
 旧方法固定 13 像素，换图尺寸就会改变粗细分界。仅在六个训练对象上做留一对象交叉验证，同时模拟三种画幅和采样；比较固定像素、比例尺度和两个物理尺度。由训练验证选出约 18% 画面宽度的分界，锁定尺度和权重后才跑馆藏组和凹槽板。相同渲染、相同评分：两件 SMK 的中心高度 MAE 对固定尺度分别从 0.2160 → 0.2110 mm、0.2363 → 0.2300 mm（降低 2.3%、2.7%）。边坡只小幅改善，仍比未校准通用深度弱；两种光照下的槽方向仍不对。不替换任何网页权重。
+
+### 冻结粗形、训练带几何置信度的细纹
+
+```bash
+./relief train-gated-detail .runtime/mesh-v2/labels .runtime/model \
+  benchmarks/real-scan-depth-prior-v1.json /tmp/train-cache.npz /tmp/gated.safetensors
+./relief benchmark-gated-detail .runtime/mesh-v2/labels .runtime/opposed-calibration \
+  .runtime/model benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors \
+  /tmp/gated-benchmark.json --scan /tmp/smk2032 --scan /tmp/smk2033 \
+  --surfaces /tmp/gated-surfaces
+```
+
+残差头从 RGB 的局部明暗、坡度和固定粗形推断带正负的毫米细节，并用另一个头估计该处是否是真几何。训练含相同几何形状的纯漆／裸槽／带漆槽／凸线对照；每次输入一张图。整件留出与馆藏均未训练。这个试验固定上一轮 13 像素粗形（未切换到上文的归一化尺度），这样能单独检验细纹分支。训练权重和中间 STL 不放进仓库。
+
+独立校准的槽深剖面 MAE 由 0.2187 降到 0.1933 mm（降低 11.6%）；交付 STL 中的带漆槽确实达到 −0.055 / −0.044 mm，旧版不足 0.005 mm。但裸槽仍只有 0.003 / 0.001 mm，第二光向把纯漆误挖成 0.022 mm，**不晋级**。两件 SMK 的边坡和中心误差没有越过回退容许值，不能取代槽形硬条件。下一轮测试训练时使用反向光的一致性，推理仍只需要单张；并继续找独立的浅槽实拍＋几何参考。

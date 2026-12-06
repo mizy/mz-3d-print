@@ -1,0 +1,33 @@
+{
+  "file_sha256": "a8db03a845d0216fa362bf1e6c21e23143d8eaa63aa16858d9d23edeb2a07e92",
+  "truth_sha256": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+  "triangles": 297974,
+  "dimension_xyz_mm": [
+    40.0,
+    40.0,
+    1.7901633977890015
+  ],
+  "flat_back": true,
+  "closed_single_solid": true,
+  "min_plate_thickness_mm": 1.6006141901016235,
+  "signed_profiles_mm": {
+    "blank": {
+      "truth": 0.0,
+      "stl": -0.00014257431030273438
+    },
+    "paint": {
+      "truth": 0.0,
+      "stl": -0.02215898036956787
+    },
+    "groove": {
+      "truth": -0.21936620771884918,
+      "stl": -0.000722050666809082
+    },
+    "painted_groove": {
+      "truth": -0.21936620771884918,
+      "stl": -0.04365050792694092
+    }
+  },
+  "groove_below_minus_0_03_mm": false,
+  "paint_abs_below_0_02_mm": false
+}
