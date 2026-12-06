@@ -1,0 +1,358 @@
+{
+  "method": "paired-authored-synthetic-coin-incisions-v1",
+  "source": "https://doi.org/10.5281/zenodo.7585220",
+  "author": "David A. Lewis",
+  "license": "CC BY 4.0",
+  "split": "external_holdout_only",
+  "input_kind": "original author-simulated RGB; one image per inference",
+  "shape": "one coin scene before/after; evaluation pairs never passed to the predictor together",
+  "camera": {
+    "frame": [
+      [
+        0.5,
+        0.28125,
+        -1.3888888359069824
+      ],
+      [
+        0.5,
+        -0.28125,
+        -1.3888888359069824
+      ],
+      [
+        -0.5,
+        -0.28125,
+        -1.3888888359069824
+      ],
+      [
+        -0.5,
+        0.28125,
+        -1.3888888359069824
+      ]
+    ],
+    "lights": {
+      "1": [
+        6.829998016357422,
+        0.34392890334129333,
+        1.4942690134048462
+      ],
+      "12": [
+        -6.890056133270264,
+        0.8120908141136169,
+        0.9314687848091125
+      ],
+      "18": [
+        -1.2935857772827148,
+        -6.674190998077393,
+        1.6678757667541504
+      ],
+      "36": [
+        5.952476978302002,
+        -0.8447948694229126,
+        3.585294485092163
+      ],
+      "54": [
+        1.6721527576446533,
+        -2.363241672515869,
+        6.373303413391113
+      ],
+      "9": [
+        -2.463608741760254,
+        6.1769208908081055,
+        2.1854705810546875
+      ]
+    },
+    "transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "scene_truth_units": "fraction of coin diameter (not physical millimeters)",
+  "groove_pixels": 552,
+  "adjacent_unchanged_pixels": 1986,
+  "median_groove_diameter_fraction": -0.002076864242553711,
+  "raycast_sha256": {
+    "Before": "dc6c60e5cccf0d48cea1c493da44f2212a5a4330f793fee05b44f37a95eeb44c",
+    "After": "11f71a07c25e85680daec054f038d9d48a219e391818e343b50fedd36f5d3b6e"
+  },
+  "source_blend_sha256": {
+    "Before": "dbd8c2fe2a5ecacb600df7b8e3fa725f255460d687dc0e34af795232cbeb8b8d",
+    "After": "4017f96df1a5de4140b6ddca93f1bee13d0e9ea660e7256999107804bda44f1d"
+  },
+  "checkpoint_sha256": {
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "weights": "4c532b77eb42789b9379b38588d9addc357d3cd421eac30c37fbe6f4e63504ec",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "depth_model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "results": {
+    "1": {
+      "rgb_sha256": {
+        "Before": "9a75ca8adae48919da636ad76a799962b889c44c97e0b78acf16800a2ddeb938",
+        "After": "89a679be7208bffba4edb2f8cf22023c4131c864230d1dac0f6f1d2ba321b68f"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.7299607214267992,
+          "groove_fraction_negative": 0.427536231884058,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -0.003362983465194702,
+          "control_abs_prediction_delta_p95_mm": 0.004732862114906311
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.5359883313630194,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -0.00031070783734321594,
+          "control_abs_prediction_delta_p95_mm": 0.003319099545478821
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.8735724345782798,
+          "groove_fraction_negative": 0.8786231884057971,
+          "control_false_groove_fraction": 0.4028197381671702,
+          "median_groove_prediction_delta_mm": -0.07603748142719269,
+          "control_abs_prediction_delta_p95_mm": 0.06046271324157715
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.8279929616007706,
+          "groove_fraction_negative": 0.2536231884057971,
+          "control_false_groove_fraction": 0.012084592145015106,
+          "median_groove_prediction_delta_mm": -0.003703862428665161,
+          "control_abs_prediction_delta_p95_mm": 0.004220917820930481
+        }
+      }
+    },
+    "9": {
+      "rgb_sha256": {
+        "Before": "1ad6ee73c7bdc3c5afa730cd2e213ac23037e841f5b2f6adac99911c9c92b81b",
+        "After": "0eca0e1b959a178633310604c7484feb6909534aa0c8c7a37d12fdcb101a7bbc"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.356251915582994,
+          "groove_fraction_negative": 0.041666666666666664,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 0.0008779503405094147,
+          "control_abs_prediction_delta_p95_mm": 0.0014353487640619278
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.36515663995796666,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0005035246727089627,
+          "median_groove_prediction_delta_mm": 0.0013178884983062744,
+          "control_abs_prediction_delta_p95_mm": 0.004602939821779728
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.6551029306595444,
+          "groove_fraction_negative": 0.6195652173913043,
+          "control_false_groove_fraction": 0.2255790533736153,
+          "median_groove_prediction_delta_mm": -0.05689847469329834,
+          "control_abs_prediction_delta_p95_mm": 0.060536447912454605
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.6409057241268591,
+          "groove_fraction_negative": 0.5760869565217391,
+          "control_false_groove_fraction": 0.1555891238670695,
+          "median_groove_prediction_delta_mm": -0.012605519033968449,
+          "control_abs_prediction_delta_p95_mm": 0.010957241989672184
+        }
+      }
+    },
+    "12": {
+      "rgb_sha256": {
+        "Before": "cce5124ad4b316ac016c07e1d587e1079711726cfbe6f670ee7a280292bf4943",
+        "After": "09ab4d80da89c85d8c2ca1826ce2331e36cb9dcc7c60b16cd3489f04d89550b7"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.5167540537384883,
+          "groove_fraction_negative": 0.4148550724637681,
+          "control_false_groove_fraction": 0.11228600201409869,
+          "median_groove_prediction_delta_mm": 6.441399455070496e-05,
+          "control_abs_prediction_delta_p95_mm": 0.017736520618200302
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.421014127880672,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 0.0,
+          "control_abs_prediction_delta_p95_mm": 0.002020718529820442
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.7775679758308157,
+          "groove_fraction_negative": 0.8695652173913043,
+          "control_false_groove_fraction": 0.4476334340382679,
+          "median_groove_prediction_delta_mm": -0.05142934247851372,
+          "control_abs_prediction_delta_p95_mm": 0.08787211030721664
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.7274098034064538,
+          "groove_fraction_negative": 0.10326086956521739,
+          "control_false_groove_fraction": 0.042799597180261835,
+          "median_groove_prediction_delta_mm": -0.0023244544863700867,
+          "control_abs_prediction_delta_p95_mm": 0.005249161273241043
+        }
+      }
+    },
+    "18": {
+      "rgb_sha256": {
+        "Before": "9b1b8097065d829fad066f409a105b7ac47e709092c354fd57f0b9c4be658f90",
+        "After": "467b61993f6da7e3cf5bab3b88388611ad4d2cce13363775781476e52ed9f301"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.792430163317133,
+          "groove_fraction_negative": 0.39855072463768115,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -0.0028406046330928802,
+          "control_abs_prediction_delta_p95_mm": 0.00404268316924572
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.15681418480085235,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 0.002179814502596855,
+          "control_abs_prediction_delta_p95_mm": 0.00250209029763937
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.8276878365952975,
+          "groove_fraction_negative": 0.8351449275362319,
+          "control_false_groove_fraction": 0.3942598187311178,
+          "median_groove_prediction_delta_mm": -0.06859470158815384,
+          "control_abs_prediction_delta_p95_mm": 0.07056008279323578
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.7261601135484624,
+          "groove_fraction_negative": 0.5217391304347826,
+          "control_false_groove_fraction": 0.05840886203423968,
+          "median_groove_prediction_delta_mm": -0.005495414137840271,
+          "control_abs_prediction_delta_p95_mm": 0.009843123145401478
+        }
+      }
+    },
+    "36": {
+      "rgb_sha256": {
+        "Before": "8ae617e6a8b51fd7dec01c39f6b010fd6f39bb7d0180e1be937b299f0233029d",
+        "After": "3f1a37213835bec47f46189da9007eb834172fce220694ce3a4563bbaac62ea3"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.5123723856853044,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 4.589557647705078e-06,
+          "control_abs_prediction_delta_p95_mm": 0.00022364221513271332
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.47956346600113836,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 5.568563938140869e-05,
+          "control_abs_prediction_delta_p95_mm": 0.0006657978519797325
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.36799900024811366,
+          "groove_fraction_negative": 0.06702898550724638,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 0.0003935564309358597,
+          "control_abs_prediction_delta_p95_mm": 0.0008359192870557308
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.3776129464220558,
+          "groove_fraction_negative": 0.05615942028985507,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": 0.0003602588549256325,
+          "control_abs_prediction_delta_p95_mm": 0.0007429537363350391
+        }
+      }
+    },
+    "54": {
+      "rgb_sha256": {
+        "Before": "1039fba3f82f46e7a0dbfe7586dcfe2bbf007fe8a9a812bb3ade920ac2f58bd2",
+        "After": "6b2574c541a41c66c6917984ec005adc632135b0cdefef0ce07cd93704b7034a"
+      },
+      "methods": {
+        "native": {
+          "incision_more_negative_auc": 0.7122324569085045,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -1.2293457984924316e-06,
+          "control_abs_prediction_delta_p95_mm": 2.333894371986389e-06
+        },
+        "frozen_prior": {
+          "incision_more_negative_auc": 0.5689974750791773,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -7.451185956597328e-05,
+          "control_abs_prediction_delta_p95_mm": 0.00033576367422938347
+        },
+        "gated": {
+          "incision_more_negative_auc": 0.5688661208167316,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -7.496960461139679e-05,
+          "control_abs_prediction_delta_p95_mm": 0.0003360137343406677
+        },
+        "guard": {
+          "incision_more_negative_auc": 0.5690252966417094,
+          "groove_fraction_negative": 0.0,
+          "control_false_groove_fraction": 0.0,
+          "median_groove_prediction_delta_mm": -7.463712245225906e-05,
+          "control_abs_prediction_delta_p95_mm": 0.0003358537796884775
+        }
+      }
+    }
+  },
+  "mean_across_lights": {
+    "native": {
+      "incision_more_negative_auc": 0.6033336161098706,
+      "groove_fraction_negative": 0.21376811594202896,
+      "control_false_groove_fraction": 0.01871433366901645,
+      "median_groove_prediction_delta_mm": -0.0008763105918963751,
+      "control_abs_prediction_delta_p95_mm": 0.004695565129319827
+    },
+    "frozen_prior": {
+      "incision_more_negative_auc": 0.42125570418047104,
+      "groove_fraction_negative": 0.0,
+      "control_false_groove_fraction": 8.392077878482712e-05,
+      "median_groove_prediction_delta_mm": 0.0005280281572292248,
+      "control_abs_prediction_delta_p95_mm": 0.002241068286821246
+    },
+    "gated": {
+      "incision_more_negative_auc": 0.6784660497881304,
+      "groove_fraction_negative": 0.544987922705314,
+      "control_false_groove_fraction": 0.2450486740516952,
+      "median_groove_prediction_delta_mm": -0.04210690222680569,
+      "control_abs_prediction_delta_p95_mm": 0.046767214545980096
+    },
+    "guard": {
+      "incision_more_negative_auc": 0.6448511409577186,
+      "groove_fraction_negative": 0.2518115942028985,
+      "control_false_groove_fraction": 0.04481369587109769,
+      "median_groove_prediction_delta_mm": -0.003973938059061766,
+      "control_abs_prediction_delta_p95_mm": 0.005224875290878117
+    }
+  }
+}

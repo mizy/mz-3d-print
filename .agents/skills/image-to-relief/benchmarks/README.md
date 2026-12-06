@@ -121,3 +121,21 @@
 原来的 6 张实拍虽覆盖多个倾角，方位却集中在同一扇区。保留原基准，另从公开的灯位表为每件的 018、030 匹配方位反转、倾角不变的实拍（024、039；与镜像方向相差 1.1°–1.7°）。准备同一数据源下 `DiLiGenT-Pi/DiLiGenT-Pi_release_mat/{Astro,Bagua-R}/{024,039}.mat`，在原准备命令末尾加 `--opposite-lights` 并指定新输出目录，再用同一基准命令和权重运行。配对只用于评估：每次预测仍只输入一张照片。除了单张分数，再统计同一有效像素在两个灯位下是否都与扫描坡向同向；平坦预测不计为正确。两件物体共四对，不是四件独立样品。
 
 [对照结果](diligent-pi-opposite-lights-v2.json)：新补四张上，Native 的单张坡向一致率平均 57.5%，冻结粗形 45.6%，方向反转会改变排序。看配对，Native 有 34.1% 的有效坡向两侧都对，冻结粗形 36.2%，加细纹后降到 16.9%，加方向约束后为 20.7%。原六张指标完全复现；不更换默认权重。这一组只检验实拍坡向，不代表槽深精度或其他物体表现。
+
+### 独立的刻痕对照：同一枚虚拟硬币，刻前和刻后
+
+[David A. Lewis，Coin-like，CC BY 4.0](https://doi.org/10.5281/zenodo.7585220) 提供同一场景刻前/刻后的 Blender 文件和 54 个灯位的原作者渲染（不是实拍）。作者的深度 PNG 在不同版本分别做了归一化，不能直接相减；直接沿原透视相机逐像素取首个可见表面的 Z，刻前后使用同一相机坐标。发布的标记版深度 PNG 与光线采样在 640×360 网格上仅差一个轮廓像素，物体内深度方向也相符。保留沟槽附近不变的区域作为对照，不把轮廓或未受影响的大背景计分。通过同灯位的“刻后预测 − 刻前预测”测刻痕响应，每次推理仍只有一张 RGB；这套数据不参与训练调参。真值用虚拟直径作为尺度，不与模型输出毫米值直接相减。
+
+```bash
+# 将作者 Coin-like.zip 解压到 /tmp/coin/source，原压缩包 MD5 f035998b1c705196433d6d868e43c27e
+for variant in Before After; do
+  blender --factory-startup --background --disable-autoexec \
+    "/tmp/coin/source/Coin-Like $variant/Coin-Like $variant.blend" --python-exit-code 1 \
+    --python scripts/coin_raycast.py -- "/tmp/coin/$variant.npz"
+done
+./relief benchmark-coin-marks /tmp/coin/source /tmp/coin .runtime/mesh-v2/labels \
+  .runtime/model benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors /tmp/coin/report.json
+```
+
+[结果](coin-incisions-v1.json)：一个样板的六种灯位，552 个刻痕像素。未经约束的细纹模型检出了 54.5% 的刻痕像素，但也误挖了 24.5% 的邻近平面（统一以输出变深超过 0.005 mm 计）。默认 Native 为 21.4% / 1.9%，受约束细纹为 25.2% / 4.5%。冻结粗形在这个浅刻样板上未达到检出阈值。细纹仍未达到独立实拍和现有校准门槛，不修改应用默认权重。
