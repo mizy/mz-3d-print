@@ -1,0 +1,95 @@
+{
+  "scope": "pilot projected portrait; masks chosen from scan and relights, no candidate outputs inspected; as-published orientation not catalog-registered",
+  "fixture_sha256": "6c2866f7d15b0acf36eeaf5c509b9fee719ee9c5bdc5cd6c4767007f2e38c6c7",
+  "roi_sha256": "f16eca4ab6fa457ff19750d79e34cfaedf03dbfcb4a8194157f7fe41930dc8ae",
+  "checkpoint_sha256": {
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+    "depth_v2": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+  },
+  "input_sha256": [
+    "268dd08ffa8e4d069b4258f57dc9eeda9ec924238b099b523aba4a2ab0ba0a07",
+    "16d107051e533afff7d6895538ffa6845cae27a69bf7d5e2b12efc42ea7830a5",
+    "ffe3f33eb4788fc498ce6cc1dc66dfdfde13014eb2cb04dd75ce16a8e9e5184a",
+    "8702b47e7fde88e04c71d5b5d92e1017dbc3e2f78810bb2e58f856050c210396"
+  ],
+  "results": {
+    "interior_hair": {
+      "samples": 4575,
+      "edge_samples": 2474,
+      "truth_centered_span_mm": 0.5445677280426026,
+      "native": {
+        "centered_mae_mm": 0.14243312925100327,
+        "contrast_p90_p10_mm": 0.050733077898621554,
+        "slope_mae_mm_per_px": 0.02058708341792226
+      },
+      "depth_v2": {
+        "centered_mae_mm": 0.12185390580747285,
+        "contrast_p90_p10_mm": 0.18350015780642345,
+        "slope_mae_mm_per_px": 0.01711876374222908
+      },
+      "flat": {
+        "centered_mae_mm": 0.15289321541786194,
+        "contrast_p90_p10_mm": 0.0,
+        "slope_mae_mm_per_px": 0.020901860669255257
+      }
+    },
+    "cheek_surface": {
+      "samples": 1548,
+      "edge_samples": 0,
+      "truth_centered_span_mm": 0.1383517622947693,
+      "native": {
+        "centered_mae_mm": 0.03640538360923529,
+        "contrast_p90_p10_mm": 0.02210713997483253
+      },
+      "depth_v2": {
+        "centered_mae_mm": 0.039676877484363646,
+        "contrast_p90_p10_mm": 0.05224883276453579
+      },
+      "flat": {
+        "centered_mae_mm": 0.04315115511417389,
+        "contrast_p90_p10_mm": 0.0
+      }
+    },
+    "face_profile_band": {
+      "samples": 2280,
+      "edge_samples": 235,
+      "truth_centered_span_mm": 0.23413582444190978,
+      "native": {
+        "centered_mae_mm": 0.05943224858492613,
+        "contrast_p90_p10_mm": 0.05185194350779056,
+        "slope_mae_mm_per_px": 0.010584597708657384
+      },
+      "depth_v2": {
+        "centered_mae_mm": 0.04899558596544558,
+        "contrast_p90_p10_mm": 0.1273497844463837,
+        "slope_mae_mm_per_px": 0.006848064210371683
+      },
+      "flat": {
+        "centered_mae_mm": 0.07263777405023575,
+        "contrast_p90_p10_mm": 0.0,
+        "slope_mae_mm_per_px": 0.011351256631314754
+      }
+    },
+    "field_control": {
+      "samples": 748,
+      "edge_samples": 38,
+      "truth_centered_span_mm": 0.02889403998851775,
+      "native": {
+        "centered_mae_mm": 0.013231257675215602,
+        "contrast_p90_p10_mm": 0.021573454141616828,
+        "slope_mae_mm_per_px": 0.015343379229307175
+      },
+      "depth_v2": {
+        "centered_mae_mm": 0.009249714752650302,
+        "contrast_p90_p10_mm": 0.017280187585051454,
+        "slope_mae_mm_per_px": 0.012320894271898194
+      },
+      "flat": {
+        "centered_mae_mm": 0.009749040007591248,
+        "contrast_p90_p10_mm": 0.0,
+        "slope_mae_mm_per_px": 0.015594493597745895
+      }
+    }
+  }
+}

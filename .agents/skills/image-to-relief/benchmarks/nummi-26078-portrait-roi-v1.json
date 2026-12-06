@@ -1,0 +1,36 @@
+{
+  "scope": "pilot projected portrait; masks chosen from scan and relights, no candidate outputs inspected; as-published orientation not catalog-registered",
+  "source_face": "+y",
+  "shape_yx": [
+    250,
+    256
+  ],
+  "regions_xyxy": {
+    "interior_hair": [
+      55,
+      45,
+      130,
+      106
+    ],
+    "cheek_surface": [
+      143,
+      119,
+      186,
+      155
+    ],
+    "face_profile_band": [
+      176,
+      124,
+      216,
+      181
+    ],
+    "field_control": [
+      151,
+      39,
+      185,
+      61
+    ]
+  },
+  "scan_sha256": "6242290298fc2d5a6acecff08e946005864bcc430523a3fee217d3e33e62e8e2",
+  "height_sha256": "6c2866f7d15b0acf36eeaf5c509b9fee719ee9c5bdc5cd6c4767007f2e38c6c7"
+}

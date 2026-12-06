@@ -184,3 +184,18 @@ NASA 的 58 个实测浅坑也有独立的转换诊断：
 ```
 
 `known-normals-nasa-v1.json` 用实测高度反算已知法线，保留原始有效点、纯暗平面对照和 0.03 mm 槽深门槛。原尺度下，在 CLI 细节倍率之前，现有积分保住 0/58；只关闭低通后 10/58；再去掉坡度截断和陡坡掩码后 51/58。把 XY 展宽至 40 mm、保持 Z 时，即使去掉低通和陡坡约束，单靠固定高通仍让检测数归零。关闭三个限制后两种宽度皆为 51/58，局部深度平均误差约 0.003 mm。无效测点仅用于邻值填补，不给它们以及相邻梯度投票。**这是已知几何的转换上限，不是从照片恢复的成绩。** 真实预测法线还可能被错误光照带偏，不能据此关闭生产保护或替换网页权重。
+
+### 人像细节：Arethusa 币面局部
+
+[Sole 等人的扫描补充文件](https://doi.org/10.1371/journal.pone.0332151.s008)提供馆藏 N.I. 26078 的结构光几何。用 +Y 面、宽 40 mm、4 个固定合成光位和 4 个扫描图像上定义的区域，分别量头发、脸颊、脸部轮廓带和较平背景。此处毫米是归一化后的拟打印浮雕高度，不是馆藏尺寸；不使用受限制的馆藏照片或扫描贴图库，不做实拍配准或左右定向结论，也不把同一枚币的正反面当独立样本。
+
+```bash
+python scripts/prepare_nummi_26078.py /path/to/s008.zip /tmp/coin-26078.stl
+./relief scan-holdout /tmp/coin-26078.stl /tmp/coin-26078-portrait \
+  --object-id 26078 --group nummi-26078 --source-url 'https://doi.org/10.1371/journal.pone.0332151.s008' \
+  --facing=+y --samples 256 --width-mm 40
+./relief benchmark-portrait-roi /tmp/coin-26078-portrait benchmarks/nummi-26078-portrait-roi-v1.json \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors .runtime/model /tmp/coin-26078-roi.json
+```
+
+头发 ROI 的 P90–P10 高度跨度：扫描参考 0.545 mm，本地默认 0.051 mm，通用深度对照 0.184 mm。脸部轮廓带为 0.234、0.052、0.127 mm。通用对照也明显过浅；拟合幅值不代表同时恢复线的位置和坡度。路径和扫描结果以哈希锁定，仅作留出评估，还不能代表其他人物或实拍。没有替换网页模型。
