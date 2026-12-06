@@ -199,3 +199,23 @@ python scripts/prepare_nummi_26078.py /path/to/s008.zip /tmp/coin-26078.stl
 ```
 
 头发 ROI 的 P90–P10 高度跨度：扫描参考 0.545 mm，本地默认 0.051 mm，通用深度对照 0.184 mm。脸部轮廓带为 0.234、0.052、0.127 mm。通用对照也明显过浅；拟合幅值不代表同时恢复线的位置和坡度。路径和扫描结果以哈希锁定，仅作留出评估，还不能代表其他人物或实拍。没有替换网页模型。
+
+### 已知粗形对照：把粗形和细节网络的错误分开
+
+只在评分时把真值缩到与模型一致的 72 像素粗形，再分别和原细节输出、
+直接接收该粗形的细节输出比较。无效扫描点不参加低分辨率平均。
+这是离线归因，不是单张图片的预测方案，也不改变网页权重。
+
+```bash
+./relief benchmark-coarse-oracle .runtime/nummi-26078/scan-+y \
+  benchmarks/nummi-26078-portrait-roi-v1.json .runtime/opposed-calibration \
+  .runtime/nasa-disk-holdout/verified-v1 checkpoints/native-coarse.safetensors \
+  checkpoints/native-detail.safetensors /tmp/coarse-oracle.json
+```
+
+人像头发区域的高度对比为 0.545 mm，当前预测 0.051 mm，
+仅退采样已知几何仍保留 0.529 mm。说明该样本首先卡在粗形预测，
+不是 72 像素网格装不下头发起伏。另一方面，在细节网络里直接换成已知粗形，
+把校准裸槽从约 −0.173 mm 填回到 −0.098 mm；NASA 坑的检出从
+46/58 变为 22/58。结果表明不能只换粗形而沿用旧的细节网络；
+该网络没有按新粗形训练，这个对照也不等于已证明重训后会如何。

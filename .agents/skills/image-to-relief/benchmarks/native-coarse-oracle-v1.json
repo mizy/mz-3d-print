@@ -1,0 +1,159 @@
+{
+  "scope": "Oracle rows use actual coarse geometry, not single-image predictions. No fitting or model promotion.",
+  "coarse_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+  "detail_sha256": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+  "fixture_sha256": {
+    "portrait": "6c2866f7d15b0acf36eeaf5c509b9fee719ee9c5bdc5cd6c4767007f2e38c6c7",
+    "roi": "f16eca4ab6fa457ff19750d79e34cfaedf03dbfcb4a8194157f7fe41930dc8ae",
+    "portrait_lights": [
+      "268dd08ffa8e4d069b4258f57dc9eeda9ec924238b099b523aba4a2ab0ba0a07",
+      "16d107051e533afff7d6895538ffa6845cae27a69bf7d5e2b12efc42ea7830a5",
+      "ffe3f33eb4788fc498ce6cc1dc66dfdfde13014eb2cb04dd75ce16a8e9e5184a",
+      "8702b47e7fde88e04c71d5b5d92e1017dbc3e2f78810bb2e58f856050c210396"
+    ],
+    "calibration": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+    "calibration_lights": [
+      "7b2d4aefe6ceec4c5fe522f2be49c5745859aab5255b39b97ecea2320da8a0b3",
+      "1859f7b3f11df7c851058a1c710455d58602745e372a7612bf1b8b02f21bf88d"
+    ],
+    "pits_manifest": "9d60d3f537cb1b4af5daebfb53141e39dc5abeafe98f72722db116f14138ba0b"
+  },
+  "portrait": {
+    "native": {
+      "centered_mae_mm": 0.15962038189172745,
+      "edge_slope_mae_mm_per_px": 0.018128110095858574,
+      "correlation": 0.6469494908088376,
+      "roi_contrast_mm": {
+        "interior_hair": 0.050733082555234434,
+        "cheek_surface": 0.022107142582535745,
+        "face_profile_band": 0.051851949095726005,
+        "field_control": 0.02157345563173295
+      }
+    },
+    "oracle_only": {
+      "centered_mae_mm": 0.007827331544831395,
+      "edge_slope_mae_mm_per_px": 0.008031479315832257,
+      "correlation": 0.9985000812332481,
+      "roi_contrast_mm": {
+        "interior_hair": 0.5294443368911744,
+        "cheek_surface": 0.13779469765722752,
+        "face_profile_band": 0.2308618232316803,
+        "field_control": 0.03056809026747946
+      }
+    },
+    "oracle_conditioned": {
+      "centered_mae_mm": 0.01651592366397381,
+      "edge_slope_mae_mm_per_px": 0.010156638221815228,
+      "correlation": 0.9945349783635855,
+      "roi_contrast_mm": {
+        "interior_hair": 0.5283228617161513,
+        "cheek_surface": 0.14035862721502781,
+        "face_profile_band": 0.21866908168885857,
+        "field_control": 0.057963687181472795
+      }
+    },
+    "oracle_recombined": {
+      "centered_mae_mm": 0.007860221550799906,
+      "edge_slope_mae_mm_per_px": 0.008026760071516037,
+      "correlation": 0.998501985347954,
+      "roi_contrast_mm": {
+        "interior_hair": 0.529266168177128,
+        "cheek_surface": 0.137915364280343,
+        "face_profile_band": 0.23067569797858592,
+        "field_control": 0.030869428440928486
+      }
+    }
+  },
+  "board": {
+    "first": {
+      "truth": {
+        "blank": 0.0,
+        "paint": 0.0,
+        "groove": -0.21936620771884918,
+        "painted_groove": -0.21936620771884918
+      },
+      "native": {
+        "blank": 0.0014139115810394287,
+        "paint": -0.005575031042098999,
+        "groove": 0.0022208765149116516,
+        "painted_groove": -0.004609465599060059
+      },
+      "oracle_only": {
+        "blank": 3.725290298461914e-09,
+        "paint": 3.725290298461914e-09,
+        "groove": -0.17332392930984497,
+        "painted_groove": -0.17332391440868378
+      },
+      "oracle_conditioned": {
+        "blank": -1.619011163711548e-05,
+        "paint": -0.0061271823942661285,
+        "groove": -0.09811407327651978,
+        "painted_groove": -0.100319504737854
+      },
+      "oracle_recombined": {
+        "blank": -0.00010731443762779236,
+        "paint": -0.006017293781042099,
+        "groove": -0.17432890832424164,
+        "painted_groove": -0.18059852719306946
+      }
+    },
+    "opposite": {
+      "truth": {
+        "blank": 0.0,
+        "paint": 0.0,
+        "groove": -0.21936620771884918,
+        "painted_groove": -0.21936620771884918
+      },
+      "native": {
+        "blank": 0.0014157406985759735,
+        "paint": -0.005578085780143738,
+        "groove": 0.003172248601913452,
+        "painted_groove": -0.0034642070531845093
+      },
+      "oracle_only": {
+        "blank": -3.725290298461914e-09,
+        "paint": -3.725290298461914e-09,
+        "groove": -0.17332392930984497,
+        "painted_groove": -0.17332392930984497
+      },
+      "oracle_conditioned": {
+        "blank": -1.442059874534607e-05,
+        "paint": -0.006130266934633255,
+        "groove": -0.09758945554494858,
+        "painted_groove": -0.09979607164859772
+      },
+      "oracle_recombined": {
+        "blank": -0.00010569393634796143,
+        "paint": -0.006020437926054001,
+        "groove": -0.1733824908733368,
+        "painted_groove": -0.1794583648443222
+      }
+    }
+  },
+  "nasa": {
+    "native": {
+      "pits_total": 58,
+      "pits_detected": 0,
+      "mae_mm": 0.07700161109582103,
+      "dark_false_cuts": 0.030611215368161915
+    },
+    "oracle_only": {
+      "pits_total": 58,
+      "pits_detected": 46,
+      "mae_mm": 0.0070156739947610895,
+      "dark_false_cuts": 0.0
+    },
+    "oracle_conditioned": {
+      "pits_total": 58,
+      "pits_detected": 22,
+      "mae_mm": 0.020104856940692868,
+      "dark_false_cuts": 0.0008138776224011408
+    },
+    "oracle_recombined": {
+      "pits_total": 58,
+      "pits_detected": 48,
+      "mae_mm": 0.006015224226846778,
+      "dark_false_cuts": 0.0
+    }
+  }
+}
