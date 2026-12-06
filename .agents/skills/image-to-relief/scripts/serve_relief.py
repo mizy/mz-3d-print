@@ -184,6 +184,7 @@ class Handler(BaseHTTPRequestHandler):
                                 'preview': f'/result/{key}/relief.preview.png',
                                 'height': f'/result/{key}/relief.height.png',
                                 'qa': f'/result/{key}/relief.json', 'bounds_mm': report['bounds_mm'],
+                                'reference_z_mm': report.get('native_mapping', {}).get('nominal_plane_z_mm', report['base_mm']),
                                 'triangles': report['triangles'], 'sha256': report['sha256']}, 201)
         except (OSError, TimeoutError):
             self.close_connection = True

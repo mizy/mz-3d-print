@@ -9,8 +9,10 @@ git -C "$checkout" archive "$rev" | tar -xf - -C "$work"
 ln -s "$checkout/node_modules" "$work/node_modules"
 cd "$work"
 node node_modules/vite/bin/vite.js build --config vite.lib.config.ts
+cp "$out/relief-display.mjs" ./relief-display.mjs
 cat > relief-viewer.mjs <<'JS'
 export {createModelViewer} from './dist-lib/index.js';
+export {prepareReliefInspection,reliefMode,releaseReliefInspection} from './relief-display.mjs';
 JS
 "$esbuild" relief-viewer.mjs --bundle --minify --format=esm --target=chrome115 --legal-comments=eof --outfile="$out/viewer.js"
 mkdir -p "$out/assets"

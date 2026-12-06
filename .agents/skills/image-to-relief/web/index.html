@@ -29,12 +29,33 @@
 <section class="panel result" aria-labelledby="result-title">
 <div class="section-head"><h2 id="result-title">浮雕预览</h2>
 <div class="actions"><a id="download" download="relief.stl" hidden>下载 STL</a></div></div>
+<div id="controls" class="viewer-controls" hidden>
+  <div class="view-button-group" role="group" aria-label="浮雕显示方式">
+    <button type="button" data-mode="solid" aria-pressed="false">实体</button>
+    <button type="button" data-mode="height" aria-pressed="false">深度</button>
+    <button type="button" data-mode="contour" aria-pressed="false">等高线</button>
+    <button type="button" data-mode="wireframe" aria-pressed="false">线框</button>
+  </div>
+  <div class="view-button-group" role="group" aria-label="观察方向">
+    <button type="button" id="front">正视</button>
+    <button type="button" id="tilt">斜视</button>
+    <button type="button" id="fit">适配</button>
+  </div>
+</div>
 <div class="viewport">
 <canvas id="viewer" aria-label="浮雕三维模型" hidden></canvas>
 <div id="placeholder">选图后，在这里查看模型。</div>
 </div>
-<div id="controls" hidden><button type="button" id="fit">适配视图</button>
-<button type="button" id="edges" aria-pressed="false">边线</button></div>
+<div id="light-controls" class="view-note" hidden>
+  <button type="button" id="relight" aria-pressed="false">换光向</button><span>斜光照亮表面，不改变几何。</span>
+</div>
+<div id="height-legend" class="view-note" hidden>
+  <span>相对底板表面</span>
+  <span id="height-low"></span><span class="height-ramp" aria-hidden="true"></span><span id="height-high"></span>
+</div>
+<div id="contour-legend" class="view-note" hidden>
+  <label for="step">等高线间距</label><select id="step"></select><span>显示外轮廓及相同高度的线条，不是网格三角线。</span>
+</div>
 <p id="status" role="status" aria-live="polite"></p>
 <details id="comparison" hidden><summary>正反打光与高度图</summary><img id="shade" alt="同一浮雕从两方向打光"><a id="height" download="relief.height.png">下载 16 位高度图</a> · <a id="qa" download="relief.json">几何校核</a></details>
 </section>

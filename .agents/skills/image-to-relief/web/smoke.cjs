@@ -4,13 +4,14 @@ const assert = require('node:assert/strict');
 const crypto = require('node:crypto');
 async function main() {
   const fixture = process.argv[2];
-  const origin = process.argv[3] || 'http://127.0.0.1:8766';
+  const origin = new URL(process.argv[3] || 'http://127.0.0.1:8766').origin;
   const browser = await chromium.launch({executablePath:process.env.CHROME,
     headless:true,args:['--enable-unsafe-webgpu','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   try {
     const errors = [], external = [];
     const page = await browser.newPage({viewport:{width:1200,height:850}});
     page.on('pageerror', err => errors.push(err.message));
+    page.on('console', msg => { if(msg.type()==='error' && /shader|WGSL|WebGPU|pipeline|TSL/i.test(msg.text())) errors.push(msg.text()); });
     await page.route('**/*',route => {
       if (new URL(route.request().url()).origin === origin) return route.continue();
       external.push(route.request().url()); return route.abort();
@@ -32,11 +33,40 @@ async function main() {
     assert.equal(bytes.readUInt32LE(80),result.triangles);
     const rejected=await page.request.post(origin+'/predict',{headers:{Origin:'https://example.invalid','X-Relief-Local':'1'},data:'test'});
     assert.equal(rejected.status(),403);
+    assert.equal(await page.locator('#viewer').getAttribute('data-display-mode'),'height');
+    assert(await page.locator('#height-legend').isVisible());
+    assert.match(await page.locator('#height-high').innerText(), /mm$/);
     await page.locator('#fit').click();
-    await page.locator('#edges').click();
-    assert.equal(await page.locator('#edges').getAttribute('aria-pressed'),'true');
+    const captures = new Map();
+    async function capture(mode) {
+      await page.waitForFunction(m=>document.querySelector('#viewer').dataset.displayMode===m,mode);
+      await page.waitForTimeout(180);
+      const png = await page.locator('#viewer').screenshot({
+        ...(process.env.RELIEF_SCREENSHOT ? {path:process.env.RELIEF_SCREENSHOT.replace(/(\.png)?$/, '-' + mode + '.png')} : {})});
+      captures.set(mode, crypto.createHash('sha256').update(png).digest('hex'));
+    }
+    await capture('height');
+    await page.getByRole('button',{name:'等高线',exact:true}).click();
+    assert(await page.locator('#contour-legend').isVisible());
+    assert(!(await page.locator('#height-legend').isVisible()));
+    await capture('contour');
+    await page.locator('#step').selectOption({index:0});
+    assert.match(await page.locator('#step option:checked').innerText(),/mm/);
+    await page.getByRole('button',{name:'实体',exact:true}).click();
+    await capture('solid');
+    const originalSolid = captures.get('solid');
+    await page.getByRole('button',{name:'换光向',exact:true}).click();
+    assert.equal(await page.locator('#relight').getAttribute('aria-pressed'),'true');
+    await capture('solid');
+    assert.notEqual(captures.get('solid'), originalSolid, 'opposed grazing light should change shading');
+    await page.getByRole('button',{name:'线框',exact:true}).click();
+    await capture('wireframe');
+    assert.equal(new Set(captures.values()).size,4,'modes must render differently');
+    await page.getByRole('button',{name:'斜视',exact:true}).click();
+    await page.getByRole('button',{name:'正视',exact:true}).click();
     assert.equal(await page.locator('#download').getAttribute('href'),stlPath);
-    if (process.env.RELIEF_SCREENSHOT) await page.screenshot({path:process.env.RELIEF_SCREENSHOT});
+    const after=await page.request.get(origin+stlPath);
+    assert.equal(crypto.createHash('sha256').update(await after.body()).digest('hex'),result.sha256);
     assert.deepEqual(errors,[]);assert.deepEqual(external,[]);
     console.log(JSON.stringify({bounds_mm:result.bounds_mm,triangles:result.triangles,sha256:result.sha256,renderer:'mz-3d-viewer/WebGPU',externalRequests:external.length}));
   } finally { await browser.close(); }
