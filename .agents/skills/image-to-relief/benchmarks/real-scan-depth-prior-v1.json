@@ -1,0 +1,134 @@
+{
+  "method": "depth-anything-frequency-calibration-v1",
+  "device": "mps",
+  "fit": {
+    "weights_mm": [
+      0.08820907020184905,
+      0.27042619032501913
+    ],
+    "train_only": [
+      "doubao",
+      "kaka",
+      "kuromi",
+      "lotus",
+      "raised_mark",
+      "swallows"
+    ],
+    "train_label_sha256": {
+      "doubao": "fda0aa96ce11b2da64268b05f562672aa8f61f9460fed537e69d9446da574c0f",
+      "kaka": "97703bc89c91171f8b6d94d9cf697bd3e82fb6c8d4c15dfff7a4092e4efeb07f",
+      "kuromi": "d7c64ee00bfdbc128fe27ef780ccc96cac68450e84a789d7c61ed28e9c943e1f",
+      "lotus": "e34879bebdd6335dcc032b691bd3051e4778c9760c4bb68c7c7d26ccacc0f79f",
+      "raised_mark": "12807a0fe28bd770e91e3ec119d131f5aedfc9e0866622cb1212880bd11dfeb6",
+      "swallows": "d6236b7411e5113983e47ceae742eed84bdb073ea0beb426177637677688173a"
+    },
+    "train_image_count": 72,
+    "depth_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70"
+  },
+  "scans": {
+    "KAS2032": {
+      "scan_sha256": "4521d8203ef35fe577c400d248792e090aaa3c0e68c2135e41b44eb855696d7a",
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.21672770470688907,
+          "edge_slope_mae_mm_per_px": 0.03371650738422119,
+          "correlation": 0.3019158355642704
+        },
+        {
+          "centered_mae_mm": 0.21951832288445353,
+          "edge_slope_mae_mm_per_px": 0.03414025269930555,
+          "correlation": 0.244160602121091
+        },
+        {
+          "centered_mae_mm": 0.2148699418678522,
+          "edge_slope_mae_mm_per_px": 0.03350847252133928,
+          "correlation": 0.3590978796251057
+        },
+        {
+          "centered_mae_mm": 0.2146178927707602,
+          "edge_slope_mae_mm_per_px": 0.03340431396592951,
+          "correlation": 0.4457869703903602
+        }
+      ],
+      "lighting_std_mm": 0.007252169123617449,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.21643346555748877,
+        "edge_slope_mae_mm_per_px": 0.033692386642698885,
+        "correlation": 0.33774032192520687
+      },
+      "valid_samples": 176960,
+      "slope_samples": 72907
+    },
+    "KAS2033": {
+      "scan_sha256": "4387fd5bcc151d8bc8e055acb2e767a95a95a2f27af6ca4631908a90834b6c94",
+      "by_lighting": [
+        {
+          "centered_mae_mm": 0.23856915331950554,
+          "edge_slope_mae_mm_per_px": 0.028505023078596464,
+          "correlation": 0.6042694641032542
+        },
+        {
+          "centered_mae_mm": 0.24095186857309267,
+          "edge_slope_mae_mm_per_px": 0.02881659413235854,
+          "correlation": 0.5211200757883953
+        },
+        {
+          "centered_mae_mm": 0.2365044287968001,
+          "edge_slope_mae_mm_per_px": 0.02836257477490748,
+          "correlation": 0.6201550424974022
+        },
+        {
+          "centered_mae_mm": 0.23374116809154066,
+          "edge_slope_mae_mm_per_px": 0.02806332363852262,
+          "correlation": 0.6864901044571474
+        }
+      ],
+      "lighting_std_mm": 0.005510133846383485,
+      "mean_over_lights": {
+        "centered_mae_mm": 0.23744165469523473,
+        "edge_slope_mae_mm_per_px": 0.02843687890609628,
+        "correlation": 0.6080086717115497
+      },
+      "valid_samples": 192797,
+      "slope_samples": 74297
+    }
+  },
+  "calibration_profiles_truth_prediction_mm": {
+    "first": {
+      "blank": [
+        0.0,
+        8.148254138702626e-06
+      ],
+      "paint": [
+        0.0,
+        0.002934645012838022
+      ],
+      "groove": [
+        -0.21936620771884918,
+        0.004799730967119609
+      ],
+      "painted_groove": [
+        -0.21936620771884918,
+        0.007016860609886308
+      ]
+    },
+    "opposite": {
+      "blank": [
+        0.0,
+        -0.00015747978457946593
+      ],
+      "paint": [
+        0.0,
+        0.0020426446997902567
+      ],
+      "groove": [
+        -0.21936620771884918,
+        0.004351192646774447
+      ],
+      "painted_groove": [
+        -0.21936620771884918,
+        0.0052806107473696365
+      ]
+    }
+  }
+}
