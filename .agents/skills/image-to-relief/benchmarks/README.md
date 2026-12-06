@@ -139,3 +139,17 @@ done
 ```
 
 [结果](coin-incisions-v1.json)：一个样板的六种灯位，552 个刻痕像素。未经约束的细纹模型检出了 54.5% 的刻痕像素，但也误挖了 24.5% 的邻近平面（统一以输出变深超过 0.005 mm 计）。默认 Native 为 21.4% / 1.9%，受约束细纹为 25.2% / 4.5%。冻结粗形在这个浅刻样板上未达到检出阈值。细纹仍未达到独立实拍和现有校准门槛，不修改应用默认权重。
+
+### 只有投影移动，平板不动
+
+独立的 Blender 对照：同一块 40 mm 平板、同一相机和同一盏灯。只移动相机不可见的挡光片，另有无遮光参考。每次推理只输入一张图；评估时扣除未改照明区域的整体高度偏移，测阴影下凭空出现的槽或凸纹。它只诊断投影误判，不取代真槽或实拍门槛，不用作训练。
+
+```bash
+blender --factory-startup --background --disable-autoexec --python-exit-code 1 \
+  --python tests/render_cast_shadow.py -- /tmp/cast-shadow
+./relief benchmark-cast-shadow /tmp/cast-shadow .runtime/mesh-v2/labels \
+  .runtime/model benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors /tmp/shadow-report.json
+```
+
+[结果](cast-shadow-v1.json)：两个位置的阴影互不重叠。默认模型分别把约 63% 和 63% 的阴影像素误挖超过 0.005 mm；未约束细纹模型既挖沟也起凸，阴影区 95 分位绝对误差约 0.081–0.083 mm。粗形的误差有时方向相反，所以只看“误挖率”会漏掉假凸纹。这里是模型输出毫米值，不是物理实测。

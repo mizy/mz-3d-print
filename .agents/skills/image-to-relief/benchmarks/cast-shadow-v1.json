@@ -1,0 +1,82 @@
+{
+  "method": "camera-invisible-occluder-heldout-v1",
+  "geometry": "identical flat plane at world Z=0",
+  "provenance": "Blender-rendered diagnostic; no real-photo or physical millimeter label inferred",
+  "clear_sha256": "01c5cff3ab31870cb62d66ceccd401f585c03eccd2c3b2b868e92c3e06ecb446",
+  "checkpoint_sha256": {
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "weights": "4c532b77eb42789b9379b38588d9addc357d3cd421eac30c37fbe6f4e63504ec",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "results": {
+    "left": {
+      "image_sha256": "a60d49cb3b39f78fcd769eb3f2c6a1e891012f012d78b2aaf97606ebcad9f8a7",
+      "shadow_pixels": 1884,
+      "measures": {
+        "native": {
+          "shadow_median_delta_mm": -0.011931214481592178,
+          "shadow_abs_delta_p95_mm": 0.028226064518094063,
+          "unchanged_abs_delta_p95_mm": 0.0029567182064056396,
+          "artificial_groove_fraction": 0.6273885350318471,
+          "artificial_ridge_fraction": 0.18099787685774946
+        },
+        "prior": {
+          "shadow_median_delta_mm": 0.005289451219141483,
+          "shadow_abs_delta_p95_mm": 0.013054236769676208,
+          "unchanged_abs_delta_p95_mm": 0.03173645958304405,
+          "artificial_groove_fraction": 0.12208067940552017,
+          "artificial_ridge_fraction": 0.5127388535031847
+        },
+        "gated": {
+          "shadow_median_delta_mm": -0.005436563864350319,
+          "shadow_abs_delta_p95_mm": 0.0828046053647995,
+          "unchanged_abs_delta_p95_mm": 0.03277473896741867,
+          "artificial_groove_fraction": 0.5026539278131635,
+          "artificial_ridge_fraction": 0.4166666666666667
+        },
+        "guard": {
+          "shadow_median_delta_mm": 0.0032186442986130714,
+          "shadow_abs_delta_p95_mm": 0.013609122484922409,
+          "unchanged_abs_delta_p95_mm": 0.0318039134144783,
+          "artificial_groove_fraction": 0.173036093418259,
+          "artificial_ridge_fraction": 0.40817409766454354
+        }
+      }
+    },
+    "right": {
+      "image_sha256": "443921845c281a270678de195a7b6364d744482d6ed427adfd00e2d95d714e50",
+      "shadow_pixels": 1879,
+      "measures": {
+        "native": {
+          "shadow_median_delta_mm": -0.012277756817638874,
+          "shadow_abs_delta_p95_mm": 0.028778649866580963,
+          "unchanged_abs_delta_p95_mm": 0.0030903758015483618,
+          "artificial_groove_fraction": 0.631718999467802,
+          "artificial_ridge_fraction": 0.18626929217668972
+        },
+        "prior": {
+          "shadow_median_delta_mm": 0.012535398826003075,
+          "shadow_abs_delta_p95_mm": 0.020040230825543404,
+          "unchanged_abs_delta_p95_mm": 0.03066885471343994,
+          "artificial_groove_fraction": 0.010643959552953698,
+          "artificial_ridge_fraction": 0.8738690792974987
+        },
+        "gated": {
+          "shadow_median_delta_mm": 0.0008542034775018692,
+          "shadow_abs_delta_p95_mm": 0.08115658909082413,
+          "unchanged_abs_delta_p95_mm": 0.03211997076869011,
+          "artificial_groove_fraction": 0.4704630122405535,
+          "artificial_ridge_fraction": 0.4651410324640766
+        },
+        "guard": {
+          "shadow_median_delta_mm": 0.008882584050297737,
+          "shadow_abs_delta_p95_mm": 0.024015001952648163,
+          "unchanged_abs_delta_p95_mm": 0.030878538265824318,
+          "artificial_groove_fraction": 0.15114422565194252,
+          "artificial_ridge_fraction": 0.592868547099521
+        }
+      }
+    }
+  }
+}
