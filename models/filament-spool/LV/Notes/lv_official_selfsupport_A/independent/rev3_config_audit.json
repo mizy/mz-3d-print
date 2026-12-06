@@ -1,0 +1,36 @@
+{
+  "lv_rev3": {
+    "diff": {},
+    "mesh_sha": "7a24ebcb301799acb29d2643a3b761f5d5ac6c75ea223a61b80c6fae8067204e"
+  },
+  "lv_rev3_auto": {
+    "diff": {
+      "enable_support": [
+        "0",
+        "1"
+      ]
+    },
+    "mesh_sha": "7a24ebcb301799acb29d2643a3b761f5d5ac6c75ea223a61b80c6fae8067204e"
+  },
+  "lv_rev3_low": {
+    "diff": {
+      "bottom_shell_thickness": [
+        "0",
+        "0.6"
+      ],
+      "sparse_infill_density": [
+        "15%",
+        "5%"
+      ],
+      "top_shell_layers": [
+        "5",
+        "3"
+      ],
+      "top_shell_thickness": [
+        "1",
+        "0.6"
+      ]
+    },
+    "mesh_sha": "7a24ebcb301799acb29d2643a3b761f5d5ac6c75ea223a61b80c6fae8067204e"
+  }
+}

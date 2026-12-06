@@ -1,0 +1,18 @@
+{
+  "wide": {
+    "file": "LV_wide_Window_Stubs_Trimmed_REVIEW.step",
+    "delta_mm3": 187.0184,
+    "sha256": "fd5bca167068f0aa87dcc46b5a8f70ad7f7005378e900f86084efc10d2381c9b",
+    "old_bridges_kept_below_z_mm": 5.5,
+    "verified_16_live_ribs": true,
+    "source_sha256": "294a85b15d250d7786987181139b3c0aff9a569b154e1c27bc7025ea1c0c4996"
+  },
+  "narrow": {
+    "file": "LV_narrow_Window_Stubs_Trimmed_REVIEW.step",
+    "delta_mm3": 377.0934,
+    "sha256": "449e285123b8543a97d38e16e84fbbc70e78166a81f3d501e5538018beff2a09",
+    "old_bridges_kept_below_z_mm": 5.5,
+    "verified_16_live_ribs": true,
+    "source_sha256": "87e22268314a3712912eae8386343d4092afe22bbad452ac800c191f287d9379"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "mode": "recoverable_trash",
+  "time_utc": "2026-11-18T13:14:48.525584+00:00",
+  "trash_directory": "/Users/miaozhuang/.Trash/filament-spool-chanel-old-assembly-20261118-211448",
+  "moved_roots": [
+    "Models/ChanelLight/CHANEL_PARKING_A_WINDOW_LIGHT_TRIAL.step",
+    "Models/AssemblyReview",
+    "Source/window_spool_assembly",
+    "Source/WINDOW_SPOOL_ASSEMBLY_REPRODUCTION.zip",
+    "Source/chanel_parking_A_window_light",
+    "Source/CHANEL_PARKING_A_WINDOW_PARAMETRIC_SOURCE.zip",
+    "Notes/window_spool_assembly",
+    "Notes/chanel_parking_A_window_light",
+    "Design/window_spool_assembly_cutaway.png",
+    "Design/parking_A_window_light_preview.png"
+  ],
+  "files": [
+    {
+      "relative": "Models/ChanelLight/CHANEL_PARKING_A_WINDOW_LIGHT_TRIAL.step",
+      "bytes": 6154673,
+      "sha256": "aebd14b1a16cb334717231dbe5325379227dd089aa0515e8a4cdc158a85b9dd5"
+    },
+    {
+      "relative": "Models/AssemblyReview/NOMINAL_LOCK_0_RIGID_OVERLAP.step",
+      "bytes": 6452267,
+      "sha256": "19d870f0c090904d3e6ee27368db26c41caef839c489aa5c6e0796abed2238a2"
+    },
+    {
+      "relative": "Models/AssemblyReview/ENTRY_ORIENTATION_SEATED_51.step",
+      "bytes": 6636868,
+      "sha256": "13ba07f8ea7f7ac10511ff2cd5c9be4334f81bfca5a20568ec1f9fc5dbd00083"
+    },
+    {
+      "relative": "Models/AssemblyReview/RETAINED_PREDETENT_8.step",
+      "bytes": 6635410,
+      "sha256": "44170417d9e49d10006bcacc9ce0badb9768b60f2e07ed79ca24df1dd067b308"
+    },
+    {
+      "relative": "Source/window_spool_assembly/requirements.txt",
+      "bytes": 33,
+      "sha256": "f7cd6e2941e00851a72225c6b4e6dd40bc9c3ab5060c5e77f989a996787c9554"
+    },
+    {
+      "relative": "Source/window_spool_assembly/paper_core_measurements.template.json",
+      "bytes": 346,
+      "sha256": "68dd14501d26576e4566f3b4a38a4b379a73cc81668d2f91dddd0a710039b6af"
+    },
+    {
+      "relative": "Source/window_spool_assembly/check_assembly.py",
+      "bytes": 2979,
+      "sha256": "bf60fa7571100042d8c6f013023940654e84415ac26ef0c03f5f7da0545d25e3"
+    },
+    {
+      "relative": "Source/window_spool_assembly/paper_core_check.py",
+      "bytes": 2551,
+      "sha256": "3ef2b8dede8558483d825fcb7044274f8b93244d7a30ea386a4a02ad66784326"
+    },
+    {
+      "relative": "Source/window_spool_assembly/README.md",
+      "bytes": 4166,
+      "sha256": "14c12c070175f21c5fbc82f5fb1cdf3a0aa3f53521b7ea87d29d9aeffa2c4bf4"
+    },
+    {
+      "relative": "Source/window_spool_assembly/visualize_assembly.py",
+      "bytes": 2567,
+      "sha256": "637703ebdf33962e5ff8cfd231a9baf4623c1d39a6d3c8b99b4f7d30d0ef61cd"
+    },
+    {
+      "relative": "Source/WINDOW_SPOOL_ASSEMBLY_REPRODUCTION.zip",
+      "bytes": 8346,
+      "sha256": "ff10aa9b24175154b51d2cfcfb6fea292f6ad3dc5e4f114bf9a55155dd14c43f"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/build_light.py",
+      "bytes": 2094,
+      "sha256": "1c4a3ce40bbde6cf380870ff9eb4c91d6b1b39ad5f8603606c670289f2bede74"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/HUB_README.md",
+      "bytes": 4471,
+      "sha256": "3c6a38c7863811def246cd1e6f755205721c4cf3d419ab5c5454fc8a11726d4c"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/parameters.json",
+      "bytes": 2892,
+      "sha256": "b01e7e68a3698a665d92f9ca4d748775e04a85d6ffe1c63db2936a5b63d1ae49"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/requirements.txt",
+      "bytes": 38,
+      "sha256": "b2d29e6c5f5d7698d54f8d4ce1b6b63410fbce33483c70e15e47d62e025f9cc0"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/narrow_lock.py",
+      "bytes": 3543,
+      "sha256": "1dcf8d8e8e2d63f2fe62237433a305ffb66df53227e739d7c2d9a35e9927a81f"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/official_hub.py",
+      "bytes": 4822,
+      "sha256": "d15d08fac96d0a42daab6fb3b1471852a9992a3ab6066e6aa86e573a40f6b59c"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/wide_cap_planes.json",
+      "bytes": 748,
+      "sha256": "ed03491dc0f5e77ce61d23e0f841492c7489ba9276f0b43b2dca1190df1733ed"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/parking_slot.py",
+      "bytes": 2208,
+      "sha256": "9db1414a90208f916bd27e92a37c6309e2008c28b5465fb4040ff6245415f628"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/wide_lock.py",
+      "bytes": 3224,
+      "sha256": "59e9d811289c00f61c21b97a8d42c80216517659ddf4d36d2fd5baa34aae31fb"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/long_windows.json",
+      "bytes": 1143,
+      "sha256": "9a1b8381880e5466fe76eb99f22056249289d860216c38be147d6cbafaf2455e"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/official_key.py",
+      "bytes": 1933,
+      "sha256": "889ce6d4adea50cfb3a8e8b14f790c0ccba1a0e2a45a617c22e54429e57963cb"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/hub_windows.py",
+      "bytes": 2217,
+      "sha256": "2b0460c7a9d8b460d01134b8c37ddf25a9c9956f8b424ac683077bf98a831f9f"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/README.md",
+      "bytes": 4025,
+      "sha256": "9d35d2ae60c31bbaedb4cf6476eb25decfdece35a3f13afa918e4e9e438eac54"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/build_official.py",
+      "bytes": 3600,
+      "sha256": "f3e664651f0f671c86bbcba22feef380097e77fa70d09a65a0389569032ed324"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/light_parameters.json",
+      "bytes": 1143,
+      "sha256": "d4e28b9c668b46484e5856789608ad20f2edda3d478ae612693eb881c7eb85d6"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/long_wide_windows.json",
+      "bytes": 1143,
+      "sha256": "d4e28b9c668b46484e5856789608ad20f2edda3d478ae612693eb881c7eb85d6"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/official_flange.py",
+      "bytes": 4717,
+      "sha256": "3f77169d940cec8e49f7a48d0e506321b453abb757d620650c436aa90aaa49eb"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/wide_lock_sketches.json",
+      "bytes": 33355,
+      "sha256": "d7d342c29e7da962bbe0ac200807d59c913a6e3bc107afe5d6999225fe49a247"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/light_motif.py",
+      "bytes": 1981,
+      "sha256": "b88623bcf25f533df2641c6bd1d48bd730943784780426855c01131d867efc88"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/wide_marker.py",
+      "bytes": 2092,
+      "sha256": "81ff6127bae8053b1ac22a7618a51bdaa50939ff42e8c658192413e44acbabde"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/WIDE_MARKER_README.md",
+      "bytes": 1950,
+      "sha256": "938b7d14f532843ab0a3cc9ebd9402e98e1483b6c756909ac09df5b866ad2965"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/light_flange.py",
+      "bytes": 3353,
+      "sha256": "24908092f710459549031e561752c445c2f6dcc76689ab8e11cbead0c33952c4"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/variant.json",
+      "bytes": 1143,
+      "sha256": "9a1b8381880e5466fe76eb99f22056249289d860216c38be147d6cbafaf2455e"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/NARROW_LOCK_README.md",
+      "bytes": 2601,
+      "sha256": "bd12e55aee4f99b02f0b16ba0e2de698a4c184ffb11732ae4aaab9442611b173"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/short_windows.json",
+      "bytes": 1143,
+      "sha256": "bad48b13bed2bbdcf4d9e909a24c535e4854f11d72bb21cc2ad676a3c250a6cc"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/build_official.cpython-311.pyc",
+      "bytes": 9512,
+      "sha256": "91c2ee560cce6b5e4152417d93299834a8b2d5dfceffeea1571f14d14878782f"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/light_motif.cpython-311.pyc",
+      "bytes": 5862,
+      "sha256": "2fe312aa2e618c4e947669c3f334768f6f4a8f79985fbff5d23ba59f772e782f"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/wide_lock.cpython-311.pyc",
+      "bytes": 11219,
+      "sha256": "36108f90f968fe7c4c56ae308c26696a0c4aa3fb2edb452c0e9594a2919c4ee3"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/official_flange.cpython-311.pyc",
+      "bytes": 11320,
+      "sha256": "687098fb0e08c8476bdfcbf3aaff70d88f45393931480a3fe8198a476de63c18"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/hub_windows.cpython-311.pyc",
+      "bytes": 5068,
+      "sha256": "2ab179415f8bc51ab377472f699f2560244877cfb4f91569e8ad50e536aa2e53"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/light_flange.cpython-311.pyc",
+      "bytes": 8742,
+      "sha256": "9bab2be9030fff5e761cd98a7a415cc57e7c678bb9877309cf6a55f05234e92e"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/narrow_lock.cpython-311.pyc",
+      "bytes": 8912,
+      "sha256": "489d4a32553743f85b2bf07e44404219ff5099d3ca493e01ef3bcf9ee2eb9088"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/parking_slot.cpython-311.pyc",
+      "bytes": 5169,
+      "sha256": "230ad18a316c08cca605728c52d622ac82182f4627eda2855df81ffdf601b1b0"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/wide_marker.cpython-311.pyc",
+      "bytes": 4973,
+      "sha256": "82ee1919cf141c43ba8df1563e2534b5302f2c2cb1f0f03d5ff2be067b57e07e"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/official_hub.cpython-311.pyc",
+      "bytes": 10649,
+      "sha256": "810c264763e7fe8f9fea747fa10e22d25ab6acc0721241110843e8b2b31370e8"
+    },
+    {
+      "relative": "Source/chanel_parking_A_window_light/__pycache__/official_key.cpython-311.pyc",
+      "bytes": 6426,
+      "sha256": "ba97e827b79a9c775fcb7b332f3bbbb526f98243c729e6017ae4ebfcf9b98060"
+    },
+    {
+      "relative": "Source/CHANEL_PARKING_A_WINDOW_PARAMETRIC_SOURCE.zip",
+      "bytes": 34703,
+      "sha256": "ef3aa488dc9bf95b2ff9567bcb92a8172802c1b3cfdd9b1941d196af1deebef3"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/REFERENCE_official_assembly_overlap_extra.json",
+      "bytes": 18194,
+      "sha256": "364ddd474b475338bfe1960a06de673ec1b9d9acbb26495709e1b258be8b7bd1"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/assembly.log",
+      "bytes": 27224,
+      "sha256": "7be3f8364b6a0d332f53ac2284444d0a6cc00f556fc99d0ab796c6a005a70f38"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/refill_install.html",
+      "bytes": 115143,
+      "sha256": "5341be22493e9eda4d1e327bd1c67ec8dabc3fdb7e4bc549dfaeba8f28afcd8c"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/assembly_results.json",
+      "bytes": 40514,
+      "sha256": "71dbe2941102da70d2a34d6381593760684d3b0e414559ae36dc1327ec06e8a4"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/REFERENCE_OFFICIAL_STL_ASSEMBLY.md",
+      "bytes": 2384,
+      "sha256": "939f71088c8973519b8d9c333dff8e8c758b4e1f512304db488f0d42d91474ce"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/REFERENCE_official_assembly_overlap.json",
+      "bytes": 41698,
+      "sha256": "fc3efcba08e8c59772946fc5fa2fbff2efff2b62edb9ef22956d70286ab2aa60"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/DELIVERY_MANIFEST.json",
+      "bytes": 819,
+      "sha256": "8fb908b1dceaf067c4e63ffdd215a7c67c0bd65641fc2c09db877bef2382ab46"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/refill_install.txt",
+      "bytes": 2956,
+      "sha256": "9190b4bb3f6c6c13ee9e5372c7b7942458c699da56983984c0fff2843ecf4eef"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/ASSEMBLY_AND_PAPER_CORE_EVIDENCE.md",
+      "bytes": 4782,
+      "sha256": "1746ccf0f4c9f736c60f38f694c098d70fe7ec2093919807e893174b746a2738"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/paper_template_validation.log",
+      "bytes": 1130,
+      "sha256": "70e19c7dfa4035ddc79e63933c0c19b797f69cb044793c4f7370fb3047545551"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/README.md",
+      "bytes": 4166,
+      "sha256": "14c12c070175f21c5fbc82f5fb1cdf3a0aa3f53521b7ea87d29d9aeffa2c4bf4"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/path_results.csv",
+      "bytes": 3847,
+      "sha256": "698579b2154325208ccce9df2f2efa98af32280cdbd64486289abb60c07c9664"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/REPORT_SHA256.json",
+      "bytes": 1297,
+      "sha256": "ec81e16aae8e2dcb29735a6d24b404ef892677945941523a12ce532913782a3e"
+    },
+    {
+      "relative": "Notes/window_spool_assembly/paper_core_support_geometry.json",
+      "bytes": 625,
+      "sha256": "58776ace14361b2f4370b8498b82598c58e034004a52c449e3feb94ec190ec91"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/saved_source_validation.json",
+      "bytes": 5222,
+      "sha256": "4a141a2f2dfe79c7267050d29f7da35f3a53d7257f647be31869135a78f69566"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/source_reproduction.json",
+      "bytes": 198,
+      "sha256": "580edaf0f9c8bfce81fc49d461ae03366af7426fb14533999d03b419fbecf20a"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/saved_source_reproduce.log",
+      "bytes": 385,
+      "sha256": "7f7d1bab93eca2afd208e1afdc653eb8d0c168cdaf641ae7ab3573801b3765b5"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/DELIVERY_MANIFEST.json",
+      "bytes": 499,
+      "sha256": "773df490f5ea4dc5e7f08499d366be175a8f5c71550b9661c1624353a89b4fbf"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/reference_provenance.json",
+      "bytes": 267,
+      "sha256": "703e98fb6f5d336e001adbd0a56bf596a977d517b00af475b6d33b5b07302556"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/verify_regions.py",
+      "bytes": 1101,
+      "sha256": "b29fd943cb1665bd7be1c0cad8b72a2446ab2b446e51ae9e18d1861831fdb109"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/summarize.py",
+      "bytes": 1542,
+      "sha256": "ecf1e5e81f0faeae0a342a29a93bc1ac49fac33ef36a64aa424bf15ecc5c4151"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/gcode_mass.json",
+      "bytes": 15786,
+      "sha256": "03ab27fd9055190379918f7e973d054a36e8e91fd7ee63c87d9b98162695b651"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/README.md",
+      "bytes": 4025,
+      "sha256": "9d35d2ae60c31bbaedb4cf6476eb25decfdece35a3f13afa918e4e9e438eac54"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/REFERENCE_FEM_REPORT_119g_REV2.md",
+      "bytes": 3725,
+      "sha256": "e36adf757f4e666ac1a064f54a6b00cbe8c561768ca11b27aae825fce1a60c01"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/pack_and_slice.py",
+      "bytes": 2565,
+      "sha256": "de054194c3aa75c945615a733c85ccb93fac2baab46ee078bb61090f74700d11"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/gcode_mass.py",
+      "bytes": 1999,
+      "sha256": "a948c6d6716b7650dc36fd47a2e396debfbba4fb70630472a61ee034c252f463"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/native_wide3.log",
+      "bytes": 385,
+      "sha256": "2e666a4765c561b771a2c47700f768c4b97269f03d9df7c1e59964733ded83dc"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/REPORT_SHA256.json",
+      "bytes": 3370,
+      "sha256": "2ee55fe77d26fd9c58a59ff691e01dbd3870f2b05032b884fe36852cf012b62e"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/INDEPENDENT_PLAN.md",
+      "bytes": 3905,
+      "sha256": "c8ad39f747253026ad53b420441020aa174a8bf102fa505ce168ba2c665509ba"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/preview_wide3.py",
+      "bytes": 1765,
+      "sha256": "fe76b30534c0f6dc7d8d506779261310a2acb40c08b3e3bdb19a29cdcf79c101"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/FINAL_INDEPENDENT_REVIEW.md",
+      "bytes": 3807,
+      "sha256": "74ba921e7a85ee65966b70c0762802af5d172cc6cec8ed6f343dec58e0165a43"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/FINAL_RESULTS.json",
+      "bytes": 4256,
+      "sha256": "f3ffa2a46ca853c7e2e3a6f42fcef11c9eb270f31c2863bed21547204086d263"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/narrow_slice_result.json",
+      "bytes": 3994,
+      "sha256": "03fa1a6057e09bbf9f497bbcb8b1e4a34c83778352d151c8bca9626221b32669"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/slice_reports.json",
+      "bytes": 7870,
+      "sha256": "de0072e35ffced77e644868db86c6d60a94bb8b90aa6d31fb1c798c7c34778e5"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/protected_regions.json",
+      "bytes": 1499,
+      "sha256": "3af7e7a2ecdb694cc27637c2a62388dbcb2da31e0c0d338c9cdbc06895199971"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/mesh_reports.json",
+      "bytes": 4114,
+      "sha256": "1656bf3e17137b3b1e0f15f6acaa28c0f362964f15dd5c994f0a25fa8768678e"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/cad_validation.json",
+      "bytes": 1723,
+      "sha256": "2772a0363c482119bdbed95e52d481b1a1cdf33910839562587040c5987db62f"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_wide_v3/wide_slice_result.json",
+      "bytes": 3990,
+      "sha256": "e9bc95d08272c92fc9acd6fd381fd23b58556b536198db040b737607fdd87e6f"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/narrow_slice_result.json",
+      "bytes": 3979,
+      "sha256": "00074189c5965988a405179731ba251f91bda872b91b33849e8a167b0ae184a9"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/slice_reports.json",
+      "bytes": 7845,
+      "sha256": "d3fd779b7b08158fc03e72bb3c30e55aaeb92a2faf314684745314d35461957a"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/protected_regions.json",
+      "bytes": 1499,
+      "sha256": "3af7e7a2ecdb694cc27637c2a62388dbcb2da31e0c0d338c9cdbc06895199971"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/mesh_reports.json",
+      "bytes": 4104,
+      "sha256": "ec1a4e046a673a919f81f617ac92f53c5b889526534c81d6c024b6876c0f05c2"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/cad_validation.json",
+      "bytes": 1724,
+      "sha256": "b5285b6dda3a39359ec8c6bf1a16b8f00be24642c537d1368311750d783de7e9"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/long_v2/wide_slice_result.json",
+      "bytes": 3980,
+      "sha256": "7ae5e8c32305ae046d382b1c03c8c43b0c1822220c15327f106afa41345004b8"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/short_v2/narrow_slice_result.json",
+      "bytes": 3987,
+      "sha256": "0c43aa60517e847160044687b1aa9db17fbea7b21adac1b014dd2380907a8259"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/short_v2/slice_reports.json",
+      "bytes": 7840,
+      "sha256": "1a146455f79714f2279543647c3e1b8b4d61274f52ead1ffa3ae353949ac30e2"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/short_v2/mesh_reports.json",
+      "bytes": 4091,
+      "sha256": "3c2d966c014ab6490ded2bc60b6f1de59f3b14ad39b75dffc45a8b4755d3cf7a"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/short_v2/cad_validation.json",
+      "bytes": 1725,
+      "sha256": "db2cfd6b35cedb35007aeaf8c40595217bee48c20f9caadbe68c1824b76f19a7"
+    },
+    {
+      "relative": "Notes/chanel_parking_A_window_light/short_v2/wide_slice_result.json",
+      "bytes": 3967,
+      "sha256": "bdf16da01e02fe15aa94eec28346fc4450e553908e48926897df33c6268d3e72"
+    },
+    {
+      "relative": "Design/window_spool_assembly_cutaway.png",
+      "bytes": 385309,
+      "sha256": "4e557240ba4073fa49b11ebdb6a49e3fc18d712fa59af8dd0099258acce6c446"
+    },
+    {
+      "relative": "Design/parking_A_window_light_preview.png",
+      "bytes": 519940,
+      "sha256": "c1a6e12d4a8558ef158e31b6d47761293f03afd6736db7e377de106d378a2637"
+    }
+  ],
+  "file_count": 99,
+  "bytes": 27407101,
+  "protected_hashes": {
+    "Models/ChanelLight/PARKING_A_WINDOW_TRIAL.3mf": "0c2ed6c81a51750fe3e9d5beb36dfe809adec5e09428b4aba7db5b47cac8f4f3",
+    "Models/ChanelLight/CHANEL_PARKING_A_SELF_SUPPORT_ROOF_TRIAL.step": "be8fbf5507f595c9ff257d2532e44dcd33dabd9673f9b35177b9fa879b196f52",
+    "Models/OfficialBaseline/BAMBU_OFFICIAL_REFERENCE_NATIVE_BASELINE.step": "bdaede34a24c5cd80b7c7f63cc33f1d28684d43209536d1d925e037057b7d0fc"
+  },
+  "remaining_step_files": [
+    "Models/ChanelLight/CHANEL_PARKING_A_SELF_SUPPORT_ROOF_TRIAL.step",
+    "Models/OfficialBaseline/BAMBU_OFFICIAL_REFERENCE_NATIVE_BASELINE.step"
+  ]
+}

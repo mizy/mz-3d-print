@@ -1,0 +1,1825 @@
+{
+  "time_utc": "2026-11-18T13:04:30.998155+00:00",
+  "mode": "recoverable trash only",
+  "trash_directory": "/Users/miaozhuang/.Trash/filament-spool-chanel-abandoned-folders-20261118-210430",
+  "roots": [
+    "Source/chanel_ultralight_spoke_research",
+    "Notes/chanel_ultralight_spoke_research",
+    "Source/chanel_ultralight_wall_relief_research",
+    "Notes/chanel_ultralight_wall_relief_research",
+    "Source/chanel_sparse_lower_core_research",
+    "Notes/chanel_sparse_lower_core_research",
+    "Source/CHANEL_ULTRALIGHT_SPOKE_RESEARCH_SOURCE.zip",
+    "Source/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH_SOURCE.zip",
+    "Design/ultralight_spoke_research_preview.png",
+    "Design/ultralight_wall_relief_research_preview.png",
+    "Design/sparse_lower_core_research_preview.png",
+    "Models/WeightTrials",
+    "Models/Assembly",
+    "Models/Tests",
+    "Models/Review",
+    "Models/Concepts",
+    "Source/parametric_rebuild/Review"
+  ],
+  "empty_directories": [
+    "Models/WeightTrials",
+    "Models/Assembly",
+    "Models/Tests",
+    "Models/Review",
+    "Models/Concepts",
+    "Source/parametric_rebuild/Review"
+  ],
+  "files": [
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/build_light.py",
+      "bytes": 2091,
+      "sha256": "8a9cdee7f160dcd5b09e26da25eb14dc2fbfcb657e9320a2796d6686f7136868"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/parameters.json",
+      "bytes": 2892,
+      "sha256": "b01e7e68a3698a665d92f9ca4d748775e04a85d6ffe1c63db2936a5b63d1ae49"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/flange_previous.py",
+      "bytes": 3353,
+      "sha256": "24908092f710459549031e561752c445c2f6dcc76689ab8e11cbead0c33952c4"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/narrow_lock.py",
+      "bytes": 3543,
+      "sha256": "1dcf8d8e8e2d63f2fe62237433a305ffb66df53227e739d7c2d9a35e9927a81f"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/official_hub.py",
+      "bytes": 4822,
+      "sha256": "d15d08fac96d0a42daab6fb3b1471852a9992a3ab6066e6aa86e573a40f6b59c"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/wide_cap_planes.json",
+      "bytes": 748,
+      "sha256": "ed03491dc0f5e77ce61d23e0f841492c7489ba9276f0b43b2dca1190df1733ed"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/parking_slot.py",
+      "bytes": 2208,
+      "sha256": "9db1414a90208f916bd27e92a37c6309e2008c28b5465fb4040ff6245415f628"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/wide_lock.py",
+      "bytes": 3224,
+      "sha256": "59e9d811289c00f61c21b97a8d42c80216517659ddf4d36d2fd5baa34aae31fb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/official_key.py",
+      "bytes": 1933,
+      "sha256": "889ce6d4adea50cfb3a8e8b14f790c0ccba1a0e2a45a617c22e54429e57963cb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/hub_windows.py",
+      "bytes": 3696,
+      "sha256": "b04150215417219f9da193b343802b21d7433364493e93476cfd070f956aa747"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/README.md",
+      "bytes": 760,
+      "sha256": "349558f81b3442bf9c0f1c0ae886424ad4acac20e2d7f1cc2d1867515f07ea05"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/build_official.py",
+      "bytes": 3600,
+      "sha256": "f3e664651f0f671c86bbcba22feef380097e77fa70d09a65a0389569032ed324"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/light_parameters.json",
+      "bytes": 1373,
+      "sha256": "d94253393f0e12c29599bfe79958949b956df5251aaeb5d4eee9a77a6b8838c0"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/official_flange.py",
+      "bytes": 4717,
+      "sha256": "3f77169d940cec8e49f7a48d0e506321b453abb757d620650c436aa90aaa49eb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/wide_lock_sketches.json",
+      "bytes": 33355,
+      "sha256": "d7d342c29e7da962bbe0ac200807d59c913a6e3bc107afe5d6999225fe49a247"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/light_motif.py",
+      "bytes": 1981,
+      "sha256": "b88623bcf25f533df2641c6bd1d48bd730943784780426855c01131d867efc88"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/wide_marker.py",
+      "bytes": 2092,
+      "sha256": "81ff6127bae8053b1ac22a7618a51bdaa50939ff42e8c658192413e44acbabde"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/light_flange.py",
+      "bytes": 2368,
+      "sha256": "0b722f2e9ca37f9efbfff735f6068aa205ee7fcfe971bba1946103195cdb75a5"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/build_official.cpython-311.pyc",
+      "bytes": 9515,
+      "sha256": "03ddc75cd5d1f55ad5c6aa467b0efaee2ccf38e712bcd97c5baacfd004f8e07e"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/light_motif.cpython-311.pyc",
+      "bytes": 5865,
+      "sha256": "214e0af425c87a1abb688afa028b9c1dc017c34c6904c221931c3bf7ec68a7e4"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/wide_lock.cpython-311.pyc",
+      "bytes": 11222,
+      "sha256": "2604e66d5707a22b41ccb6d8210f8cbf6ee191fe7fa5f41af8c9e5267577dd13"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/official_flange.cpython-311.pyc",
+      "bytes": 11323,
+      "sha256": "a49eda087b1961f62a211ab5dcd12cc6c2c973bb8890a99b0695e05fe7738c84"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/hub_windows.cpython-311.pyc",
+      "bytes": 9137,
+      "sha256": "f2ec3cc65c166a3d1e7869a32db576e856b37df784a5eebb12543aefb9c46a84"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/light_flange.cpython-311.pyc",
+      "bytes": 4831,
+      "sha256": "d5acc24af942e54b8383c83a8f1cd50b9aae0f39929b6c89fae0861e75b4c2a5"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/narrow_lock.cpython-311.pyc",
+      "bytes": 8915,
+      "sha256": "15db9e912827c381ec209ab9a64e2fcdcfef66ec83acc047464e306245f0599c"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/parking_slot.cpython-311.pyc",
+      "bytes": 5172,
+      "sha256": "62b9cd53479963c3e30b2e6869e4938c80485311b45d4cbc692ec290b33ac8b4"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/wide_marker.cpython-311.pyc",
+      "bytes": 4976,
+      "sha256": "6fee35a302d42ec38f9cf786ad13f59a668413833895ee31c57959bd2533af04"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/flange_previous.cpython-311.pyc",
+      "bytes": 8748,
+      "sha256": "d5ff20c555da2eb6f41b0dd1f77b017d6d11d8f10fc24cb292cc319dff5582cc"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/official_hub.cpython-311.pyc",
+      "bytes": 10652,
+      "sha256": "e77536073f3e6f3a91564050387a8c9ea23a9b02341e872cacc9d7a8aea3a729"
+    },
+    {
+      "relative": "Source/chanel_ultralight_spoke_research/__pycache__/official_key.cpython-311.pyc",
+      "bytes": 6429,
+      "sha256": "0b247c2bb7977aae0356ce1b1a66e8b2d48a4308711c4a63e7753078e2f060b3"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/saved_source_validation.json",
+      "bytes": 5467,
+      "sha256": "966333fdb1c74bb494dc0723a0bf625840bcc5d61737fb9ae331879d7577156d"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/variant_mesh.log",
+      "bytes": 167,
+      "sha256": "d6f062e82c4718068334ff02c8c930b99bc9be35a0a3723ebfd2136711ec7cd2"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/variant_mesh.json",
+      "bytes": 220,
+      "sha256": "a6bc15ef48aa7375c74cfa5831dcc26e83b5a34ecceabdce85ce5e8ba2eb88ea"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/check.py",
+      "bytes": 705,
+      "sha256": "9624babbe339190dc98fee1f2fb0c26e4959e0ae7b8deb858fb49e1f1c1212db"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/variant_validation.json",
+      "bytes": 5466,
+      "sha256": "7a06a242f974ad638c24a2cd0f854d5c724fba858bab96f8ad6c2db1393f0df4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/RESEARCH_PLAN.md",
+      "bytes": 1620,
+      "sha256": "f8bc582245878b386b24ffb48584492daf2517ebe3b0affe0e54ad913c614976"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/REVISION2.md",
+      "bytes": 500,
+      "sha256": "3631dbc1940e88656c3912766aa1667467f28d00ef83490db0865e794d3b70b4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/validation.json",
+      "bytes": 5467,
+      "sha256": "574193e0dc820cc966da131973744c22bbcb20eed34a67227b6f79471f8928d3"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/manifest.json",
+      "bytes": 3381,
+      "sha256": "72e163cce9f483edb42086d905b09fe2fbb356ee66f38f692c7ae6540bc53187"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/variant_parameters.json",
+      "bytes": 1373,
+      "sha256": "225aff961823952961ef5a4bd6f4a3dea811005a5711dcd8fd618aa7346c0ea1"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/protected_regions.json",
+      "bytes": 609,
+      "sha256": "4ec3df6956cb77875541644fab3ba11daa2b26ec66606832697c221c25f26058"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/check.log",
+      "bytes": 489,
+      "sha256": "91fe37c3b667b543675603c683bcf4236fb27ca574d5a626ed7342900b84a351"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/analyze_paths.py",
+      "bytes": 1681,
+      "sha256": "68d15ad9a221e1027e3a432414394d67a624510d422fc9ce013e03ea9bb9e889"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_spoke_rev2.json",
+      "bytes": 961,
+      "sha256": "b6b720df90199417278fac4a8282684a0c752f41887dd0e9719c15b43ccb7149"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_spoke.json",
+      "bytes": 959,
+      "sha256": "c57cf06a557ef0549eeb7fdce675d6f49d1e448b71735fcfb6f0ee38c982347a"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/gcode_mass.json",
+      "bytes": 15770,
+      "sha256": "797feccd241a4eed2fdb66df593131a5dff9ded46b324a4e2cc424d2f27c96b1"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/SPOKE_FINAL_INDEPENDENT_REVIEW.md",
+      "bytes": 3966,
+      "sha256": "e41638dd3356fc7539f6ba0576f6f1d945a6958e9fc6bdb43fb02745771cb352"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/REV2_FINAL_RESULTS.json",
+      "bytes": 5271,
+      "sha256": "4f02ddfd7a240c729d1147b0bbf373a3ba2c6dda3e54a333523980a88b968548"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/pack_and_slice.py",
+      "bytes": 2753,
+      "sha256": "5f3bd8bd044ed82bfe6a13e361ba21028c573ba3d60bbdcce1f57b8ad536bc33"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/gcode_mass_fine.py",
+      "bytes": 2028,
+      "sha256": "18fc0326cb14b1f6c713ea4a59cb659407b29f93772ac4cf6a2b9d0070f78e42"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/gcode_mass.py",
+      "bytes": 1987,
+      "sha256": "7044b27c8700d86f426211b5a90897939a9745062d5e674261273254dd0368d4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_latest_spoke_auto.json",
+      "bytes": 960,
+      "sha256": "d3d55844e4425c6d95d3e38a9bdd4fd1ed38b930212b950eb75863c5f5e7b814"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/latest_user_settings.json",
+      "bytes": 58174,
+      "sha256": "cd94fccaea79ac31312a9bacae01a5b88d0ccbf84d2c0e55d1b64bdff94fddb8"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_latest_spoke.json",
+      "bytes": 959,
+      "sha256": "d85b0c64298c0b20340eb87c8b61a914f28aeb85c482bf1cd96ca95779122c84"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/pack_and_slice_latest.py",
+      "bytes": 2818,
+      "sha256": "220447693706de93fd63b85de8af0364c35b53172023ceb2273c8e4864be9c0c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/gcode_mass_fine.json",
+      "bytes": 15880,
+      "sha256": "5affb78372fa0a63403dcd149ecd7c00498edb1c3fed01e89fccb1c9c6926741"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/latest_config_diff.json",
+      "bytes": 1928,
+      "sha256": "71da907052074fbafa1ab9137ce44d6cc9b62dea781c1dd31611436a1117c423"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_relief_rev2.json",
+      "bytes": 924,
+      "sha256": "d6f865c9a559ab18ec8f6eadc5491da62948c23f5a6999ef7839b36d33bf07d9"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/INDEPENDENT_60G_FEASIBILITY.md",
+      "bytes": 4401,
+      "sha256": "046dee61002d72b4b3d866ddebbac7df6f787b2eebcf6ac6172dd2a10e2d5763"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_latest_baseline.json",
+      "bytes": 1564,
+      "sha256": "4b6be136b7a5af7cd449e8f774f2ccea63a5c9f797c3844cf4ed81541a8fbba4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/paths_relief_rev2_auto.json",
+      "bytes": 924,
+      "sha256": "13060e7fc875451fc339c9483a6f91be133fa77cf5febde3db6a630f9a81ce31"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/latest_controlled_comparison.json",
+      "bytes": 278,
+      "sha256": "6fc80c3832951eaf24641d08f18bdd92c8b7524bc4e076bce00c776630223320"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/REV2_CORRECTION_REVIEW.md",
+      "bytes": 2496,
+      "sha256": "e5dad83826f305ae698be3454ab5441a6256c4d36f01b8568e81ae28c6010720"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/superseded_hole_pad_truncated/CHANEL_ULTRALIGHT_SPOKE_RESEARCH.step",
+      "bytes": 1450643,
+      "sha256": "c3632b68d27dc99ab44bc1fbe5fa3ca5be0a731b30bec828506885c78a42a5d1"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/superseded_hole_pad_truncated/validation.json",
+      "bytes": 5467,
+      "sha256": "ced4d2b6e3c262457cac23f1e74efc575e91e9461d6d7f6e23545694a9887fb8"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/superseded_hole_pad_truncated/manifest.json",
+      "bytes": 3217,
+      "sha256": "dce8c6d7c45a6b0b5cf47f85ab90297c1ee7c761c046dcefebf233e3b048efa3"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2_auto/slice_reports.json",
+      "bytes": 7538,
+      "sha256": "788e90e7e7c50c1a3cebadec144b41b93a750d33e2ed6408d5440c146037c9b2"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2_auto/narrow_result.json",
+      "bytes": 3819,
+      "sha256": "0bb9c9620290dc1d4c9a0460721e729228b90d41ae4e2c5d6db1649478acba2c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2_auto/mesh_reports.json",
+      "bytes": 3945,
+      "sha256": "7729aca05b2bdff5c200e2d978d4a4c2aae1815661dcc73ee56eaa5b7ca3cba2"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2_auto/wide_result.json",
+      "bytes": 3813,
+      "sha256": "bf9f14de80aa276f77f05e62ec2d01c243f8500e1b6d38dbb3fe2f9d433f2ef6"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke_rev2/slice_reports.json",
+      "bytes": 7526,
+      "sha256": "34b91eb604e2ae9f946e1c6800faf2bde8cac3271c26f926c6a984a2768f6b78"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke_rev2/narrow_result.json",
+      "bytes": 3806,
+      "sha256": "a96999f862664959de33120207e5f4d222b16fc31c7a9e9be38faa7a841eb9d4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke_rev2/mesh_reports.json",
+      "bytes": 3946,
+      "sha256": "4174d66968b7310af27d6aef6d81e4fe4d5b834a8754dfb2da4b48d2299470dd"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke_rev2/wide_result.json",
+      "bytes": 3814,
+      "sha256": "9994d9d8d8ec289d3a9e5ff49cea3758ecd3192f9a6f7048661e392bf6fae335"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_baseline/slice_reports.json",
+      "bytes": 7648,
+      "sha256": "eab1a6a4a32f802f925b1b574fc6d3ab75b89e196f1271e3b4c3304e6d8c653f"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_baseline/narrow_result.json",
+      "bytes": 3874,
+      "sha256": "8bc27d028952bc7b8d054c549fd846a510ff9dba87efd44a217d61a75652dcdc"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_baseline/mesh_reports.json",
+      "bytes": 4004,
+      "sha256": "daceb2ce72385689844471b94fb6fb258530b7a2c572a9d4833cd2a036417457"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_baseline/wide_result.json",
+      "bytes": 3872,
+      "sha256": "7b918711cafbec24bd1245c6c841d1cde5294d747e82ab42f5a97a6de652cfe0"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke/slice_reports.json",
+      "bytes": 7509,
+      "sha256": "439dd7e3d204da0e250946af58316b6c958fd1c124a1b03d33f8ef9ec51c2421"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke/narrow_result.json",
+      "bytes": 3795,
+      "sha256": "52b279c5b75c3a2820c2664c6f44041796abbf4bdfa5e39e9ab852a746a0730e"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke/mesh_reports.json",
+      "bytes": 3940,
+      "sha256": "992dd708d8ee726854663f4d91195d80cd8ac85709fe7f8a0368d8c615759b06"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_spoke/wide_result.json",
+      "bytes": 3808,
+      "sha256": "6babd1245e9a615e0c6113f7bd5c555b76be70b556f6500d9d432d650f25b4c8"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke_auto/slice_reports.json",
+      "bytes": 7545,
+      "sha256": "b50187b419b32fff5c596e54141bbc0e93c2763f3bc985a73355804e618c01dd"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke_auto/narrow_result.json",
+      "bytes": 3817,
+      "sha256": "1e15c8e3e9b859b26568bdbbdf34cf570449a90d5666eb9a4da82418c11aed9f"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke_auto/mesh_reports.json",
+      "bytes": 3954,
+      "sha256": "856cef88efde51af890d9825e41b5a6cb5f450bda3defbfe537468049e664a2c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke_auto/wide_result.json",
+      "bytes": 3822,
+      "sha256": "2905e9ef57dd9cff5d60f73b741317f5b51911b0e14b0077eb3c6a46843c0e27"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke/slice_reports.json",
+      "bytes": 7529,
+      "sha256": "8433e654084b078796ddcbcfc562b1001cbfdc5df90dd95fc4ce83dc49657289"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke/narrow_result.json",
+      "bytes": 3812,
+      "sha256": "61678da658a7f0060114939ca416b1dcfc8ca8e9310f4496d60f5164702424c4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke/mesh_reports.json",
+      "bytes": 3943,
+      "sha256": "6881f5c069f384ac25ffb4eafbadc040d34fa49eaf77f25bc94fcf121c875c08"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_latest_spoke/wide_result.json",
+      "bytes": 3811,
+      "sha256": "2673def76d9f69118ce38bd17490739848a0b2ff89f23d302d084889beb9a455"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2/slice_reports.json",
+      "bytes": 7520,
+      "sha256": "3685acb9951eef501b3cb5526028b5d4a7246c52965a1dce958edd742cc62f02"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2/narrow_result.json",
+      "bytes": 3811,
+      "sha256": "5cd524e4323fe5b1420ff8e2a75b8183a0eb9a817aca128b1d3c73e0db5cbc67"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2/mesh_reports.json",
+      "bytes": 3935,
+      "sha256": "9f6207d5e038489150caa84e66e3d37f399eeb4b69a2d6e7e91b6a4dc591e201"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_spoke_research/independent/slice_relief_rev2/wide_result.json",
+      "bytes": 3803,
+      "sha256": "d7a31ae918256c5f2b3eaae25e7698db9fa2ed4a2a423fa1c638f48ec4d6344e"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/build_light.py",
+      "bytes": 2091,
+      "sha256": "8a9cdee7f160dcd5b09e26da25eb14dc2fbfcb657e9320a2796d6686f7136868"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/build_relief.py",
+      "bytes": 2210,
+      "sha256": "69bd357cf678881cb00581c67918ee87fed553f1e127a30e4aa7b989f95d7242"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/parameters.json",
+      "bytes": 2892,
+      "sha256": "b01e7e68a3698a665d92f9ca4d748775e04a85d6ffe1c63db2936a5b63d1ae49"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/flange_previous.py",
+      "bytes": 3353,
+      "sha256": "24908092f710459549031e561752c445c2f6dcc76689ab8e11cbead0c33952c4"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/narrow_lock.py",
+      "bytes": 3543,
+      "sha256": "1dcf8d8e8e2d63f2fe62237433a305ffb66df53227e739d7c2d9a35e9927a81f"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/official_hub.py",
+      "bytes": 4822,
+      "sha256": "d15d08fac96d0a42daab6fb3b1471852a9992a3ab6066e6aa86e573a40f6b59c"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/wide_cap_planes.json",
+      "bytes": 748,
+      "sha256": "ed03491dc0f5e77ce61d23e0f841492c7489ba9276f0b43b2dca1190df1733ed"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/center_relief.py",
+      "bytes": 2518,
+      "sha256": "c5325e39a679997f3c988bb7967036507f2f48361c86a127f1316f974cca762f"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/parking_slot.py",
+      "bytes": 2208,
+      "sha256": "9db1414a90208f916bd27e92a37c6309e2008c28b5465fb4040ff6245415f628"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/wide_lock.py",
+      "bytes": 3224,
+      "sha256": "59e9d811289c00f61c21b97a8d42c80216517659ddf4d36d2fd5baa34aae31fb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/official_key.py",
+      "bytes": 1933,
+      "sha256": "889ce6d4adea50cfb3a8e8b14f790c0ccba1a0e2a45a617c22e54429e57963cb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/hub_windows.py",
+      "bytes": 3696,
+      "sha256": "b04150215417219f9da193b343802b21d7433364493e93476cfd070f956aa747"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/README.md",
+      "bytes": 730,
+      "sha256": "0f97f03923fdcfbe3a0fce2f19c9dabda44f90e8d0be18a472ec483a8f0ae90d"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/build_official.py",
+      "bytes": 3600,
+      "sha256": "f3e664651f0f671c86bbcba22feef380097e77fa70d09a65a0389569032ed324"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/light_parameters.json",
+      "bytes": 1373,
+      "sha256": "d94253393f0e12c29599bfe79958949b956df5251aaeb5d4eee9a77a6b8838c0"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/official_flange.py",
+      "bytes": 4717,
+      "sha256": "3f77169d940cec8e49f7a48d0e506321b453abb757d620650c436aa90aaa49eb"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/wide_lock_sketches.json",
+      "bytes": 33355,
+      "sha256": "d7d342c29e7da962bbe0ac200807d59c913a6e3bc107afe5d6999225fe49a247"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/light_motif.py",
+      "bytes": 1981,
+      "sha256": "b88623bcf25f533df2641c6bd1d48bd730943784780426855c01131d867efc88"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/wide_marker.py",
+      "bytes": 2092,
+      "sha256": "81ff6127bae8053b1ac22a7618a51bdaa50939ff42e8c658192413e44acbabde"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/light_flange.py",
+      "bytes": 2368,
+      "sha256": "0b722f2e9ca37f9efbfff735f6068aa205ee7fcfe971bba1946103195cdb75a5"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/relief.json",
+      "bytes": 1791,
+      "sha256": "ca497d218d8e3e2ae8b3fa57fd7db8f17221e276da79eea0b4991bb70814f41e"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/build_official.cpython-311.pyc",
+      "bytes": 9521,
+      "sha256": "b31a788e6701ee6c901245a96a70dfee6d973cef81822a8bdab80aa4f5838e6c"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/center_relief.cpython-311.pyc",
+      "bytes": 5889,
+      "sha256": "a38fa35d64ee67c5fd693f472fc2bc40a9029a48df6e43fc2ccefbebd86c751b"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/light_motif.cpython-311.pyc",
+      "bytes": 5871,
+      "sha256": "e4c3d913225e897ff9013b6bc40c9e5fd0d1110af18bf1fc6c6f4f2924b26765"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/wide_lock.cpython-311.pyc",
+      "bytes": 11228,
+      "sha256": "31788e28589f07f9b0accdf38c06f4e03bb3baa288c6e61d5794badf611c3a12"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/official_flange.cpython-311.pyc",
+      "bytes": 11329,
+      "sha256": "f09e9979c319611daa78fa15a67ff94f9bd56bd1a2d59294c92c7b707d5b4231"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/hub_windows.cpython-311.pyc",
+      "bytes": 9143,
+      "sha256": "508808a31aaba4caadc2cb9423045a3ff33776c9ee5429788a780fe1770b8fe8"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/light_flange.cpython-311.pyc",
+      "bytes": 6037,
+      "sha256": "94b11e1d362b1898318ed3a20bac47b31c4ab8edcb6ecb30da9bdb42fdb2551a"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/narrow_lock.cpython-311.pyc",
+      "bytes": 8921,
+      "sha256": "7f07af6409c361cdad1b8dad3e96f303eb410b581da37084dee40e5b69f3a488"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/parking_slot.cpython-311.pyc",
+      "bytes": 5178,
+      "sha256": "6c579874f3485fdbb2706e07323034aa3133d3108bfb45850d4096015c0de2dc"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/wide_marker.cpython-311.pyc",
+      "bytes": 4982,
+      "sha256": "cb533d3abcd3520c9c475983a85c67e4cc7aae2aac19c80f88e33dfd9d51e424"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/flange_previous.cpython-311.pyc",
+      "bytes": 8754,
+      "sha256": "cbd2a1e83465ef040e070bd7648a2282bd8e58446821bb1c91a76611dc06b962"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/official_hub.cpython-311.pyc",
+      "bytes": 10658,
+      "sha256": "b94749a36d32e86ee0b45e92b152aa422771b0e6b9a762967b0200e4f7a78e9b"
+    },
+    {
+      "relative": "Source/chanel_ultralight_wall_relief_research/__pycache__/official_key.cpython-311.pyc",
+      "bytes": 6435,
+      "sha256": "e70461204a58c1a4e54c25198f34495350657e288928286b2d0463a1ce84e30b"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_reproduce.log",
+      "bytes": 383,
+      "sha256": "e154090358aa3b510deb3a582394d136632d60c758fcaf7ce295e6afd5f41086"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_protected_regions.json",
+      "bytes": 3307,
+      "sha256": "d612d7ce89440f0f5e8663ae182aecada6b54366703612c4eca2fcf7e6d7481a"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/assembly_relief.py",
+      "bytes": 506,
+      "sha256": "e5a31f45dbd4836638824d46aacb7069379d7cacc0339ee27494410a6b0e9915"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_variant_test.log",
+      "bytes": 222,
+      "sha256": "62f6914c4ef9fa90bb611986f4627e8636151a661927a3a656a0709c59d257d8"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_protected_regions.json",
+      "bytes": 2459,
+      "sha256": "29064d08ee37d38a547013d0c910e0bd95a9c1aa0fd9abe9598d35816409e235"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/assembly_relief_rev2.py",
+      "bytes": 521,
+      "sha256": "8fae190bed635d08c0466ab5f889c408fd7aa76adc68acf5e91827cc559ce938"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_assembly_checks.json",
+      "bytes": 390,
+      "sha256": "b616a7ed017e8a55f41d34c9429c0338cc039ff35864e51be3fab5e49d933201"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/README.md",
+      "bytes": 2484,
+      "sha256": "fe660758ffb6e861c3bb5a6dacd7843fd5e8ed6716f62a68cf84c930dee77f66"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/check_relief_exact.log",
+      "bytes": 989,
+      "sha256": "46bad68305e2843a6e672e8ba160a72451525544940ddb6c8d16509c1182de84"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_assembly_checks.json",
+      "bytes": 390,
+      "sha256": "b616a7ed017e8a55f41d34c9429c0338cc039ff35864e51be3fab5e49d933201"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/RESEARCH_PLAN.md",
+      "bytes": 1620,
+      "sha256": "f8bc582245878b386b24ffb48584492daf2517ebe3b0affe0e54ad913c614976"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/assembly_relief_rev2.log",
+      "bytes": 293,
+      "sha256": "71e9b3446bf1e01e452225e2996ac007e68f8f1db5f7868c74836d2d064d152a"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_variant_test.py",
+      "bytes": 1152,
+      "sha256": "2be6b108bdb1577443e4f428bc478a6cc6528819a44846d98327614068ac99bc"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/REVISION2.md",
+      "bytes": 500,
+      "sha256": "3631dbc1940e88656c3912766aa1667467f28d00ef83490db0865e794d3b70b4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/validation.json",
+      "bytes": 5949,
+      "sha256": "4259906635f8cdca6b171bdb04592d71f716c60d46ac232d070df256128dcb89"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/manifest.json",
+      "bytes": 4020,
+      "sha256": "d8f3b5c353ff2b70122ea00f62cd7d4817df61263db8a561f7adb69198026a00"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/broad_masks_initial.log",
+      "bytes": 1588,
+      "sha256": "e54a5425b4c1d7a8f0ceaccd9888105916598175223649de37815862ed9d7fd6"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/check_relief_final.log",
+      "bytes": 1928,
+      "sha256": "7296102a2fb7dc7b8397058a22c6041594ff31438820964897ce1a58f43fe86d"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/saved_source_rev2_validation.json",
+      "bytes": 5949,
+      "sha256": "6d62b9334473d741417892c63a4b0cc2299df826bf776c516024335fde85dae0"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/relief_rev2_variant_test.json",
+      "bytes": 755,
+      "sha256": "db0be0fc84377181ae1be3f30160f2eddca27fe1279e369fe9b1971bd7274ba1"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/check_relief_rev2.log",
+      "bytes": 2592,
+      "sha256": "4857b382735a5d3245963c3e39e8d2540ebec5e8c7bc168d19cecdc972f2e954"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/check_relief.py",
+      "bytes": 1877,
+      "sha256": "6ea2f6e7419cd38603cda959a2065fe553bf3ae58a42b75e113c89a0b3cbb6d7"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/status.json",
+      "bytes": 372,
+      "sha256": "4d423751f9986956f33bcbf3111bba7f8cf50dceb9372e9c892cd104fd48c23e"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/assembly_relief.log",
+      "bytes": 293,
+      "sha256": "71e9b3446bf1e01e452225e2996ac007e68f8f1db5f7868c74836d2d064d152a"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/check_relief_rev2.py",
+      "bytes": 2259,
+      "sha256": "6eef6eb685fff393b86232bc113cd397b0eeaa964f90c9e6ccf3a32f6ad74fb3"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/analyze_paths.py",
+      "bytes": 1681,
+      "sha256": "68d15ad9a221e1027e3a432414394d67a624510d422fc9ce013e03ea9bb9e889"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_relief_auto.json",
+      "bytes": 925,
+      "sha256": "3570a1f4054c8521cf3a8b757bb950f606ab8ea02eddc7378c06f46b1534fe23"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_spoke_rev2.json",
+      "bytes": 961,
+      "sha256": "b6b720df90199417278fac4a8282684a0c752f41887dd0e9719c15b43ccb7149"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/RELIEF_INDEPENDENT_REVIEW.md",
+      "bytes": 2340,
+      "sha256": "bea0b75cbc8b86d4fb5485f6faa1b2250c821f0052a5e803e751b254317e2b34"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_spoke.json",
+      "bytes": 959,
+      "sha256": "c57cf06a557ef0549eeb7fdce675d6f49d1e448b71735fcfb6f0ee38c982347a"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/gcode_mass.json",
+      "bytes": 15770,
+      "sha256": "797feccd241a4eed2fdb66df593131a5dff9ded46b324a4e2cc424d2f27c96b1"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/SPOKE_FINAL_INDEPENDENT_REVIEW.md",
+      "bytes": 3966,
+      "sha256": "e41638dd3356fc7539f6ba0576f6f1d945a6958e9fc6bdb43fb02745771cb352"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/REV2_FINAL_RESULTS.json",
+      "bytes": 5271,
+      "sha256": "4f02ddfd7a240c729d1147b0bbf373a3ba2c6dda3e54a333523980a88b968548"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/pack_and_slice.py",
+      "bytes": 2753,
+      "sha256": "5f3bd8bd044ed82bfe6a13e361ba21028c573ba3d60bbdcce1f57b8ad536bc33"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/gcode_mass_fine.py",
+      "bytes": 2028,
+      "sha256": "18fc0326cb14b1f6c713ea4a59cb659407b29f93772ac4cf6a2b9d0070f78e42"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/gcode_mass.py",
+      "bytes": 1987,
+      "sha256": "7044b27c8700d86f426211b5a90897939a9745062d5e674261273254dd0368d4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_latest_spoke_auto.json",
+      "bytes": 960,
+      "sha256": "d3d55844e4425c6d95d3e38a9bdd4fd1ed38b930212b950eb75863c5f5e7b814"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/latest_user_settings.json",
+      "bytes": 58174,
+      "sha256": "cd94fccaea79ac31312a9bacae01a5b88d0ccbf84d2c0e55d1b64bdff94fddb8"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_latest_spoke.json",
+      "bytes": 959,
+      "sha256": "d85b0c64298c0b20340eb87c8b61a914f28aeb85c482bf1cd96ca95779122c84"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/pack_and_slice_latest.py",
+      "bytes": 2818,
+      "sha256": "220447693706de93fd63b85de8af0364c35b53172023ceb2273c8e4864be9c0c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/gcode_mass_fine.json",
+      "bytes": 15880,
+      "sha256": "5affb78372fa0a63403dcd149ecd7c00498edb1c3fed01e89fccb1c9c6926741"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/latest_config_diff.json",
+      "bytes": 1928,
+      "sha256": "71da907052074fbafa1ab9137ce44d6cc9b62dea781c1dd31611436a1117c423"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_relief_rev2.json",
+      "bytes": 924,
+      "sha256": "d6f865c9a559ab18ec8f6eadc5491da62948c23f5a6999ef7839b36d33bf07d9"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/INDEPENDENT_60G_FEASIBILITY.md",
+      "bytes": 4401,
+      "sha256": "046dee61002d72b4b3d866ddebbac7df6f787b2eebcf6ac6172dd2a10e2d5763"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_latest_baseline.json",
+      "bytes": 1564,
+      "sha256": "4b6be136b7a5af7cd449e8f774f2ccea63a5c9f797c3844cf4ed81541a8fbba4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_relief_rev2_auto.json",
+      "bytes": 924,
+      "sha256": "13060e7fc875451fc339c9483a6f91be133fa77cf5febde3db6a630f9a81ce31"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/paths_relief.json",
+      "bytes": 925,
+      "sha256": "74d160bbffb3c48c3498b575d4fd49461eb89838a8cd030e1595e54105f9282d"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/latest_controlled_comparison.json",
+      "bytes": 278,
+      "sha256": "6fc80c3832951eaf24641d08f18bdd92c8b7524bc4e076bce00c776630223320"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/REV2_CORRECTION_REVIEW.md",
+      "bytes": 2496,
+      "sha256": "e5dad83826f305ae698be3454ab5441a6256c4d36f01b8568e81ae28c6010720"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/superseded_hole_pad_truncated/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH.step",
+      "bytes": 1693751,
+      "sha256": "1cf5a75e60c1b3273f7990c600f8af6b637c30f0ecbf86acdb95284461745946"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/superseded_hole_pad_truncated/validation.json",
+      "bytes": 6073,
+      "sha256": "5ce8872b2c1d9a97dc6f9f153767d5cd4ea106294df0b939862132703639caed"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief/slice_reports.json",
+      "bytes": 7522,
+      "sha256": "b08b4f4ebeca2f1c636a9ae2d7b0f550e36b7d545ddd8af1c39a447553aa0556"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief/narrow_result.json",
+      "bytes": 3813,
+      "sha256": "4d624d2143e1e31463b5b2962bb80e730d6500ccbf6ebb573dc002c10ab2a123"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief/mesh_reports.json",
+      "bytes": 3935,
+      "sha256": "f8c13ae4fc587632748a66ca8122efe72570c61af1c7b9a4c82e18d8e701356b"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief/wide_result.json",
+      "bytes": 3803,
+      "sha256": "1b94200e8665e9eeac8a8cea3e139b03a8f893452a01c4b2c432c96669726b29"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2_auto/slice_reports.json",
+      "bytes": 7538,
+      "sha256": "788e90e7e7c50c1a3cebadec144b41b93a750d33e2ed6408d5440c146037c9b2"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2_auto/narrow_result.json",
+      "bytes": 3819,
+      "sha256": "0bb9c9620290dc1d4c9a0460721e729228b90d41ae4e2c5d6db1649478acba2c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2_auto/mesh_reports.json",
+      "bytes": 3945,
+      "sha256": "7729aca05b2bdff5c200e2d978d4a4c2aae1815661dcc73ee56eaa5b7ca3cba2"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2_auto/wide_result.json",
+      "bytes": 3813,
+      "sha256": "bf9f14de80aa276f77f05e62ec2d01c243f8500e1b6d38dbb3fe2f9d433f2ef6"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_auto/slice_reports.json",
+      "bytes": 7537,
+      "sha256": "cd642c6192648f27f16e3bcb76bfd9e8b020440717b42aa4ce2ed54c614db5aa"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_auto/narrow_result.json",
+      "bytes": 3815,
+      "sha256": "7970e55b5f77956ec37b2d7a1297d53d7ad25ec194af69ace50eeedb07e048ae"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_auto/mesh_reports.json",
+      "bytes": 3948,
+      "sha256": "1ff662a99982af097829df44a855b37bdcbaaa3eba8f11eae656ce16e77f7a0e"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_auto/wide_result.json",
+      "bytes": 3816,
+      "sha256": "14740ee8d940d175a28a2b26b0e2137ada0aade25006b2568bd902544a97c52c"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_spoke_rev2/slice_reports.json",
+      "bytes": 7526,
+      "sha256": "34b91eb604e2ae9f946e1c6800faf2bde8cac3271c26f926c6a984a2768f6b78"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_spoke_rev2/narrow_result.json",
+      "bytes": 3806,
+      "sha256": "a96999f862664959de33120207e5f4d222b16fc31c7a9e9be38faa7a841eb9d4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_spoke_rev2/mesh_reports.json",
+      "bytes": 3946,
+      "sha256": "4174d66968b7310af27d6aef6d81e4fe4d5b834a8754dfb2da4b48d2299470dd"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_spoke_rev2/wide_result.json",
+      "bytes": 3814,
+      "sha256": "9994d9d8d8ec289d3a9e5ff49cea3758ecd3192f9a6f7048661e392bf6fae335"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_baseline/slice_reports.json",
+      "bytes": 7648,
+      "sha256": "eab1a6a4a32f802f925b1b574fc6d3ab75b89e196f1271e3b4c3304e6d8c653f"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_baseline/narrow_result.json",
+      "bytes": 3874,
+      "sha256": "8bc27d028952bc7b8d054c549fd846a510ff9dba87efd44a217d61a75652dcdc"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_baseline/mesh_reports.json",
+      "bytes": 4004,
+      "sha256": "daceb2ce72385689844471b94fb6fb258530b7a2c572a9d4833cd2a036417457"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_baseline/wide_result.json",
+      "bytes": 3872,
+      "sha256": "7b918711cafbec24bd1245c6c841d1cde5294d747e82ab42f5a97a6de652cfe0"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_spoke/slice_reports.json",
+      "bytes": 7529,
+      "sha256": "8433e654084b078796ddcbcfc562b1001cbfdc5df90dd95fc4ce83dc49657289"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_spoke/narrow_result.json",
+      "bytes": 3812,
+      "sha256": "61678da658a7f0060114939ca416b1dcfc8ca8e9310f4496d60f5164702424c4"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_spoke/mesh_reports.json",
+      "bytes": 3943,
+      "sha256": "6881f5c069f384ac25ffb4eafbadc040d34fa49eaf77f25bc94fcf121c875c08"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_latest_spoke/wide_result.json",
+      "bytes": 3811,
+      "sha256": "2673def76d9f69118ce38bd17490739848a0b2ff89f23d302d084889beb9a455"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2/slice_reports.json",
+      "bytes": 7520,
+      "sha256": "3685acb9951eef501b3cb5526028b5d4a7246c52965a1dce958edd742cc62f02"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2/narrow_result.json",
+      "bytes": 3811,
+      "sha256": "5cd524e4323fe5b1420ff8e2a75b8183a0eb9a817aca128b1d3c73e0db5cbc67"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2/mesh_reports.json",
+      "bytes": 3935,
+      "sha256": "9f6207d5e038489150caa84e66e3d37f399eeb4b69a2d6e7e91b6a4dc591e201"
+    },
+    {
+      "relative": "Notes/chanel_ultralight_wall_relief_research/independent/slice_relief_rev2/wide_result.json",
+      "bytes": 3803,
+      "sha256": "d7a31ae918256c5f2b3eaae25e7698db9fa2ed4a2a423fa1c638f48ec4d6344e"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_light.py",
+      "bytes": 2091,
+      "sha256": "8a9cdee7f160dcd5b09e26da25eb14dc2fbfcb657e9320a2796d6686f7136868"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/modifier_parameters.json",
+      "bytes": 189,
+      "sha256": "cd07ef620002fa784bec22b2c6770caaa35f49bc26de65e178ed5f283d7ebea5"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/parameters.json",
+      "bytes": 2892,
+      "sha256": "b01e7e68a3698a665d92f9ca4d748775e04a85d6ffe1c63db2936a5b63d1ae49"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/flange_previous.py",
+      "bytes": 3353,
+      "sha256": "24908092f710459549031e561752c445c2f6dcc76689ab8e11cbead0c33952c4"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/lower_core_fill.py",
+      "bytes": 1224,
+      "sha256": "1aa05243053c0c573b7e3626e1a95b548febab9d526f95c72a527994b21d7b16"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/narrow_lock.py",
+      "bytes": 3543,
+      "sha256": "1dcf8d8e8e2d63f2fe62237433a305ffb66df53227e739d7c2d9a35e9927a81f"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/official_hub.py",
+      "bytes": 4822,
+      "sha256": "d15d08fac96d0a42daab6fb3b1471852a9992a3ab6066e6aa86e573a40f6b59c"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/add_modifier.py",
+      "bytes": 2426,
+      "sha256": "164066b4d61e0e19d8c4c3057b7ee2beb7007745b63b1fb7a9c7a3fd40598874"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/wide_cap_planes.json",
+      "bytes": 748,
+      "sha256": "ed03491dc0f5e77ce61d23e0f841492c7489ba9276f0b43b2dca1190df1733ed"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/parking_slot.py",
+      "bytes": 2208,
+      "sha256": "9db1414a90208f916bd27e92a37c6309e2008c28b5465fb4040ff6245415f628"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/thick_parameters.json",
+      "bytes": 1198,
+      "sha256": "8aa37c60aa07d1409ac64cd6daa93087421533d9e73170a2060f87ac6d63fbc8"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/wide_lock.py",
+      "bytes": 3224,
+      "sha256": "59e9d811289c00f61c21b97a8d42c80216517659ddf4d36d2fd5baa34aae31fb"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/guide_thickening.py",
+      "bytes": 1560,
+      "sha256": "183db29890724335e7417402e92ab104f7feb744c81af4f2602c2aeb1e74402f"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/official_key.py",
+      "bytes": 1933,
+      "sha256": "889ce6d4adea50cfb3a8e8b14f790c0ccba1a0e2a45a617c22e54429e57963cb"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/hub_windows.py",
+      "bytes": 3696,
+      "sha256": "b04150215417219f9da193b343802b21d7433364493e93476cfd070f956aa747"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/README.md",
+      "bytes": 1537,
+      "sha256": "d26e0396558089786f32e1a09cc587dc14e9a1a2d5e226e77d1af3dc08a5297d"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_official.py",
+      "bytes": 3600,
+      "sha256": "f3e664651f0f671c86bbcba22feef380097e77fa70d09a65a0389569032ed324"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/filled_core_modifier_parameters.json",
+      "bytes": 178,
+      "sha256": "ee58e904f750e9df7edeb514f2661cb4718226f5c219f32de90301009d22183e"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/light_parameters.json",
+      "bytes": 988,
+      "sha256": "8a0adaa21e52adabc1435f700ff54896c9898358723fd2f4679cc0048f0702ec"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_thick.py",
+      "bytes": 2208,
+      "sha256": "c2e35ee0fbef66f2688b576184dce352506e3e5e92370cfe6f2c4ffa53f305f4"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_filled_core_modifiers_parametric.py",
+      "bytes": 2542,
+      "sha256": "09c5288a274922ad3cb82ad44dd829cb3a4c45ae0affc5c08df0d1cf01dc8f35"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/official_flange.py",
+      "bytes": 4717,
+      "sha256": "3f77169d940cec8e49f7a48d0e506321b453abb757d620650c436aa90aaa49eb"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/wide_lock_sketches.json",
+      "bytes": 33355,
+      "sha256": "d7d342c29e7da962bbe0ac200807d59c913a6e3bc107afe5d6999225fe49a247"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/light_motif.py",
+      "bytes": 1981,
+      "sha256": "b88623bcf25f533df2641c6bd1d48bd730943784780426855c01131d867efc88"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/wide_marker.py",
+      "bytes": 2092,
+      "sha256": "81ff6127bae8053b1ac22a7618a51bdaa50939ff42e8c658192413e44acbabde"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_filled_core.py",
+      "bytes": 2210,
+      "sha256": "32bb27d65b9409ee652d951f9ed3d3f2f9babdad4d9df381060b788d62732e72"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/light_flange.py",
+      "bytes": 2433,
+      "sha256": "172cfac9d13138a2e318aaa8a2f9ed00d60fb8222edb5734f78bec05b3582e96"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/build_modifiers.py",
+      "bytes": 2429,
+      "sha256": "8500eb0f9bffa50501253a40066bde53f0be30da0d987156944b6fff08bfe055"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/filled_core_parameters.json",
+      "bytes": 1138,
+      "sha256": "e03e864626412c623ddce3d04d3fbef5d5747ee030929f0c6cf8a0d63d06b06a"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/build_official.cpython-311.pyc",
+      "bytes": 9516,
+      "sha256": "cd7694183f6193549b8ddedb3f5413953f2f6a20fa5e0d5c6d7bd0423f67c466"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/light_motif.cpython-311.pyc",
+      "bytes": 5866,
+      "sha256": "ae940128f8ecde7986e742868dbc9a6afe884a01d40649bf22386c6a94cf358b"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/wide_lock.cpython-311.pyc",
+      "bytes": 11223,
+      "sha256": "bf332c35e241a178a63917751de68fcf27d7841f325f96801dad82f32b844a4c"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/official_flange.cpython-311.pyc",
+      "bytes": 11324,
+      "sha256": "feb1f5b47e94186e08d8390e9008941d12a853a4585b2a79daacefc08b497790"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/hub_windows.cpython-311.pyc",
+      "bytes": 9138,
+      "sha256": "596e91be66cfbb43350f56ccc6b1beaae19c76c483d4f375aef55a746f762fdb"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/light_flange.cpython-311.pyc",
+      "bytes": 6331,
+      "sha256": "9c30432b4580b83edbfafbfbb45e757db45cba8305006d54395d7186e3b3bbdd"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/narrow_lock.cpython-311.pyc",
+      "bytes": 8916,
+      "sha256": "3835bbec5b12267616c07457a0157bede1e7d0474495ce650fbda14efc57a794"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/parking_slot.cpython-311.pyc",
+      "bytes": 5173,
+      "sha256": "8ed6f18e4bfe7f11bb9022a3d3384a814f7c08a12ee873c8507ec395a5b44358"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/wide_marker.cpython-311.pyc",
+      "bytes": 4977,
+      "sha256": "2ef7a2d1b2d3a414bed9a9abae102fdfacf1d3856347f0469780f141cf29e28d"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/flange_previous.cpython-311.pyc",
+      "bytes": 8749,
+      "sha256": "f9418fac4b2c932d6bd2b8371385050e523321dda548f0bde111594a81324072"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/official_hub.cpython-311.pyc",
+      "bytes": 10653,
+      "sha256": "3d462c59e585cda2f5f4ef84a1c127cdf7fa43ed23ded94e9ccfd59cf8e6e275"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/lower_core_fill.cpython-311.pyc",
+      "bytes": 2779,
+      "sha256": "8360118b466034beae9b7c9b3f27442e11b9d02e326fd057b3d2daa8b52186ab"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/__pycache__/official_key.cpython-311.pyc",
+      "bytes": 6430,
+      "sha256": "5a5faf0b8d2c1af9f7b6722f108d22cd629afd5d04bb9ec5e062b99629def113"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/modifiers_parametric/filled_core_M3_wide.model",
+      "bytes": 142597,
+      "sha256": "792c271805e8a0eb58317cf787a1180ee9d2a2ce3f20ed2b275b5fe31badea1f"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/modifiers_parametric/M3_manifest.json",
+      "bytes": 442,
+      "sha256": "5dffd0e60ce3521da809c25d62cf212bbaceae61b51823d567e485b6bc96b550"
+    },
+    {
+      "relative": "Source/chanel_sparse_lower_core_research/modifiers_parametric/filled_core_M3_narrow.model",
+      "bytes": 142597,
+      "sha256": "794fcfeccfc6d81647921e1f86cea326254fc499f9e9d38f78a79f7a2f5f94f0"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/saved_source_validation.json",
+      "bytes": 5230,
+      "sha256": "ad8f0e1c736b356391a35ecb644088d7ecbbeed7a4fb1533e8a2f74e8c2458ac"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/filled_variant_mesh.json",
+      "bytes": 292,
+      "sha256": "e957f4ee95bff74d8f4d4f96f29bdbe430dcdf00d6a255ed2f46e4e8fbd3b8b8"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/final_source_reproduce.log",
+      "bytes": 382,
+      "sha256": "a7e6829d76c6d754f8289b36347905c76c7684a854fd6be9a572e4f1876aa6a5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/reproduction_step_readback.log",
+      "bytes": 351,
+      "sha256": "7a2590b47d0c17d847bc7071ff44eafb2633822cc3359c929d49e21f76d33b00"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/source_manifest.json",
+      "bytes": 5597,
+      "sha256": "930792215fded5abf8a43cdd9c8f1e5e214e32d053e067f8bf8156bfc441af4a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/variant_validation.json",
+      "bytes": 5651,
+      "sha256": "de3ab8aefce6d9da94a72259bcb9186e7105240ef69786d4fba9c12d3ef1f498"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/assembly_filled_core.py",
+      "bytes": 521,
+      "sha256": "6f45d2d83a0a360e797b5f1686963948fb513127054c0f69ba7066fdc9355ea7"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/check_fill_envelope.py",
+      "bytes": 677,
+      "sha256": "144a1687dfa88b7e1b602f3160bd5fd40d14a4711799c42d1d7bada13ee75a3f"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/check_variant_mesh.log",
+      "bytes": 231,
+      "sha256": "d8848bd2623f502729b25a8162cf3a5886b295e8775a377a3ee19b90ec0dfa86"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/reproduction_step_readback.json",
+      "bytes": 484,
+      "sha256": "b76a9b3f9ca6bd4c6901bc0fb79384f59b40740a76d55851d0e9241cbcddced5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/filled_core_protected_regions.json",
+      "bytes": 3418,
+      "sha256": "6fcb5d27da104a62c109e9dbe7dc1c672a4ec07e470fce799260975150c8e7b4"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/README.md",
+      "bytes": 912,
+      "sha256": "ef425dc225b32d06c97a5b2c1f18eaf36827be42929656fe8899bb6952552bc8"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/validation.json",
+      "bytes": 5651,
+      "sha256": "ad946c6dfa366d8054b94376ba87fe5b46ad794203bcfbb80c57e1dd2065c91c"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/filled_core_assembly_checks.json",
+      "bytes": 390,
+      "sha256": "b616a7ed017e8a55f41d34c9429c0338cc039ff35864e51be3fab5e49d933201"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/check_filled_core.py",
+      "bytes": 2286,
+      "sha256": "4710462f25fbc59091f0813476d6b8ebb82812cfc5e6d584cffc3230e023b1c7"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/final_masks_reproduce.log",
+      "bytes": 365,
+      "sha256": "804fe5ae619eec90b2cd4fc1ed1146169e336ed916532108348ee10b98e9b406"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/status.json",
+      "bytes": 486,
+      "sha256": "d917ed9c3d33f1f4dacacb334db8ea2bf049f9c89b60d11aa992432045a47f43"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/filled_core_added_envelope.json",
+      "bytes": 415,
+      "sha256": "2b18b8f71b44f40bb65a53db9c271b669017b070473cbaaa35244ed0a5902d67"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/tested_M3_masks/filled_core_M3_wide.model",
+      "bytes": 142597,
+      "sha256": "792c271805e8a0eb58317cf787a1180ee9d2a2ce3f20ed2b275b5fe31badea1f"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/tested_M3_masks/M3_manifest.json",
+      "bytes": 442,
+      "sha256": "5dffd0e60ce3521da809c25d62cf212bbaceae61b51823d567e485b6bc96b550"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/tested_M3_masks/filled_core_M3_narrow.model",
+      "bytes": 142597,
+      "sha256": "794fcfeccfc6d81647921e1f86cea326254fc499f9e9d38f78a79f7a2f5f94f0"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/modifier_packaging_audit.json",
+      "bytes": 2345,
+      "sha256": "116953ea83642830f52ccb8e2ec9ef2c2e5709a3c6db18a039c3ec319db9223e"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/baseline15_feature_mass.json",
+      "bytes": 2058,
+      "sha256": "1187836809cfd9c65cadab677367475fe7eeef665687f276e275143c7ee304c9"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/guide_zone_mass.py",
+      "bytes": 2054,
+      "sha256": "e9c35c97ccc9df30e9371aaa3c685ee3b65da73136de48572c05946ff0ec64d4"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/analyze_paths.py",
+      "bytes": 1681,
+      "sha256": "68d15ad9a221e1027e3a432414394d67a624510d422fc9ce013e03ea9bb9e889"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/guide_zone_expanded_mass.json",
+      "bytes": 9391,
+      "sha256": "566ca0fd0ae09f9160f15b73686296a725735ca731ea445db5a32df6f7beb571"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/feature_mass.json",
+      "bytes": 14045,
+      "sha256": "55e5f78ba4db0fef61d27908e969f9af8bb9083d1abaaa4e9e2c0bbbad2bed89"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/check_modifier_paths.py",
+      "bytes": 2344,
+      "sha256": "2cfe44931a288acec8e5a788e47b2a6e39a8ce09b9e192b65435be84b816deb1"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/feature_mass.py",
+      "bytes": 974,
+      "sha256": "7736a32f9cfaf4e8ed5219ca86ebb0e5e1d3597b3cb5d16ae8c63f3b5a6a6a57"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/guide_zone_mass.json",
+      "bytes": 8730,
+      "sha256": "2e47bd2b2b7792012f9e17bac92827d9836c4f44a7e8ce86cb4a873287551f61"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/CONTROLLED_COMPARISON.md",
+      "bytes": 3464,
+      "sha256": "35539777c773bfd4e2832ee17e4d3cb9b998b5ac6cb1c43a4231b1ea7d2141f8"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/process_screening_diff_from_5percent.json",
+      "bytes": 540,
+      "sha256": "41147dab26264271136a96e5697183bf67b3e614a1bac34b1d1378008d0da213"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_thin_B.json",
+      "bytes": 1433,
+      "sha256": "db1751b8e5ccf2bf4401029f7c9125e5335f7a5f5c15d1893b75cfc7ca3f77b5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/guide_zone_expanded.py",
+      "bytes": 2059,
+      "sha256": "879da638791a3cd18835fa627d33450517cd87058bcf5fb8a465872e1c0f8c45"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_filled_B_M3_auto.json",
+      "bytes": 1079,
+      "sha256": "1b2917fca9fc491914fa0b6f08e73cdd03aaf8e1189118ddd135c40785169a74"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice5.py",
+      "bytes": 2811,
+      "sha256": "48e3908772400bb6fe2aa394133d555ced616bf505f21fa547fdd69c5cdf6db9"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_thick_B.json",
+      "bytes": 1389,
+      "sha256": "f0f0a4f2782c4bb8ae411b1bf673594e179bbf2833b1c86ba0a77d80a73a178a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/sliceB.py",
+      "bytes": 2804,
+      "sha256": "df83e24f3597149a582960d5879244ce5a5d5f7d20648e85cd7e9678b433174d"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/local_feature_mass.py",
+      "bytes": 965,
+      "sha256": "83674f91257758f6df38064eb3cbf2a3cad98685171b82875f4321f93adc20bb"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/FINAL_REVIEW.md",
+      "bytes": 5563,
+      "sha256": "e98cef9892ccb01631c2596cbe4225c5aab2543c83f023aadd0791bb4b219034"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice15.py",
+      "bytes": 2818,
+      "sha256": "220447693706de93fd63b85de8af0364c35b53172023ceb2273c8e4864be9c0c"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_thin_A.json",
+      "bytes": 1076,
+      "sha256": "7d1a68131908f5530dfef725e63dc96e6b0d956522a980521c838a7579cd7474"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/sliceA.py",
+      "bytes": 2804,
+      "sha256": "461881faeb1be6b94f9510101f300c6384b724a35fbf56d8b7d278609b1f946e"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/M3_PATH_AUDIT.json",
+      "bytes": 7672,
+      "sha256": "a873c4832f8eabd1cad38e3800a1903059ff11da1dbbf86fb84f157f53fc7c58"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_modifiers.py",
+      "bytes": 932,
+      "sha256": "f2fe66fd38a48deb744c0729a246ea2dc4a00023cbd159ce510a2f192873c708"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_M3.py",
+      "bytes": 1157,
+      "sha256": "7b3392ff723243d3bb50005676cac9069e27c1485d18d920e88367d577266f03"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_original_B_auto.json",
+      "bytes": 1393,
+      "sha256": "c049ee0761016269bf07364408e71f75ce3de5b1de8e05c0d806400b2d9cff8a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/modifier_path_regions.json",
+      "bytes": 8160,
+      "sha256": "2a8c79f9a1132283b001519d1ae720bd9398820c19934c4439d7197e4564bf62"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/paths_filled_B_M3.json",
+      "bytes": 1079,
+      "sha256": "1b2917fca9fc491914fa0b6f08e73cdd03aaf8e1189118ddd135c40785169a74"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/check_M3_paths.py",
+      "bytes": 1949,
+      "sha256": "3c52f98b13c307356693012bbd188ac1e915f255f2aad4ab1471a0d65d1f365e"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_A/slice_reports.json",
+      "bytes": 7500,
+      "sha256": "a0970552ea8feb378639cd028c012c74dc124cb6745e44a01f5137b3b8cac8da"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_A/narrow_result.json",
+      "bytes": 3796,
+      "sha256": "9f7a73149a2f8c4688423e9e0277cb0362125edc4cdcd058842c3d395429c742"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_A/mesh_reports.json",
+      "bytes": 3930,
+      "sha256": "8ce779461dbd180720a7643d368637f258aa1e496b9d7c41ebc402e7145861d4"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_A/wide_result.json",
+      "bytes": 3798,
+      "sha256": "d9702e2c721270c594f38a29ffeb5af4c7b067b16c7ce1eefe3750129310bb84"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_M2/narrow_result.json",
+      "bytes": 3811,
+      "sha256": "afad3b2e374c838e962f65e3aa1f94843efc953fb11fb204ab98570a199d41e7"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_M2/wide_result.json",
+      "bytes": 3807,
+      "sha256": "beb12035d6f4382bc38bfad1726b0469cce6ac5be4f1bef8edc1f13bf40af336"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B_auto/slice_reports.json",
+      "bytes": 7443,
+      "sha256": "03cb500488342f883ecb9b852abc0325fab617b485b445b3d2b334b4e909fbe5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B_auto/narrow_result.json",
+      "bytes": 3768,
+      "sha256": "691d042397c4b4f9626e83f3959c7622d8fcc9812858b1b181eba502cc2a0c5a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B_auto/mesh_reports.json",
+      "bytes": 3897,
+      "sha256": "0dc2b98425f4b811af11a0979894caa83755386ff4eba2c9fe2c1aab1e8d2900"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B_auto/wide_result.json",
+      "bytes": 3761,
+      "sha256": "276b66022299a81333671c5df7993f761c92f41b003c23749752eb6785ab2e81"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M3_auto/narrow_result.json",
+      "bytes": 3807,
+      "sha256": "5a1553718dccf551a2715859370d07941e939c23b223ae31159e2d641171c1cc"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M3_auto/wide_result.json",
+      "bytes": 3802,
+      "sha256": "11e02f1f44c1e8aaa760a89fbf6eb015b00498eb9b6edb325d6e274aff3dae4a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_5/slice_reports.json",
+      "bytes": 7521,
+      "sha256": "d5e9aeef133a99450e76019d3a072e9cf24e5b9b4087dbe419f738c012061d4c"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_5/narrow_result.json",
+      "bytes": 3809,
+      "sha256": "cbcb0dfb905cb877038d033fd9ba4e73b042913c706d183e077fc76a4f9d0a54"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_5/mesh_reports.json",
+      "bytes": 3938,
+      "sha256": "a2ede192e8d75b85a5c1936bef198b2ab8f9c9054f9fb9fd26f79526e45c1065"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_5/wide_result.json",
+      "bytes": 3806,
+      "sha256": "df94e547be7dda6ffb0e0ee243e8596da4fed52602de9c228d811d446faa854e"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_B/slice_reports.json",
+      "bytes": 7422,
+      "sha256": "1c766597758aa0ce9a8592fefe2a3f1ec0469edc0d68cc79bddafcfd427d14f1"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_B/narrow_result.json",
+      "bytes": 3754,
+      "sha256": "870917db742cbc756e041f0df0221084bab1670cea530dd0a38a0c265a7ea889"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_B/mesh_reports.json",
+      "bytes": 3890,
+      "sha256": "250421c1ee10dd6db87ab7d38127e9e84d5a64d71901c533f3ec6eb4abb3200f"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_B/wide_result.json",
+      "bytes": 3754,
+      "sha256": "dcbf2fe772e663a0436d42ea658afec57e77f5c354c0ef29e25eb9485191fa0f"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_5/slice_reports.json",
+      "bytes": 7504,
+      "sha256": "e8e6f0b2b35ac0893e28f8929ba3e9edb905239a24851b215e07d666cb6af46a"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_5/narrow_result.json",
+      "bytes": 3795,
+      "sha256": "0be6c0e1d15be92307c4fd59f559e3bc62108525d52a24bf91472bcfe3589e23"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_5/mesh_reports.json",
+      "bytes": 3935,
+      "sha256": "4ef61683f674083dfc94553999c26725962ac2c061d2c04af94088698af944eb"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_5/wide_result.json",
+      "bytes": 3803,
+      "sha256": "0a611708611271c2cf934bf91729a5ed05971db99fc442a8da7bf05d148f5d41"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B/slice_reports.json",
+      "bytes": 7430,
+      "sha256": "97b3045482eb54e113ea0e682c6a616507d42ae7f58e926d2fd2bbf9021ba1fe"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B/narrow_result.json",
+      "bytes": 3762,
+      "sha256": "a1fc86aaaa83f56fd491c6c322d422832597c71c579333e1ba82a8f2fa663c3f"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B/mesh_reports.json",
+      "bytes": 3890,
+      "sha256": "8b1dc749145fcec31aa61dde7d4f6bf3c1a500f02c233299364475acb912fce7"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_original_B/wide_result.json",
+      "bytes": 3754,
+      "sha256": "6281b0f79b1c20361e45935a74c6da85c5af2145610f84ccc9cb94d5112caae5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_B/slice_reports.json",
+      "bytes": 7426,
+      "sha256": "2b90029002ae200453a1c4c9971bd1c28aad9298e121cd4d654847d18f4f9ce0"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_B/narrow_result.json",
+      "bytes": 3757,
+      "sha256": "8163c7b3c819413375ca8ab8a82631222e5ee7cc18c52a9d8ba71f29969073c7"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_B/mesh_reports.json",
+      "bytes": 3891,
+      "sha256": "361572d21dd97d6eea8a03d69b12ee1d097b6f60a6a7c4485bdfdca2a9d83494"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_B/wide_result.json",
+      "bytes": 3755,
+      "sha256": "21f4cc6e75146be5ea8eac5e7694372e45b8229f01193a47477d2aa998245d2b"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_5/slice_reports.json",
+      "bytes": 7489,
+      "sha256": "ee31e3b75241711d70e3dad75b40201656993c215f7a691542c099ab92b1ab12"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_5/narrow_result.json",
+      "bytes": 3798,
+      "sha256": "03e2afd950f85aca10d4e23dfad941c4bb6df9e91de71c2e263b4938a875f148"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_5/mesh_reports.json",
+      "bytes": 3917,
+      "sha256": "81954b310cc7112b6131839e0a9900a01553b2a97d8a8d92156ad14f37fad2a5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thin_5/wide_result.json",
+      "bytes": 3785,
+      "sha256": "73c32ff9ff062ce332edc58f2c682155352382b7ef89825cc84f6bb090b0ecae"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_15/slice_reports.json",
+      "bytes": 7526,
+      "sha256": "b6abd10dd93fcba9c71c92448f3721464ae276cc1956bd3544f94c04511d21c5"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_15/narrow_result.json",
+      "bytes": 3813,
+      "sha256": "795f758b777e674f644504c0cd7d641467cdbe59d09a9670416e50f28b6732b9"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_15/mesh_reports.json",
+      "bytes": 3939,
+      "sha256": "d2d542e3b5ef19121caeeb5c60c0db057cad1fb868435a41c8f23293ecd9f654"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_thick_15/wide_result.json",
+      "bytes": 3807,
+      "sha256": "72d7b428733a64ebf0c02c684031c38f96f8954139b42274d1d55b808721a736"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M2/narrow_result.json",
+      "bytes": 3805,
+      "sha256": "6d0e5e70e8ab0d17f780c180661f2c3a42f606a429fb784d2c2c3028cd111382"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M2/wide_result.json",
+      "bytes": 3800,
+      "sha256": "2d977a3332d927f7261559172c25d705ad9e29b790114d8d12607588cf061cda"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M3/narrow_result.json",
+      "bytes": 3803,
+      "sha256": "269be3fc129f5e153c26777514af9e4e426c2743ba711b954b40305d3507a25d"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B_M3/wide_result.json",
+      "bytes": 3798,
+      "sha256": "48e33695bd91721a2c47f26bcf86bb791374ba99ddba01e7debd03f0303177d2"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_M1/narrow_result.json",
+      "bytes": 3808,
+      "sha256": "5048165f3308e08529aeb08878ea896d1f58d44f2ae53a5aec6463541f8fdd87"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_M1/wide_result.json",
+      "bytes": 3810,
+      "sha256": "97d3520faf670dcac1b13d26b7c4368adbef54046e4d8ce156ca759ef5c3a1d2"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B/slice_reports.json",
+      "bytes": 7413,
+      "sha256": "de759e6339806fd5a1603efe7abea19bf5d6fa538888f363eb9743100358fb07"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B/narrow_result.json",
+      "bytes": 3751,
+      "sha256": "69f85feda23f8f7a6b87686ad574fc301c3a35577506401edb12b9ab6a20f3db"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B/mesh_reports.json",
+      "bytes": 3884,
+      "sha256": "29e6b1299654dd21a7bf5ab13adf003aae673bf7696035523ef625f982f21184"
+    },
+    {
+      "relative": "Notes/chanel_sparse_lower_core_research/independent/slice_filled_B/wide_result.json",
+      "bytes": 3748,
+      "sha256": "015cc0628c33391276717fb62b77fe9e7af0951026a2d2ce95547e8072045079"
+    },
+    {
+      "relative": "Source/CHANEL_ULTRALIGHT_SPOKE_RESEARCH_SOURCE.zip",
+      "bytes": 25259,
+      "sha256": "9d32eef9e0bffe93dd758ec5e079a42f6e2dc7399250ad840fdefcdda761ab63"
+    },
+    {
+      "relative": "Source/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH_SOURCE.zip",
+      "bytes": 28410,
+      "sha256": "c747086769b66c68d61805818f885941674de84d4230ec34e8668949ea634f86"
+    },
+    {
+      "relative": "Design/ultralight_spoke_research_preview.png",
+      "bytes": 269473,
+      "sha256": "ec2a62c8872dccdfc8887d9cef61205049503e2aad7573857c0c4294a38f6e54"
+    },
+    {
+      "relative": "Design/ultralight_wall_relief_research_preview.png",
+      "bytes": 281932,
+      "sha256": "bdb84124fac208d2753ef1e0e6d5917b968420cc7490da610fb63d8e29eb8272"
+    },
+    {
+      "relative": "Design/sparse_lower_core_research_preview.png",
+      "bytes": 285225,
+      "sha256": "7b9b76a0de0cc699ad6f2cda7b095fd255569ae706e9fe076a2e122803c39d5c"
+    }
+  ],
+  "file_count": 357,
+  "bytes": 6132295,
+  "protected_hashes": {
+    "Models/ChanelLight/PARKING_A_WINDOW_TRIAL.3mf": "0c2ed6c81a51750fe3e9d5beb36dfe809adec5e09428b4aba7db5b47cac8f4f3",
+    "Models/ChanelLight/CHANEL_PARKING_A_SELF_SUPPORT_ROOF_TRIAL.step": "be8fbf5507f595c9ff257d2532e44dcd33dabd9673f9b35177b9fa879b196f52"
+  }
+}

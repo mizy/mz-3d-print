@@ -1,0 +1,5 @@
+Collapsed zero-area seam facets removed 16
+PASS ZIP, all object and assembly references, 1 independently editable watertight object, 1 plate, no gcode
+('01 Hello Kitty 浮雕低侧抽屉', 11746, 24416, 151296.136, (56.5, 12.300003000000004, 199.5, 243.699997), 86.0)
+STEP source SHA-256 1a6e02e02c1a1d95e484582c0bafead0ff42cf7e32c798471d19c1392098050a full bottom contact area mm² 32881.751
+OUTPUT Hello_Kitty_Drawer_P1S_PETG_UNSLICED.3mf 256099 eb3b633ada40eef4233990b42b4ff8f2109bc50b266ceabb4d5da5dd91f26c64

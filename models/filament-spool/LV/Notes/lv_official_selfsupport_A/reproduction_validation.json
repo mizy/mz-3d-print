@@ -1,0 +1,29 @@
+{
+  "candidate_sha256": "5acabebffae12bd0f9c9e569092f8e16929347f8a114bafcb97fea0aa4033fab",
+  "regenerated_sha256": "bdb0b1bc448f5b9fc55ce19d7523086e63437ff9518288d246b3379da226611e",
+  "step_metadata_can_change_hash": true,
+  "parts": [
+    {
+      "candidate_valid": true,
+      "regenerated_valid": true,
+      "candidate_volume": 59240.80213452848,
+      "regenerated_volume": 59240.80213452848,
+      "volume_delta": 0.0,
+      "faces": [
+        2003,
+        2003
+      ]
+    },
+    {
+      "candidate_valid": true,
+      "regenerated_valid": true,
+      "candidate_volume": 57242.41705192495,
+      "regenerated_volume": 57242.41705192495,
+      "volume_delta": 0.0,
+      "faces": [
+        1910,
+        1910
+      ]
+    }
+  ]
+}

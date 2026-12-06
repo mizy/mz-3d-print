@@ -1,0 +1,29 @@
+{
+  "a": {
+    "file": "01_Lotus_Current_1to1_Coupon.stl",
+    "size_mm": [
+      36.63888168334961,
+      30.586732864379883,
+      2.630000114440918
+    ],
+    "relief_peak_mm": 1.030000019073487,
+    "triangles": 48262,
+    "sha256": "92d5a8da7695ee043810d5a472dbf7c9a10489bfbf47a8d60b2b2d8549176ad0",
+    "closed": true
+  },
+  "b": {
+    "file": "02_Lotus_Layered_Depth_1to1_Coupon.stl",
+    "size_mm": [
+      36.63888168334961,
+      30.586732864379883,
+      3.060406446456909
+    ],
+    "relief_peak_mm": 1.4604065256830303,
+    "triangles": 48262,
+    "sha256": "cb4b20c2ef1f9863d0d252bc3a82d94288786bc63c4397455a1c9a56ec90c4e6",
+    "closed": true
+  },
+  "center_old_mm": 0.5581344604492187,
+  "center_new_mm": 1.460168981552124,
+  "orig_source_sha": "a6d4e381e586621c325f80781313a0d6391507518d1551e7c5ed2c426887a810"
+}

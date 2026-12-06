@@ -1,0 +1,11 @@
+{
+  "backup": "/Users/miaozhuang/.Trash/mz-lv-openarch-previous-20261119-162014",
+  "models": [
+    "/Users/miaozhuang/Projects/mz-3d-print/models/filament-spool-lv/Models/StaggeredThickWall/LV_OPEN_ARCH_A_wide.step",
+    "/Users/miaozhuang/Projects/mz-3d-print/models/filament-spool-lv/Models/StaggeredThickWall/LV_OPEN_ARCH_A_narrow.step"
+  ],
+  "source": "/Users/miaozhuang/Projects/mz-3d-print/models/filament-spool-lv/Source/StaggeredThickWall/lv_staggered_source",
+  "preserved_shared_links": 11,
+  "step_hashes_match": true,
+  "slicing": "NOT_PERFORMED"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed_recoverable_trash",
+  "time_utc": "2026-11-18T13:03:55.615763+00:00",
+  "trash_directory": "/Users/miaozhuang/.Trash/filament-spool-chanel-abandoned-ultralight-20261118-210355",
+  "moved_file_count": 3,
+  "moved_bytes": 4445998,
+  "files": [
+    {
+      "original": "/Users/miaozhuang/projects/mz-3d-print/models/filament-spool-chanel/Models/UltraLightResearch/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH.step",
+      "relative": "Models/UltraLightResearch/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH.step",
+      "sha256": "39013a6cb1ccddc6d5fe869e7871a8f5bf39250405b82cd6128f090482358ff9",
+      "bytes": 1703434,
+      "trash": "/Users/miaozhuang/.Trash/filament-spool-chanel-abandoned-ultralight-20261118-210355/Models/UltraLightResearch/CHANEL_ULTRALIGHT_WALL_RELIEF_RESEARCH.step"
+    },
+    {
+      "original": "/Users/miaozhuang/projects/mz-3d-print/models/filament-spool-chanel/Models/UltraLightResearch/CHANEL_SPARSE_LOWER_CORE_RESEARCH.step",
+      "relative": "Models/UltraLightResearch/CHANEL_SPARSE_LOWER_CORE_RESEARCH.step",
+      "sha256": "004a43360f1bd2f3e51268a651467a9570bbf4b107d6ffe396fd5e7725eb5285",
+      "bytes": 1282243,
+      "trash": "/Users/miaozhuang/.Trash/filament-spool-chanel-abandoned-ultralight-20261118-210355/Models/UltraLightResearch/CHANEL_SPARSE_LOWER_CORE_RESEARCH.step"
+    },
+    {
+      "original": "/Users/miaozhuang/projects/mz-3d-print/models/filament-spool-chanel/Models/UltraLightResearch/CHANEL_ULTRALIGHT_SPOKE_RESEARCH.step",
+      "relative": "Models/UltraLightResearch/CHANEL_ULTRALIGHT_SPOKE_RESEARCH.step",
+      "sha256": "2b9b5ffc4f59016ef048766120fabbbb3adb586d6f9f3756c878b7be660bcd6c",
+      "bytes": 1460321,
+      "trash": "/Users/miaozhuang/.Trash/filament-spool-chanel-abandoned-ultralight-20261118-210355/Models/UltraLightResearch/CHANEL_ULTRALIGHT_SPOKE_RESEARCH.step"
+    }
+  ],
+  "protected_hashes": {
+    "Models/ChanelLight/PARKING_A_WINDOW_TRIAL.3mf": "0c2ed6c81a51750fe3e9d5beb36dfe809adec5e09428b4aba7db5b47cac8f4f3",
+    "Models/ChanelLight/CHANEL_PARKING_A_SELF_SUPPORT_ROOF_TRIAL.step": "be8fbf5507f595c9ff257d2532e44dcd33dabd9673f9b35177b9fa879b196f52",
+    "Models/OfficialBaseline/BAMBU_OFFICIAL_REFERENCE_NATIVE_BASELINE.step": "bdaede34a24c5cd80b7c7f63cc33f1d28684d43209536d1d925e037057b7d0fc"
+  },
+  "notes": "No current 3MF, current STEP, source, historical reports, shared resources, temporary research or application state modified."
+}

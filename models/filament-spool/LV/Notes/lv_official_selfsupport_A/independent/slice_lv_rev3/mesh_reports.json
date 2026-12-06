@@ -1,0 +1,137 @@
+[
+  {
+    "part": "wide",
+    "vertices": 188157,
+    "triangles": 376978,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "watertight": true,
+    "solid_valid": true,
+    "raw_open": 16,
+    "raw_nonmanifold": 8,
+    "removed_zero_faces": 16,
+    "volume_delta": 0.0,
+    "slice_returncode": 0,
+    "result": {
+      "error_string": "Success.",
+      "layer_height": 0.20000000298023224,
+      "peak_rss_mb": 394.78125,
+      "plate_index": 1,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 990.149169921875,
+            "Bridge": 239.14300537109375,
+            "Custom": 362.46405029296875,
+            "Flush": 29.0,
+            "Gap infill": 563.71533203125,
+            "Inner wall": 1294.1151123046875,
+            "Internal solid infill": 837.0620727539062,
+            "Outer wall": 1831.02978515625,
+            "Sparse infill": 365.0556335449219,
+            "Top surface": 877.1708374023438,
+            "Travel": 1088.008056640625,
+            "Undefined": 1072.82861328125
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFG99",
+              "id": 1,
+              "main_used_g": 60.040863037109375,
+              "total_used_g": 60.040863037109375
+            }
+          ],
+          "id": 1,
+          "layer_filament_change": 0,
+          "main_predication": 8057.87939453125,
+          "obj_cached_cnt": 0,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 200.0,
+                "height": 40.70000076293945,
+                "width": 200.0,
+                "x": 20.424375534057617,
+                "y": 26.75143051147461,
+                "z": 5.000000058430487e-08
+              },
+              "id": 5,
+              "name": "lv_rev3_wide",
+              "triangle_count": 376978
+            }
+          ],
+          "times": {
+            "conflict_check_time": 0,
+            "detect_overhangs_time": 80,
+            "export_gcode_time": 897,
+            "flush_plan_time": 0,
+            "generate_support_material_time": 667,
+            "infill_generate_time": 1481,
+            "infill_time": 2360,
+            "ironing_time": 0,
+            "make_perimeters_time": 2447,
+            "multifilament_segment_2d_time": 0,
+            "other_slice_time": 8,
+            "prepare_infill_time": 879,
+            "region_split_time": 0,
+            "skirt_brim_time": 154,
+            "slice_layers_time": 878,
+            "sliced_time": 7566,
+            "sliced_time_with_cache": 1051,
+            "support_detect_time": 0,
+            "support_interface_time": 0,
+            "support_normal_generate_time": 0,
+            "support_toolpath_time": 0,
+            "support_tree_generate_time": 0,
+            "toolpath_time": 896,
+            "wall_time": 1569,
+            "wipe_tower_time": 57
+          },
+          "total_predication": 8463.1337890625,
+          "triangle_count": 376978,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 15.0,
+      "times": {
+        "export_3mf_time": 1673,
+        "export_slicedata_time": 0,
+        "export_time": 2110,
+        "import_time": 768,
+        "load_slicedata_time": 0,
+        "prepare_time": 795
+      },
+      "upward_compatible_machine": [
+        "Bambu Lab P1P 0.4 nozzle",
+        "Bambu Lab X1 0.4 nozzle",
+        "Bambu Lab X1 Carbon 0.4 nozzle",
+        "Bambu Lab X1E 0.4 nozzle",
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle"
+      ],
+      "wall_loops": 2
+    }
+  },
+  {
+    "part": "narrow",
+    "vertices": 181376,
+    "triangles": 363416,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "watertight": true,
+    "solid_valid": true,
+    "raw_open": 16,
+    "raw_nonmanifold": 8,
+    "removed_zero_faces": 16,
+    "volume_delta": -2.9103830456733704e-11
+  }
+]
