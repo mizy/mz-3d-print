@@ -64,6 +64,10 @@ if [[ "${1:-}" == benchmark-prior-scale ]]; then
   shift
   RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_prior_scale.py" "$@"
 fi
+if [[ "${1:-}" == benchmark-known-normals ]]; then
+  shift
+  exec "$py" "$root/scripts/benchmark_known_normals.py" "$@"
+fi
 if [[ "${1:-}" == benchmark-plate ]]; then
   shift
   exec "$py" "$root/scripts/benchmark_plate.py" "$@"

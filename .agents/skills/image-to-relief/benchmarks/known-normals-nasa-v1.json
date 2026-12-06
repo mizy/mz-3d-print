@@ -1,0 +1,91 @@
+{
+  "scope": "Measured-height-derived normals before CLI strength, not RGB prediction",
+  "scope_note": "Expanded40 stretches XY to 40 mm but retains measured Z; diagnostic only.",
+  "manifest_sha256": "9d60d3f537cb1b4af5daebfb53141e39dc5abeafe98f72722db116f14138ba0b",
+  "summary": {
+    "native/truth": {
+      "n": 58,
+      "detected": 58,
+      "mae_mm": 4.3308268848524424e-17,
+      "median_mm": -0.050000000000000044,
+      "false_cut_dark_rate": 0.0
+    },
+    "native/fixed_flat": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.04974137931034482,
+      "median_mm": 0.0,
+      "false_cut_dark_rate": 0.0
+    },
+    "native/current": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.0373814937424203,
+      "median_mm": -0.011826463625766337,
+      "false_cut_dark_rate": 0.0
+    },
+    "native/remove_lowpass": {
+      "n": 58,
+      "detected": 10,
+      "mae_mm": 0.024434846807915734,
+      "median_mm": -0.025516534165944904,
+      "false_cut_dark_rate": 0.0
+    },
+    "native/remove_lowpass_and_slope_mask": {
+      "n": 58,
+      "detected": 51,
+      "mae_mm": 0.0030652266383524346,
+      "median_mm": -0.04685251408955082,
+      "false_cut_dark_rate": 0.00019506157892258745
+    },
+    "native/remove_all_filters": {
+      "n": 58,
+      "detected": 51,
+      "mae_mm": 0.0030125830799857044,
+      "median_mm": -0.04679318977287039,
+      "false_cut_dark_rate": 0.0002219666242912202
+    },
+    "expanded40/truth": {
+      "n": 58,
+      "detected": 58,
+      "mae_mm": 4.3308268848524424e-17,
+      "median_mm": -0.050000000000000044,
+      "false_cut_dark_rate": 0.0
+    },
+    "expanded40/fixed_flat": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.04974137931034482,
+      "median_mm": 0.0,
+      "false_cut_dark_rate": 0.0
+    },
+    "expanded40/current": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.034164194656413606,
+      "median_mm": -0.015496099749043424,
+      "false_cut_dark_rate": 0.0
+    },
+    "expanded40/remove_lowpass": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.03398076175906247,
+      "median_mm": -0.01567394309631709,
+      "false_cut_dark_rate": 6.7262613421581885e-06
+    },
+    "expanded40/remove_lowpass_and_slope_mask": {
+      "n": 58,
+      "detected": 0,
+      "mae_mm": 0.03398076175906247,
+      "median_mm": -0.01567394309631709,
+      "false_cut_dark_rate": 6.7262613421581885e-06
+    },
+    "expanded40/remove_all_filters": {
+      "n": 58,
+      "detected": 51,
+      "mae_mm": 0.0030125830799857044,
+      "median_mm": -0.04679318977287039,
+      "false_cut_dark_rate": 0.0002219666242912202
+    }
+  }
+}
