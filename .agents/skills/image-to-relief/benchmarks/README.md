@@ -87,3 +87,16 @@
 ```
 
 十张实拍中，粗形先验与参考深度的平均相关从 Native 的 −0.082 到 +0.565，边缘坡向一致率 62.8% → 72.3%。两个细纹头加回去后，坡向一致率分别掉到 62.6% 和 54.0%。双光一致性训练虽然在合成校准板压住了纯漆误槽（绝对值不超过 0.005 mm），却把带漆槽也削弱到约 0.016–0.021 mm，未通过。不能把合成细纹的提升视为实拍泛化。下一轮优先避免细纹头覆盖粗形有把握的坡向，并加入独立、带公制真值的浅槽素材；这十张继续只做留出。
+
+### 保护粗形边缘的方向约束
+
+```bash
+./relief benchmark-gradient-guard .runtime/mesh-v2/labels .runtime/opposed-calibration \
+  .runtime/model benchmarks/real-scan-depth-prior-v1.json /tmp/gated.safetensors \
+  checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors \
+  /tmp/rrd-held /tmp/guard-report.json --scan /tmp/smk2032 --scan /tmp/smk2033
+```
+
+用事先锁定的坡度前 20% 作为保护边，要求修正后保持同向且至少保留 30% 坡度。直接投影到同一张可积高度场；迭代未达到约束时向冻结粗形衰减残差。报告同时列出原样 Native、冻结粗形、无约束细纹和加约束四个结果，不在实拍留出上选参数。
+
+实拍坡向一致率较无约束细纹从 62.6% 到 69.2%，但还低于冻结粗形的 72.3%，超出 2 个百分点回退容限。纯漆误槽缩小，裸槽仍然没量准，两块带漆槽深度也退步。在 164 个测试输入中有 68 个使用衰减回退；不能把这种压低修正量的做法当作真正找回细纹。保留实验和对照，不更换网页权重。下轮优先使用可独立解释的实测坡向训练信号，不调整留出门槛。
