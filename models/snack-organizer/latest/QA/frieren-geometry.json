@@ -1,0 +1,25 @@
+{
+  "front_title_removed": true,
+  "facial_features": "piecewise vector surface levels with focused knot density",
+  "portrait_mm_per_source_pixel_xy": [
+    0.22,
+    0.22
+  ],
+  "solid_count": 1,
+  "bounds_xyz_mm": [
+    -50.0,
+    50.0,
+    -8.881784197001e-16,
+    250.0,
+    0.0,
+    70.0000001
+  ],
+  "volume_mm3": 124230.53134626627,
+  "substrate_volume_mm3": 121548.89336139761,
+  "mouth_width_mm": 49,
+  "mouth_depth_mm": 24,
+  "slices_run": false,
+  "actual_print_test": false,
+  "step_sha256": "5a722df8a68b5aa2b9c0492f9e3115b28bc2bb302fdfae3084fb439d3dc9e128",
+  "step_readback_volume_mm3": 124169.88714194468
+}

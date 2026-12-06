@@ -1,0 +1,498 @@
+{
+  "method": "closed SVG-form contours + explicitly assigned heights, no neural model",
+  "registered_isotropic_mm_per_pixel": 0.22,
+  "regions": {
+    "草叶与花茎 01": {
+      "height_mm": 0.35,
+      "bevel_mm": 0.84,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M21 267 C65 263 96 238 142 232 C181 224 209 247 254 239 C311 229 337 217 376 225 C435 235 454 260 524 260 C655 254 768 254 889 257 C946 258 993 218 1053 226 C1090 229 1133 250 1177 245 C1219 242 1245 216 1289 222 C1323 223 1352 237 1371 246 C1332 237 1313 231 1284 233 C1247 233 1219 249 1175 251 C1134 253 1099 239 1056 236 C1010 234 960 258 907 264 C758 270 612 269 495 267 C444 267 418 241 370 235 C337 228 308 232 264 244 C219 256 179 229 147 237 C120 241 76 265 21 267 Z"
+    },
+    "草叶与花茎 02": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M128 237 C116 197 98 146 51 125 C87 123 120 160 137 235 Z"
+    },
+    "草叶与花茎 03": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M122 240 C105 211 74 177 43 171 C71 161 105 183 130 238 Z"
+    },
+    "草叶与花茎 04": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M113 244 C90 218 69 213 42 241 C61 209 91 208 122 240 Z"
+    },
+    "草叶与花茎 05": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M130 239 C131 224 139 213 146 207 C143 215 138 224 137 237 Z"
+    },
+    "草叶与花茎 06": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M419 246 C401 217 368 184 338 179 C368 175 412 203 437 245 Z"
+    },
+    "草叶与花茎 07": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M434 248 C420 202 404 151 368 132 C407 141 437 185 451 250 Z"
+    },
+    "草叶与花茎 08": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M925 259 C934 235 946 184 929 136 C949 151 955 191 937 259 Z"
+    },
+    "草叶与花茎 09": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M939 258 C950 214 967 121 1022 106 C977 109 956 144 946 190 C941 217 937 232 931 251 Z"
+    },
+    "草叶与花茎 10": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M947 261 C978 220 1017 178 1060 166 C1020 160 975 189 939 256 Z"
+    },
+    "草叶与花茎 11": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M959 261 C988 233 1046 204 1080 204 C1037 195 990 215 949 258 Z"
+    },
+    "草叶与花茎 12": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M890 257 C900 245 908 233 912 221 L916 222 C911 234 902 249 897 257 Z"
+    },
+    "草叶与花茎 13": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M912 221 C909 212 918 195 930 192 C939 194 939 207 931 218 C922 229 914 230 912 221 Z"
+    },
+    "草叶与花茎 14": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M871 258 C876 234 867 210 861 190 L866 188 C875 212 886 238 880 258 Z"
+    },
+    "草叶与花茎 15": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.68,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M229 241 C228 227 233 224 237 215 L241 218 C234 227 234 236 235 241 Z"
+    },
+    "人物底形": {
+      "height_mm": 0.29,
+      "bevel_mm": 0.64,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M474 253 C447 238 440 206 461 179 C448 156 456 129 482 107 C514 82 563 79 591 58 C622 35 653 9 688 16 C701 16 708 21 714 25 C749 8 796 28 815 49 C838 70 834 98 819 118 C809 132 806 139 810 145 C805 149 797 151 795 158 C787 171 783 181 772 179 C760 178 752 173 744 171 L738 182 C745 186 749 199 745 209 C755 213 761 224 765 235 C780 218 803 205 825 204 C840 204 860 206 858 212 C857 216 845 215 835 217 C865 217 852 224 836 227 C858 229 847 235 833 236 C852 238 838 245 825 245 C820 254 799 258 783 260 C683 260 557 262 474 253 Z"
+    },
+    "后部头发": {
+      "height_mm": 0.57,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M468 177 C445 144 469 112 492 99 C528 78 582 69 614 43 C658 8 686 13 713 28 C677 32 657 58 628 87 C591 124 536 131 493 153 C481 160 475 167 468 177 Z"
+    },
+    "后侧透空": {
+      "height_mm": 0.27,
+      "bevel_mm": 0.46,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "whole",
+      "svg": "M474 158 C470 130 501 111 542 99 C566 92 586 86 604 68 C589 100 546 125 501 139 C490 145 482 151 474 158 Z"
+    },
+    "长发束一": {
+      "height_mm": 0.76,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M456 229 C440 198 471 171 503 150 C539 130 591 119 622 85 C647 58 676 25 708 25 C666 57 649 113 603 145 C562 176 495 183 470 228 C465 237 463 244 463 250 C460 245 457 237 456 229 Z"
+    },
+    "长发束二": {
+      "height_mm": 0.64,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M475 250 C472 227 486 202 516 189 C560 169 616 149 635 114 C657 103 663 82 663 71 C668 115 649 160 613 181 C576 199 538 206 520 231 C510 240 506 253 505 257 Z"
+    },
+    "长发束三": {
+      "height_mm": 0.73,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M506 258 C510 234 532 211 569 204 C607 195 641 173 658 149 C670 134 673 106 671 96 C685 134 675 172 638 196 C612 216 577 224 553 246 C548 252 544 256 542 260 Z"
+    },
+    "长发束四": {
+      "height_mm": 0.61,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M550 259 C557 242 576 228 601 217 C625 206 654 188 668 166 C679 149 684 135 682 127 C692 157 677 187 644 214 C619 235 595 244 581 260 Z"
+    },
+    "头顶发量": {
+      "height_mm": 0.66,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M687 83 C686 54 697 32 722 23 C752 13 785 23 811 47 C829 67 836 90 822 116 C816 126 809 128 804 132 C808 104 787 89 768 78 C749 66 722 65 687 83 Z"
+    },
+    "领口衣肩": {
+      "height_mm": 0.46,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M590 260 C598 238 620 218 646 211 C661 206 680 201 691 198 C718 200 746 209 767 238 L782 260 Z"
+    },
+    "衣领": {
+      "height_mm": 0.66,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M681 162 C703 170 728 177 746 184 C752 195 746 205 736 208 C712 201 690 195 666 183 L671 170 Z"
+    },
+    "手指和手掌": {
+      "height_mm": 0.58,
+      "bevel_mm": 0.63,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M758 260 C773 239 795 221 818 210 C829 203 853 204 857 210 C854 215 840 216 829 218 C848 216 853 220 851 224 C845 229 831 227 826 229 C847 228 849 233 842 237 C831 239 820 238 816 241 C836 239 836 246 825 250 C809 258 797 261 786 261 Z"
+    },
+    "脸颊鼻梁与下颌": {
+      "height_mm": 0.54,
+      "bevel_mm": 0.58,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "face",
+      "svg": "M558 128 C675 97 804 58 846 -13 C899 25 928 107 903 178 C888 217 860 261 851 279 C819 282 805 297 804 327 C805 348 817 366 834 381 C829 393 805 400 794 412 C782 427 778 444 757 459 C729 477 706 501 693 534 C686 552 667 552 639 547 C586 534 536 503 504 461 C475 427 473 371 485 315 C497 250 512 181 558 128 Z"
+    },
+    "上眼窝": {
+      "height_mm": 0.12,
+      "bevel_mm": 0.46,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "face",
+      "svg": "M604 201 C642 176 710 190 737 219 C753 241 743 273 717 285 C687 296 645 270 627 240 Z"
+    },
+    "虹膜": {
+      "height_mm": 0.19,
+      "bevel_mm": 0.29,
+      "vector_closed": true,
+      "type": "add",
+      "coord": "face",
+      "svg": "M666 209 C678 206 705 215 719 225 C717 243 708 255 697 276 C680 276 658 264 653 249 C650 229 655 217 666 209 Z"
+    },
+    "瞳孔": {
+      "height_mm": 0.13,
+      "bevel_mm": 0.23,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "face",
+      "svg": "M683 215 C693 214 709 223 716 229 C712 243 701 250 695 253 C684 251 675 242 675 232 C675 223 677 218 683 215 Z"
+    },
+    "上眼睑": {
+      "height_mm": 0.24,
+      "bevel_mm": 0.25,
+      "vector_closed": true,
+      "type": "add",
+      "coord": "face",
+      "svg": "M590 180 C625 187 677 192 713 207 C724 213 737 220 739 234 L736 249 C728 234 711 224 697 221 C673 214 641 206 615 203 C608 196 597 192 590 180 Z"
+    },
+    "额前发束": {
+      "height_mm": 0.775,
+      "bevel_mm": 0.57,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M725 151 C708 136 705 99 726 76 C749 48 789 33 808 53 C803 70 788 83 764 93 C751 108 744 130 744 146 C738 155 731 154 725 151 Z"
+    },
+    "尖耳": {
+      "height_mm": 0.68,
+      "bevel_mm": 0.49,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M644 69 C667 75 698 87 716 100 C726 109 722 124 717 126 C698 124 662 88 644 69 Z"
+    },
+    "耳内": {
+      "height_mm": 0.15,
+      "bevel_mm": 0.34,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "whole",
+      "svg": "M666 80 C679 86 700 97 708 107 C711 111 708 116 705 116 C693 109 674 91 666 80 Z"
+    },
+    "耳坠": {
+      "height_mm": 0.72,
+      "bevel_mm": 0.36,
+      "vector_closed": true,
+      "type": "max",
+      "coord": "whole",
+      "svg": "M705 124 C711 125 712 131 708 134 C710 141 716 147 713 152 C710 158 701 154 700 149 C699 143 703 138 704 133 C701 130 701 127 705 124 Z"
+    },
+    "眉线": {
+      "height_mm": 0.17,
+      "bevel_mm": 0.27,
+      "vector_closed": true,
+      "type": "add",
+      "coord": "face",
+      "svg": "M696 119 C730 119 759 136 784 157 L781 164 C754 146 727 129 696 126 Z"
+    },
+    "鼻翼": {
+      "height_mm": 0.18,
+      "bevel_mm": 0.23,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "face",
+      "svg": "M826 383 C817 391 810 392 800 398 L801 405 C813 399 824 396 829 389 Z"
+    },
+    "唇缝": {
+      "height_mm": 0.22,
+      "bevel_mm": 0.23,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "face",
+      "svg": "M683 431 C700 438 718 445 738 446 L737 455 C720 454 696 444 683 439 Z"
+    },
+    "下眼沿": {
+      "height_mm": 0.16,
+      "bevel_mm": 0.24,
+      "vector_closed": true,
+      "type": "sub",
+      "coord": "face",
+      "svg": "M649 230 C644 250 657 267 684 280 C685 282 693 280 700 277 L704 282 C695 290 679 286 669 279 C653 269 642 251 644 234 Z"
+    },
+    "花1瓣1": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        174,
+        178,
+        10,
+        12,
+        0
+      ]
+    },
+    "花1瓣2": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        192,
+        186,
+        13,
+        10,
+        -18
+      ]
+    },
+    "花1瓣3": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        188,
+        205,
+        11,
+        10,
+        22
+      ]
+    },
+    "花1瓣4": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        165,
+        209,
+        10,
+        10,
+        30
+      ]
+    },
+    "花1瓣5": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        157,
+        192,
+        11,
+        10,
+        13
+      ]
+    },
+    "花2瓣1": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        247,
+        198,
+        8,
+        9,
+        0
+      ]
+    },
+    "花2瓣2": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        261,
+        204,
+        11,
+        8,
+        -10
+      ]
+    },
+    "花2瓣3": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        255,
+        218,
+        9,
+        9,
+        15
+      ]
+    },
+    "花2瓣4": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        240,
+        219,
+        8,
+        9,
+        26
+      ]
+    },
+    "花2瓣5": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        232,
+        206,
+        10,
+        8,
+        10
+      ]
+    },
+    "花3瓣1": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        852,
+        159,
+        13,
+        15,
+        0
+      ]
+    },
+    "花3瓣2": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        881,
+        158,
+        14,
+        10,
+        -24
+      ]
+    },
+    "花3瓣3": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        875,
+        182,
+        15,
+        12,
+        -35
+      ]
+    },
+    "花3瓣4": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        838,
+        183,
+        16,
+        10,
+        10
+      ]
+    },
+    "花3瓣5": {
+      "height_target_mm": 0.63,
+      "vector_closed": true,
+      "type": "petal_axis_registration",
+      "center_axes_angle": [
+        831,
+        173,
+        12,
+        9,
+        -27
+      ]
+    }
+  }
+}

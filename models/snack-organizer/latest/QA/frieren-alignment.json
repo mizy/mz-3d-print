@@ -1,0 +1,27 @@
+{
+  "title_zone_samples_over_0_15mm": [
+    13461,
+    0
+  ],
+  "front": {
+    "outline_IoU_at_0_10mm_before_after": [
+      0.674,
+      0.8463
+    ],
+    "source": "approved"
+  },
+  "left": {
+    "outline_IoU_at_0_10mm_before_after": [
+      0.6176,
+      0.6175
+    ],
+    "source": "approved"
+  },
+  "right": {
+    "outline_IoU_at_0_10mm_before_after": [
+      0.8018,
+      0.8003
+    ],
+    "source": "prior_right_perspective_rectification_pending_confirmation"
+  }
+}
