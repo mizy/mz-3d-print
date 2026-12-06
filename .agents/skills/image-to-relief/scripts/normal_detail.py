@@ -22,3 +22,28 @@ def normal_detail(field, w, d, cutoff_mm=4.0):
     den=np.where(k2>0,k2,1.0)
     h=np.fft.irfft2((-1j/(2*np.pi))*(fx*np.fft.rfft2(gx)+fy*np.fft.rfft2(gy))*transfer/den,s=(ny,nx),axes=(0,1))
     return np.float32(h*taper)
+
+
+def fit_normal_relief(baseline, residual, base_mm, relief_mm):
+    """Fit the combined field while preserving signed local height differences.
+
+    Use the smallest uniform translation when its span fits. Otherwise apply a
+    uniform compression, not a pointwise clip that can flatten a shallow groove.
+    The flat underside remains at zero; base_mm is the minimum top height.
+    """
+    raw = np.asarray(baseline, dtype=np.float64) + np.asarray(residual, dtype=np.float64)
+    lo, hi = float(raw.min()), float(raw.max())
+    limit = base_mm + relief_mm
+    if hi - lo > relief_mm:
+        scale = relief_mm / (hi - lo)
+        shift = base_mm - scale * lo
+        adjusted = base_mm + (raw - lo) * scale
+    else:
+        scale = 1.0
+        shift = float(np.clip(0.0, base_mm - lo, limit - hi))
+        adjusted = raw + shift
+    # Roundoff guard only: the affine fit already places all samples in range.
+    return np.clip(adjusted, base_mm, limit), {
+        "scale": scale,
+        "affine_offset_mm": shift,
+    }

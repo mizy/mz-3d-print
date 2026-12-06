@@ -235,6 +235,7 @@ def main():
     else:
         z = height_field(a, shape, args.invert, args.gamma, args.base_mm, args.relief_mm)
     detail_delta_range = None
+    normal_fit = None
     if detail_array is not None:
         if args.moge_weights:
             from normal_detail import normal_detail
@@ -243,7 +244,12 @@ def main():
             parser.error("Invalid neural residual array")
         residual = resize(detail_array, shape)[::-1]
         residual = np.clip(residual, -.32, .32) * args.detail_strength
-        updated = np.clip(z + (-residual if args.invert else residual), args.base_mm, args.base_mm + args.relief_mm)
+        signed_residual = -residual if args.invert else residual
+        if args.moge_weights:
+            from normal_detail import fit_normal_relief
+            updated, normal_fit = fit_normal_relief(z, signed_residual, args.base_mm, args.relief_mm)
+        else:
+            updated = np.clip(z + signed_residual, args.base_mm, args.base_mm + args.relief_mm)
         detail_delta_range = [round(float(np.min(updated-z)), 5), round(float(np.max(updated-z)), 5)]
         z = np.ascontiguousarray(updated)
     args.output.parent.mkdir(parents=True, exist_ok=True)
@@ -257,6 +263,8 @@ def main():
                   detail_backend="trained-cnn" if args.detail_weights else "moge-2-onnx" if args.moge_weights else None,
                   detail_checkpoint_sha256=sha(detail_path) if detail_path else None,
                   detail_strength=args.detail_strength if detail_path else None, detail_delta_range_mm=detail_delta_range)
+        if normal_fit is not None:
+            qa["normal_fit"] = normal_fit
         if native_report is not None:
             qa["native_mapping"] = native_report
         h = np.uint16(np.clip(np.rint((z[::-1] - args.base_mm) / args.relief_mm * 65535), 0, 65535))
