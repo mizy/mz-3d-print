@@ -1,0 +1,325 @@
+{
+  "architecture": "frozen-depth-gated-detail-v1",
+  "checkpoint_sha256": {
+    "weights": "4e91dd51b6e46eaa50a261d1c4e504333faef29566694cf1511af3edf3ba72ad",
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "depth_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "synthetic_input_notice": "All quantitative input RGBs here are synthetic relighting. SMK depth comes from real scans.",
+  "calibration_profiles_mm": {
+    "first": {
+      "blank": {
+        "truth": 0.0,
+        "baseline": 0.0014139115810394287,
+        "prior": 8.148141205310822e-06,
+        "candidate": 6.166752427816391e-06
+      },
+      "paint": {
+        "truth": 0.0,
+        "baseline": -0.005575031042098999,
+        "prior": 0.002934645861387253,
+        "candidate": 0.004638548940420151
+      },
+      "groove": {
+        "truth": -0.21936620771884918,
+        "baseline": 0.0022208765149116516,
+        "prior": 0.004799731075763702,
+        "candidate": 0.002941075712442398
+      },
+      "painted_groove": {
+        "truth": -0.21936620771884918,
+        "baseline": -0.004609465599060059,
+        "prior": 0.007016859948635101,
+        "candidate": -0.015911422669887543
+      }
+    },
+    "opposite": {
+      "blank": {
+        "truth": 0.0,
+        "baseline": 0.0014157406985759735,
+        "prior": -0.0001574791967868805,
+        "candidate": -7.613562047481537e-05
+      },
+      "paint": {
+        "truth": 0.0,
+        "baseline": -0.005578085780143738,
+        "prior": 0.00204264372587204,
+        "candidate": 0.0022654738277196884
+      },
+      "groove": {
+        "truth": -0.21936620771884918,
+        "baseline": 0.003172248601913452,
+        "prior": 0.0043511949479579926,
+        "candidate": -0.0017927922308444977
+      },
+      "painted_groove": {
+        "truth": -0.21936620771884918,
+        "baseline": -0.0034642070531845093,
+        "prior": 0.005280610173940659,
+        "candidate": -0.020866788923740387
+      }
+    }
+  },
+  "whole_object_holdout": {
+    "kui": {
+      "category": "pattern",
+      "images": 72,
+      "baseline": [
+        0.10492320431189404,
+        0.10338261382033427,
+        0.0805424064811733,
+        -0.025081891942276283
+      ],
+      "prior": [
+        0.10662548492352168,
+        0.09938369049794143,
+        0.07934511918574572,
+        0.12936670541386758
+      ],
+      "candidate": [
+        0.10932243211815755,
+        0.10218693398767048,
+        0.07999215637230211,
+        0.027443227651510964
+      ]
+    },
+    "melody": {
+      "category": "character",
+      "images": 72,
+      "baseline": [
+        0.23969881319337422,
+        0.10962751207666264,
+        0.1100471184278528,
+        0.12480975204051831
+      ],
+      "prior": [
+        0.25746425117055577,
+        0.10871319265829192,
+        0.11309814587649372,
+        0.06796568658552546
+      ],
+      "candidate": [
+        0.25697239281402695,
+        0.10789645142439339,
+        0.11120248058189948,
+        0.12847799140626315
+      ]
+    }
+  },
+  "museum_scan_holdout": {
+    "KAS2032": {
+      "fixture_sha256": "bd3a6a8f5ca2928750b9543435189e1f7ddc775f137a6aa7f141892fe71ade63",
+      "group": "smk-pulpit-kas2032-33",
+      "baseline": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.22876860201358795,
+            "edge_slope_mae_mm_per_px": 0.03430735319852829,
+            "correlation": -0.09739958470517632
+          },
+          {
+            "centered_mae_mm": 0.22876927256584167,
+            "edge_slope_mae_mm_per_px": 0.03430422395467758,
+            "correlation": -0.09740059853581201
+          },
+          {
+            "centered_mae_mm": 0.22880342602729797,
+            "edge_slope_mae_mm_per_px": 0.03435130789875984,
+            "correlation": -0.09866979504755548
+          },
+          {
+            "centered_mae_mm": 0.22881214320659637,
+            "edge_slope_mae_mm_per_px": 0.034362711012363434,
+            "correlation": -0.09888293133894274
+          }
+        ],
+        "lighting_std_mm": 0.0002346649271203205,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.228788360953331,
+          "edge_slope_mae_mm_per_px": 0.03433139901608229,
+          "correlation": -0.09808822740687165
+        },
+        "valid_samples": 176960,
+        "slope_samples": 72907
+      },
+      "prior": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.21672771871089935,
+            "edge_slope_mae_mm_per_px": 0.033716507256031036,
+            "correlation": 0.30191583442818415
+          },
+          {
+            "centered_mae_mm": 0.21951831877231598,
+            "edge_slope_mae_mm_per_px": 0.03414025530219078,
+            "correlation": 0.2441606018473065
+          },
+          {
+            "centered_mae_mm": 0.2148699313402176,
+            "edge_slope_mae_mm_per_px": 0.03350847214460373,
+            "correlation": 0.3590978785746776
+          },
+          {
+            "centered_mae_mm": 0.21461789309978485,
+            "edge_slope_mae_mm_per_px": 0.033404313027858734,
+            "correlation": 0.4457869690807001
+          }
+        ],
+        "lighting_std_mm": 0.007252169772982597,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.21643346548080444,
+          "edge_slope_mae_mm_per_px": 0.03369238693267107,
+          "correlation": 0.3377403209827171
+        },
+        "valid_samples": 176960,
+        "slope_samples": 72907
+      },
+      "candidate": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.21771477162837982,
+            "edge_slope_mae_mm_per_px": 0.03408833593130112,
+            "correlation": 0.2620446114959574
+          },
+          {
+            "centered_mae_mm": 0.21976229548454285,
+            "edge_slope_mae_mm_per_px": 0.0341801792383194,
+            "correlation": 0.22722683279489092
+          },
+          {
+            "centered_mae_mm": 0.21595518290996552,
+            "edge_slope_mae_mm_per_px": 0.03384456783533096,
+            "correlation": 0.32025848540253066
+          },
+          {
+            "centered_mae_mm": 0.21584799885749817,
+            "edge_slope_mae_mm_per_px": 0.033838558942079544,
+            "correlation": 0.3934793761854079
+          }
+        ],
+        "lighting_std_mm": 0.007592779118567705,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.2173200622200966,
+          "edge_slope_mae_mm_per_px": 0.033987910486757755,
+          "correlation": 0.30075232646969674
+        },
+        "valid_samples": 176960,
+        "slope_samples": 72907
+      }
+    },
+    "KAS2033": {
+      "fixture_sha256": "7108696355df80bffff785c629491afdbd0ffa2d2f657d2ebb77868e89216681",
+      "group": "smk-pulpit-kas2032-33",
+      "baseline": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.25424978137016296,
+            "edge_slope_mae_mm_per_px": 0.029049286618828773,
+            "correlation": -0.037082645367456014
+          },
+          {
+            "centered_mae_mm": 0.2542618215084076,
+            "edge_slope_mae_mm_per_px": 0.029049044474959373,
+            "correlation": -0.03717668749860435
+          },
+          {
+            "centered_mae_mm": 0.25427868962287903,
+            "edge_slope_mae_mm_per_px": 0.029089603573083878,
+            "correlation": -0.03783305408922184
+          },
+          {
+            "centered_mae_mm": 0.2542746663093567,
+            "edge_slope_mae_mm_per_px": 0.029094690456986427,
+            "correlation": -0.03784384153681091
+          }
+        ],
+        "lighting_std_mm": 0.0001886461686808616,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.25426623970270157,
+          "edge_slope_mae_mm_per_px": 0.029070656280964613,
+          "correlation": -0.03748405712302328
+        },
+        "valid_samples": 192797,
+        "slope_samples": 74297
+      },
+      "prior": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.23856915533542633,
+            "edge_slope_mae_mm_per_px": 0.028505021706223488,
+            "correlation": 0.6042694634173663
+          },
+          {
+            "centered_mae_mm": 0.24095186591148376,
+            "edge_slope_mae_mm_per_px": 0.028816591948270798,
+            "correlation": 0.5211200751327043
+          },
+          {
+            "centered_mae_mm": 0.2365044206380844,
+            "edge_slope_mae_mm_per_px": 0.0283625740557909,
+            "correlation": 0.6201550415653803
+          },
+          {
+            "centered_mae_mm": 0.2337411493062973,
+            "edge_slope_mae_mm_per_px": 0.028063323348760605,
+            "correlation": 0.6864901037327483
+          }
+        ],
+        "lighting_std_mm": 0.005510133225470781,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.23744164779782295,
+          "edge_slope_mae_mm_per_px": 0.028436877764761448,
+          "correlation": 0.6080086709620498
+        },
+        "valid_samples": 192797,
+        "slope_samples": 74297
+      },
+      "candidate": {
+        "by_lighting": [
+          {
+            "centered_mae_mm": 0.23955312371253967,
+            "edge_slope_mae_mm_per_px": 0.028861360624432564,
+            "correlation": 0.5667814390410948
+          },
+          {
+            "centered_mae_mm": 0.2412976175546646,
+            "edge_slope_mae_mm_per_px": 0.028905002400279045,
+            "correlation": 0.5041602610439866
+          },
+          {
+            "centered_mae_mm": 0.23739728331565857,
+            "edge_slope_mae_mm_per_px": 0.028565477579832077,
+            "correlation": 0.590883231933023
+          },
+          {
+            "centered_mae_mm": 0.23500055074691772,
+            "edge_slope_mae_mm_per_px": 0.028483545407652855,
+            "correlation": 0.6506721264234508
+          }
+        ],
+        "lighting_std_mm": 0.005661016330122948,
+        "mean_over_lights": {
+          "centered_mae_mm": 0.23831214383244514,
+          "edge_slope_mae_mm_per_px": 0.028703846503049135,
+          "correlation": 0.5781242646103888
+        },
+        "valid_samples": 192797,
+        "slope_samples": 74297
+      }
+    }
+  },
+  "acceptance": {
+    "baseline_profile_mae_mm": 0.21869607083499432,
+    "candidate_profile_mae_mm": 0.21045872569084167,
+    "profile_improved_at_least_0_01_mm": false,
+    "all_grooves_below_minus_0_03_mm": false,
+    "paint_abs_below_0_02_mm": true,
+    "no_holdout_centered_mae_regression_over_0_005_mm": true,
+    "no_holdout_edge_regression_over_0_003_mm_per_px": true,
+    "museum_no_regression_vs_frozen_prior_centered_mae_mm": true,
+    "museum_no_regression_vs_frozen_prior_edge_slope_mae_mm_per_px": true
+  },
+  "promote_candidate": false
+}

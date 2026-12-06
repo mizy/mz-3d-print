@@ -40,6 +40,14 @@ if [[ "${1:-}" == benchmark-plate ]]; then
   shift
   exec "$py" "$root/scripts/benchmark_plate.py" "$@"
 fi
+if [[ "${1:-}" == prepare-rrd-holdout ]]; then
+  shift
+  exec "$py" "$root/scripts/prepare_rrd_holdout.py" "$@"
+fi
+if [[ "${1:-}" == benchmark-rrd ]]; then
+  shift
+  RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_rrd.py" "$@"
+fi
 if [[ "${1:-}" == benchmark-native ]]; then
   shift
   RELIEF_IMAGE_PYTHON="$py" exec "${RELIEF_INFERENCE_PYTHON:-$py}" "$root/scripts/benchmark_native.py" "$@"

@@ -1,0 +1,573 @@
+{
+  "protocol": "real-registered-RRD-v1",
+  "archive_sha256": "cce3cef4d1713f919bd581e5d84155b0e8bdf6106809540a7357e5c21ef29fa0",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900221/",
+  "holdout_only": true,
+  "note": "Outdoor real photographs registered to grayscale scan depth, not treated as millimetre truth.",
+  "checkpoint_sha256": {
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "weights": "4c532b77eb42789b9379b38588d9addc357d3cd421eac30c37fbe6f4e63504ec",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "aggregate": {
+    "native": {
+      "correlation": -0.0818422304270114,
+      "edge_gradient_signed_agreement": 0.628170859211749,
+      "relative_normalized_centered_mae": 0.3182368333982071,
+      "predicted_height_p02_p98_mm": 0.1112782409414649
+    },
+    "frozen_prior": {
+      "correlation": 0.5651518708826954,
+      "edge_gradient_signed_agreement": 0.7230922185700049,
+      "relative_normalized_centered_mae": 0.17825841440696477,
+      "predicted_height_p02_p98_mm": 0.08074532841297333
+    },
+    "gated_candidate": {
+      "correlation": 0.2910083648628313,
+      "edge_gradient_signed_agreement": 0.6257345456527634,
+      "relative_normalized_centered_mae": 0.20393824756913498,
+      "predicted_height_p02_p98_mm": 0.19658670805394646
+    },
+    "flat": {
+      "correlation": 0.0,
+      "edge_gradient_signed_agreement": 0.0,
+      "relative_normalized_centered_mae": 0.17313764984156516,
+      "predicted_height_p02_p98_mm": 0.0
+    }
+  },
+  "samples": [
+    {
+      "id": "Boro_1",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_1/P8151391.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_1/registered.jpg",
+      "photo_sha256": "faaf697cee0d195040063fa20769428960c6261e742c76534412ef69e4c3fff9",
+      "registered_depth_sha256": "3e8ceb8bae4b16e24ca2f88dd37a54d93d9cc55ef2a78b71b60ad61c488e44cb",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.9946455144557823,
+      "source_range_8bit": [
+        47.0,
+        122.57142639160156
+      ]
+    },
+    {
+      "id": "Boro_4",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_4/P8151412.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_4/registered.jpg",
+      "photo_sha256": "b2607c06cba14a92b2880c32c2deb9df0a6bbe311b03bf930ef251287c36f6c2",
+      "registered_depth_sha256": "467320f0abef51e219bf42589e6a66fb806d86aebc4d9aa986e1ef2ee1a0660e",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.8170107886904762,
+      "source_range_8bit": [
+        88.125,
+        172.0
+      ]
+    },
+    {
+      "id": "Boro_6",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_6/P8151430.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_6/registered.jpg",
+      "photo_sha256": "86c63eee29b906d5277eaddb374f9a9a3795bee7c834a746a2fec63462253f90",
+      "registered_depth_sha256": "6f5fd0780f2d573068062d325f385ee9c3174d50437e394628490c10a23ff0bd",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.7952208227040817,
+      "source_range_8bit": [
+        37.84375,
+        84.125
+      ]
+    },
+    {
+      "id": "Boro_8",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_8/P8151442.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_8/registered.jpg",
+      "photo_sha256": "9e2aa88553f311a6db038fceffb42d10e7b3fc78ca70af0227557e2662fe1275",
+      "registered_depth_sha256": "e54c33a392691fd434b284b0c13fa43055d577995f7ea86b5899a8a2b30d0064",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.9996811224489796,
+      "source_range_8bit": [
+        37.0,
+        217.125
+      ]
+    },
+    {
+      "id": "Boro_9",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_9/P8151464.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_9/registered.jpg",
+      "photo_sha256": "60866bae157a9a149e6a5d66074e4178e563c8b499a03ef39566cfc6bacadfe1",
+      "registered_depth_sha256": "edf7eb0ce217091271f6f9c94f8e04c9275bc59ff88971d01d05ba580a5d6133",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.7615858843537415,
+      "source_range_8bit": [
+        16.0,
+        101.0
+      ]
+    },
+    {
+      "id": "Boro_10",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_10/P8151474.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_10/registered.jpg",
+      "photo_sha256": "312de62ce6da0cc236b2a5d38c9de993dcc199375a9fb022dd5c1379f3d6bfb2",
+      "registered_depth_sha256": "480220d87995529ff1d23f1d129f81ce6013a30d96e25c601eadee58b2966156",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.7203975340136054,
+      "source_range_8bit": [
+        13.0,
+        80.0
+      ]
+    },
+    {
+      "id": "Boro_11",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_11/P8151484.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_11/registered.jpg",
+      "photo_sha256": "12256c12f9aea593106951e162decc3fd951358e13603889c83b5c569ffc4230",
+      "registered_depth_sha256": "69cec7d9d1ce1673ca832184ed1efe8a4664f1056f9e07996fcdaf23fc7cd010",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.7643428465136054,
+      "source_range_8bit": [
+        75.234375,
+        144.4375
+      ]
+    },
+    {
+      "id": "Boro_13",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_13/P8151491.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_13/registered.jpg",
+      "photo_sha256": "d8deee7f9a919a6a3e0749850c667997cab7b6a71b3268270c56f7de7327a998",
+      "registered_depth_sha256": "984c8ad3a1898a9655ea8fccee44848dcb512772ad9fa05b07a0f05bfca19675",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.9848400297619048,
+      "source_range_8bit": [
+        41.0,
+        111.93877410888672
+      ]
+    },
+    {
+      "id": "Boro_15",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_15/P8151501.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_15/registered.jpg",
+      "photo_sha256": "d9f423889aa10c0470e4808878618a664f71e241b7ef8864b1fec195ad3fc7e6",
+      "registered_depth_sha256": "0d9023f9c0b569efc5b5cf53e169a2dce4b0a870734bc81ede6e15435c9c1125",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.9999933567176871,
+      "source_range_8bit": [
+        99.0,
+        165.0
+      ]
+    },
+    {
+      "id": "Boro_16",
+      "group": "RRD Borobudur external only",
+      "source_photo": "RRD Borobudur Image/Boro_16/P8180003.JPG",
+      "source_depth": "RRD Borobudur Image/Boro_16/registered.jpg",
+      "photo_sha256": "8fdd220f95bfaaf660fab0bdc08042edf304f47a4f8125f01df807fc1287e363",
+      "registered_depth_sha256": "8a4d027675e89bbbddede853e76a4fb943f56817ba691f9b26b9ea519cc8d39d",
+      "resolution": [
+        4608,
+        3456
+      ],
+      "crop": [
+        553,
+        415,
+        4055,
+        3041
+      ],
+      "coverage": 0.9955024978741497,
+      "source_range_8bit": [
+        10.0,
+        161.0
+      ]
+    }
+  ],
+  "per_photo": {
+    "Boro_1": {
+      "native": {
+        "correlation": -0.2732929227925917,
+        "edge_gradient_signed_agreement": 0.65584849419262,
+        "relative_normalized_centered_mae": 0.3668226495673444,
+        "predicted_height_p02_p98_mm": 0.11146922260522843,
+        "valid_points": 145993
+      },
+      "frozen_prior": {
+        "correlation": 0.2737470761021224,
+        "edge_gradient_signed_agreement": 0.692157467365608,
+        "relative_normalized_centered_mae": 0.25312141437321634,
+        "predicted_height_p02_p98_mm": 0.09003861110657455,
+        "valid_points": 145993
+      },
+      "gated_candidate": {
+        "correlation": 0.17447424897326477,
+        "edge_gradient_signed_agreement": 0.6479083153458731,
+        "relative_normalized_centered_mae": 0.2395227336831809,
+        "predicted_height_p02_p98_mm": 0.18961357533931733,
+        "valid_points": 145993
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.20910093725971504,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 145993
+      }
+    },
+    "Boro_4": {
+      "native": {
+        "correlation": -0.2959934436285588,
+        "edge_gradient_signed_agreement": 0.6167078077319287,
+        "relative_normalized_centered_mae": 0.3346476441700194,
+        "predicted_height_p02_p98_mm": 0.11073320694267748,
+        "valid_points": 119706
+      },
+      "frozen_prior": {
+        "correlation": 0.6910208048428982,
+        "edge_gradient_signed_agreement": 0.7477696359501642,
+        "relative_normalized_centered_mae": 0.1395976040614126,
+        "predicted_height_p02_p98_mm": 0.0882646163343452,
+        "valid_points": 119706
+      },
+      "gated_candidate": {
+        "correlation": 0.35827063608164195,
+        "edge_gradient_signed_agreement": 0.627864487162044,
+        "relative_normalized_centered_mae": 0.1851618662638775,
+        "predicted_height_p02_p98_mm": 0.22364323586225507,
+        "valid_points": 119706
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.14741959072140623,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 119706
+      }
+    },
+    "Boro_6": {
+      "native": {
+        "correlation": -0.37640313169725576,
+        "edge_gradient_signed_agreement": 0.5948830209330962,
+        "relative_normalized_centered_mae": 0.34589424124906243,
+        "predicted_height_p02_p98_mm": 0.11008552758023143,
+        "valid_points": 115198
+      },
+      "frozen_prior": {
+        "correlation": 0.3195843457258549,
+        "edge_gradient_signed_agreement": 0.7736694486249829,
+        "relative_normalized_centered_mae": 0.21148389805866055,
+        "predicted_height_p02_p98_mm": 0.08179221839644014,
+        "valid_points": 115198
+      },
+      "gated_candidate": {
+        "correlation": 0.20167551242821696,
+        "edge_gradient_signed_agreement": 0.6273772061841565,
+        "relative_normalized_centered_mae": 0.20115084855111143,
+        "predicted_height_p02_p98_mm": 0.1921301704645157,
+        "valid_points": 115198
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.16053473226991263,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 115198
+      }
+    },
+    "Boro_8": {
+      "native": {
+        "correlation": 0.12639384071246249,
+        "edge_gradient_signed_agreement": 0.5438097699663996,
+        "relative_normalized_centered_mae": 0.30706002588066256,
+        "predicted_height_p02_p98_mm": 0.10827248558402061,
+        "valid_points": 150285
+      },
+      "frozen_prior": {
+        "correlation": 0.693628513532073,
+        "edge_gradient_signed_agreement": 0.6621866115275264,
+        "relative_normalized_centered_mae": 0.12962080807128992,
+        "predicted_height_p02_p98_mm": 0.08835728546604514,
+        "valid_points": 150285
+      },
+      "gated_candidate": {
+        "correlation": 0.4517019959363838,
+        "edge_gradient_signed_agreement": 0.5754716981132075,
+        "relative_normalized_centered_mae": 0.1729883744267236,
+        "predicted_height_p02_p98_mm": 0.1291715285181999,
+        "valid_points": 150285
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.116495391410324,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 150285
+      }
+    },
+    "Boro_9": {
+      "native": {
+        "correlation": 0.14541742672415925,
+        "edge_gradient_signed_agreement": 0.7209423402316804,
+        "relative_normalized_centered_mae": 0.2965245678762953,
+        "predicted_height_p02_p98_mm": 0.10972440939396619,
+        "valid_points": 111287
+      },
+      "frozen_prior": {
+        "correlation": 0.8901003682034918,
+        "edge_gradient_signed_agreement": 0.7396416330426483,
+        "relative_normalized_centered_mae": 0.08395777054623484,
+        "predicted_height_p02_p98_mm": 0.024451228659600015,
+        "valid_points": 111287
+      },
+      "gated_candidate": {
+        "correlation": 0.2540030789035244,
+        "edge_gradient_signed_agreement": 0.7090112369300187,
+        "relative_normalized_centered_mae": 0.17453582062637646,
+        "predicted_height_p02_p98_mm": 0.11779519334435462,
+        "valid_points": 111287
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.1629202412905688,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 111287
+      }
+    },
+    "Boro_10": {
+      "native": {
+        "correlation": 0.030580128114408613,
+        "edge_gradient_signed_agreement": 0.6722829001213558,
+        "relative_normalized_centered_mae": 0.28886636985431874,
+        "predicted_height_p02_p98_mm": 0.11126398514956237,
+        "valid_points": 101915
+      },
+      "frozen_prior": {
+        "correlation": 0.4752122421893617,
+        "edge_gradient_signed_agreement": 0.7544943978776847,
+        "relative_normalized_centered_mae": 0.20675555850527047,
+        "predicted_height_p02_p98_mm": 0.08726201135665178,
+        "valid_points": 101915
+      },
+      "gated_candidate": {
+        "correlation": 0.3074509749105544,
+        "edge_gradient_signed_agreement": 0.6872124855360822,
+        "relative_normalized_centered_mae": 0.1970262934970777,
+        "predicted_height_p02_p98_mm": 0.21448030531406403,
+        "valid_points": 101915
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.18003190243800365,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 101915
+      }
+    },
+    "Boro_11": {
+      "native": {
+        "correlation": 0.40816703966659573,
+        "edge_gradient_signed_agreement": 0.5639386781529341,
+        "relative_normalized_centered_mae": 0.24664485617186396,
+        "predicted_height_p02_p98_mm": 0.11023559050634503,
+        "valid_points": 113280
+      },
+      "frozen_prior": {
+        "correlation": 0.15625619896924078,
+        "edge_gradient_signed_agreement": 0.673058218702237,
+        "relative_normalized_centered_mae": 0.3164268377453865,
+        "predicted_height_p02_p98_mm": 0.08503952850122004,
+        "valid_points": 113280
+      },
+      "gated_candidate": {
+        "correlation": 0.11963093819840616,
+        "edge_gradient_signed_agreement": 0.5590292251401047,
+        "relative_normalized_centered_mae": 0.26885329020023013,
+        "predicted_height_p02_p98_mm": 0.2065957275032997,
+        "valid_points": 113280
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.23483421644243316,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 113280
+      }
+    },
+    "Boro_13": {
+      "native": {
+        "correlation": -0.10958170214445549,
+        "edge_gradient_signed_agreement": 0.5865753252466847,
+        "relative_normalized_centered_mae": 0.31771755530387574,
+        "predicted_height_p02_p98_mm": 0.11360386034473777,
+        "valid_points": 145278
+      },
+      "frozen_prior": {
+        "correlation": 0.7566135620785831,
+        "edge_gradient_signed_agreement": 0.7231003708126453,
+        "relative_normalized_centered_mae": 0.1293497930497065,
+        "predicted_height_p02_p98_mm": 0.08480465009808538,
+        "valid_points": 145278
+      },
+      "gated_candidate": {
+        "correlation": 0.3920714257436855,
+        "edge_gradient_signed_agreement": 0.6314656526931054,
+        "relative_normalized_centered_mae": 0.1848087656941727,
+        "predicted_height_p02_p98_mm": 0.2294369721412658,
+        "valid_points": 145278
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.14943862748072329,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 145278
+      }
+    },
+    "Boro_15": {
+      "native": {
+        "correlation": -0.31222075013625533,
+        "edge_gradient_signed_agreement": 0.6643173090944442,
+        "relative_normalized_centered_mae": 0.3596481913208885,
+        "predicted_height_p02_p98_mm": 0.11252133639529348,
+        "valid_points": 150479
+      },
+      "frozen_prior": {
+        "correlation": 0.5008002684068409,
+        "edge_gradient_signed_agreement": 0.689909104165654,
+        "relative_normalized_centered_mae": 0.22987251430287944,
+        "predicted_height_p02_p98_mm": 0.0885260754765477,
+        "valid_points": 150479
+      },
+      "gated_candidate": {
+        "correlation": 0.2629371963459561,
+        "edge_gradient_signed_agreement": 0.5545375006075924,
+        "relative_normalized_centered_mae": 0.238094828168927,
+        "predicted_height_p02_p98_mm": 0.23375815093517305,
+        "valid_points": 150479
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.2176716102572368,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 150479
+      }
+    },
+    "Boro_16": {
+      "native": {
+        "correlation": -0.161488789088623,
+        "edge_gradient_signed_agreement": 0.6624029464463468,
+        "relative_normalized_centered_mae": 0.31854223258773956,
+        "predicted_height_p02_p98_mm": 0.1148727849125862,
+        "valid_points": 148934
+      },
+      "frozen_prior": {
+        "correlation": 0.894555328776487,
+        "edge_gradient_signed_agreement": 0.7749352976308979,
+        "relative_normalized_centered_mae": 0.0823979453555902,
+        "predicted_height_p02_p98_mm": 0.08891705873422324,
+        "valid_points": 148934
+      },
+      "gated_candidate": {
+        "correlation": 0.3878676411066793,
+        "edge_gradient_signed_agreement": 0.6374676488154489,
+        "relative_normalized_centered_mae": 0.17723965457967217,
+        "predicted_height_p02_p98_mm": 0.22924222111701964,
+        "valid_points": 148934
+      },
+      "flat": {
+        "correlation": 0.0,
+        "edge_gradient_signed_agreement": 0.0,
+        "relative_normalized_centered_mae": 0.1529292488453279,
+        "predicted_height_p02_p98_mm": 0.0,
+        "valid_points": 148934
+      }
+    }
+  }
+}
