@@ -1,0 +1,28 @@
+{
+  "left": {
+    "source_crop_xyxy_px": [
+      24,
+      515,
+      1410,
+      790
+    ],
+    "canny_thresholds": [
+      0.0135,
+      0.031
+    ],
+    "edge_pixels": 23254
+  },
+  "front": {
+    "source_crop_xyxy_px": [
+      1450,
+      515,
+      1898,
+      790
+    ],
+    "canny_thresholds": [
+      0.012,
+      0.03
+    ],
+    "edge_pixels": 3888
+  }
+}
