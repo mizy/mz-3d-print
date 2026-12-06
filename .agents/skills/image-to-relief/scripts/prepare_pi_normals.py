@@ -33,9 +33,27 @@ def camera_curl_check(n, valid):
                 alternate_camera_y_down=float(np.median(abs(dx+dy)[f])))
 
 
+def opposite_pairs(directions, names, anchors=("018","030")):
+    norms=np.linalg.norm(directions,axis=1)
+    if np.any(~np.isfinite(norms)) or np.any(norms<=0):
+        raise ValueError("Invalid light directions")
+    unit=directions/norms[:,None]
+    pairs=[]
+    for key in anchors:
+        target=unit[names.index(key)]*[-1,-1,1]
+        similarity=unit@target
+        i=int(np.argmax(similarity))
+        angle=float(np.degrees(np.arccos(np.clip(similarity[i],-1,1))))
+        if names[i] in anchors or angle>5 or any(p["opposite"]==names[i] for p in pairs):
+            raise ValueError("Expected a distinct near-opposite light for each capture")
+        pairs.append(dict(anchor=key,opposite=names[i],angle_to_mirrored_deg=angle))
+    return pairs
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("source",type=Path);p.add_argument("output",type=Path)
+    p.add_argument("--opposite-lights",action="store_true")
     a=p.parse_args()
     a.output.mkdir(parents=True,exist_ok=False)
     results=[]
@@ -60,8 +78,9 @@ def main():
         names=[Path(x).stem for x in (source/"filenames.txt").read_text().split()]
         if len(dirs)!=len(names):
             raise ValueError("Unexpected light metadata")
+        pairs=opposite_pairs(dirs,names) if a.opposite_lights else []
         frames=[]
-        for key in CAPTURES:
+        for key in (*CAPTURES,*(p["opposite"] for p in pairs)):
             path=source/f"{key}.mat"
             raw=loadmat(path)["img"].astype(np.float32)
             if raw.shape!=normal.shape or not np.isfinite(raw).all():
@@ -75,6 +94,7 @@ def main():
             frames.append(dict(exposure=key,rgb_sha256=digest(path),local_photo_sha256=digest(photo),
                                direction_camera=dirs[names.index(key)].tolist(),exposure_clip=gain))
         results.append(dict(object=name,group="DiLiGenT-Pi held out",frames=frames,
+                       **({"opposite_pairs":pairs} if pairs else {}),
                        original_normal_sha256=digest(source/"Normal_gt.mat"),
                        native_mask_sha256=digest(source/"mask.png"),
                        evaluated_normal_sha256=digest(d/"scan-normal.npz"),
