@@ -33,6 +33,17 @@ description: 在本机离线把照片、国风纹样或已知深度图转换为�
 
 实验性 `relief intuition-native` 让修正支路直接读原图像素；训练、部署与留出验收见 [原图局部修正](references/native-detail.md)。
 
+现有原图细节分支也可直接输出平板 STL，不需人工转高度图：
+
+```bash
+./relief INPUT.png OUTPUT.stl --mode intuition-native --width-mm 60 \
+  --base-mm 1.6 --relief-mm 1.2 \
+  --native-coarse-weights .runtime/intuition-v1/intuition.safetensors \
+  --native-detail-weights .runtime/intuition-native-v2/detail.safetensors
+```
+
+该后端保留预测的相对凹凸，不用分位裁剪来把对比度拉满；浮雕跨度超限才统一缩幅。保留最小底厚并输出预览、16 位图和 JSON，其中记录底面参考高度与缩放比。毫米标定来自训练，不代表从任意照片恢复了真实尺寸。实验后端不替换默认。
+
 ## 首次部署或换机器
 
 这台 Mac 已接入本地模型。新机器可在此目录用 Python 3.12–3.14 新建 `.venv`，安装 `requirements.txt`（安装时需要联网，或使用本地包缓存）。用 `.venv/bin/python scripts/setup_model.py` 校验并复制已有权重；没有缓存时，可显式加 `--download` 下载固定版本，或以 `--from-dir` 导入校验一致的本地副本。权重放在不入 Git 的 `.runtime/model/`。需要分别指定现有环境时用 `RELIEF_PYTHON` 和 `RELIEF_INFERENCE_PYTHON`，前者需要 NumPy/Pillow，后者需要 NumPy/PyTorch/Transformers。引擎默认自动选 MPS，否则 CPU，不需要 NVIDIA。

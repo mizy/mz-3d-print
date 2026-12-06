@@ -37,6 +37,20 @@ def height_field(a, shape, invert, gamma, base, relief):
     # Image row zero is the back of the plate (+Y).
     return np.ascontiguousarray((base + relief * u ** gamma)[::-1])
 
+def signed_height_field(a, shape, invert, base, limit):
+    """Keep signed local differences; shift the plate to keep at least base mm."""
+    a = resize(a, shape)
+    if not np.isfinite(a).all():
+        raise ValueError("Depth contains nonfinite samples")
+    if invert:
+        a = -a
+    lo, hi = float(min(0, a.min())), float(max(0, a.max()))
+    strength = min(1., limit / (hi-lo)) if hi > lo else 1.
+    z = np.ascontiguousarray((base + (a-lo)*strength)[::-1])
+    return z, {"native_mm_per_model_unit": .65, "export_scale": strength,
+               "nominal_plane_z_mm": base-lo*strength,
+               "prediction_range_mm": [float(a.min()), float(a.max())]}
+
 def mesh(z, w, d):
     ny, nx = z.shape
     x, y = np.meshgrid(np.linspace(0, w, nx), np.linspace(0, d, ny))
@@ -104,7 +118,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("input", type=Path)
     parser.add_argument("output", type=Path, help="New .stl file. Existing outputs are never overwritten.")
-    parser.add_argument("--mode", choices=["image", "height"], default="image")
+    parser.add_argument("--mode", choices=["image", "height", "intuition-native"], default="image")
     parser.add_argument("--width-mm", type=float, required=True)
     parser.add_argument("--depth-mm", type=float, help="Y dimension. Default: retain cropped image aspect ratio.")
     parser.add_argument("--base-mm", type=float, default=1.6)
@@ -116,6 +130,8 @@ def main():
     parser.add_argument("--resolution", type=int, choices=[392, 518, 700], default=518)
     parser.add_argument("--device", choices=["auto", "cpu", "mps"], default="auto")
     parser.add_argument("--model-dir", type=Path, default=ROOT / ".runtime" / "model")
+    parser.add_argument("--native-coarse-weights", type=Path)
+    parser.add_argument("--native-detail-weights", type=Path)
     extras = parser.add_mutually_exclusive_group()
     extras.add_argument("--detail-weights", type=Path, help="Experimental locally trained relief CNN .safetensors")
     extras.add_argument("--moge-weights", type=Path, help="Experimental verified local MoGe-2 ONNX normals")
@@ -126,7 +142,14 @@ def main():
         parser.error("An existing detail checkpoint requires --mode image")
     if not 0 <= args.detail_strength <= 1:
         parser.error("--detail-strength must be in 0..1")
+    native = args.mode == "intuition-native"
+    native_paths = [args.native_coarse_weights, args.native_detail_weights]
+    if native and (any(p is None or not p.is_file() for p in native_paths) or args.gamma != 1):
+        parser.error("intuition-native needs two local checkpoints and linear gamma")
+    if not native and any(native_paths):
+        parser.error("Native checkpoints require --mode intuition-native")
     detail_array = None
+    native_report = None
     paths = {
         key: args.output.with_name(args.output.stem + suffix)
         for key, suffix in (("height", ".height.png"), ("preview", ".preview.png"), ("qa", ".json"))
@@ -153,6 +176,25 @@ def main():
                 parser.error("Height mode needs a real grayscale height map, not a color image")
             a = np.asarray(src, dtype=np.float32)
             weight = None
+        elif native:
+            weight = sha(native_paths[0])
+            rgba = src.convert("RGBA")
+            rgb = Image.alpha_composite(Image.new("RGBA", rgba.size, "white"), rgba).convert("RGB")
+            try:
+                with tempfile.TemporaryDirectory(prefix="relief-native-") as temp:
+                    p, q = (Path(temp) / n for n in ("rgb.png", "height.npz"))
+                    rgb.save(p)
+                    run = subprocess.run(
+                        [os.environ.get("RELIEF_INFERENCE_PYTHON", sys.executable),
+                         str(ROOT / "scripts/intuition_native.py"), str(p), str(q),
+                         *map(str, native_paths)],
+                        env={**os.environ, "RELIEF_IMAGE_PYTHON": sys.executable},
+                        stdout=subprocess.PIPE, text=True, check=True)
+                    inference = json.loads(run.stdout)
+                    with np.load(q, allow_pickle=False) as result:
+                        a = np.asarray(result["height"], dtype=np.float32) * .65
+            except subprocess.CalledProcessError as e:
+                raise SystemExit(f"Native inference failed ({e.returncode}); no STL was written.") from e
         else:
             weights = args.model_dir / "model.safetensors"
             if not all((args.model_dir / f).is_file() for f in ("model.safetensors", "config.json")):
@@ -187,7 +229,11 @@ def main():
     d = args.depth_mm if args.depth_mm is not None else w * source_size[1] / source_size[0]
     scale = args.samples / max(w, d)
     shape = tuple(max(3, round(v * scale)) for v in (d, w))
-    z = height_field(a, shape, args.invert, args.gamma, args.base_mm, args.relief_mm)
+    if native:
+        z, native_report = signed_height_field(a, shape, args.invert, args.base_mm, args.relief_mm)
+        native_report["detail_sha256"] = sha(native_paths[1])
+    else:
+        z = height_field(a, shape, args.invert, args.gamma, args.base_mm, args.relief_mm)
     detail_delta_range = None
     if detail_array is not None:
         if args.moge_weights:
@@ -205,12 +251,14 @@ def main():
         temp = Path(temp)
         s = temp / args.output.name
         qa = write_stl(s, z, w, d)
-        qa.update(mode=args.mode, model="Depth Anything V2 Small" if weight else None,
+        qa.update(mode=args.mode, model=("Intuition Native (experimental)" if native else "Depth Anything V2 Small") if weight else None,
                   model_sha256=weight, inference=inference if weight else None, input_sha256=sha(args.input), source_px=source_size,
                   crop=args.crop, base_mm=args.base_mm, grid_xy=list(reversed(shape)),
                   detail_backend="trained-cnn" if args.detail_weights else "moge-2-onnx" if args.moge_weights else None,
                   detail_checkpoint_sha256=sha(detail_path) if detail_path else None,
                   detail_strength=args.detail_strength if detail_path else None, detail_delta_range_mm=detail_delta_range)
+        if native_report is not None:
+            qa["native_mapping"] = native_report
         h = np.uint16(np.clip(np.rint((z[::-1] - args.base_mm) / args.relief_mm * 65535), 0, 65535))
         Image.fromarray(h).save(temp / paths["height"].name)
         preview(z, w, d, temp / paths["preview"].name)
