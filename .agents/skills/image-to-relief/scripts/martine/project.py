@@ -1,13 +1,17 @@
 """Rasterize Martine warrior_head scan at the exact documented MVS camera."""
-import json,os,sys,subprocess,hashlib
+import argparse,json,os,subprocess,hashlib
 from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy.ndimage import binary_erosion,gaussian_filter
-folder=Path(sys.argv[1]).resolve()
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("fixture",type=Path)
+parser.add_argument("raster",type=Path)
+parser.add_argument("--frame",choices=("003","069","072"),default="003")
+args=parser.parse_args()
+folder,raster=args.fixture.resolve(),args.raster.resolve()
+tag=args.frame
 os.chdir(folder)
-tag="003"
-raster=Path(sys.argv[2]).resolve()
 with open("gt.ply","rb") as check:
  if hashlib.file_digest(check,"sha256").hexdigest()!="4c24ec550a4c271d5ce68e69e6634eaa4f5d496eed7f4b9a33950fd3ad549058":
   raise ValueError("expected pinned version 4 scan member")
@@ -47,7 +51,7 @@ iou=float((pred&mask).sum()/(pred|mask).sum())
 if iou<.98:
  raise ValueError(f"scan/photo silhouette failed registration: {iou:.4f}")
 print("iou",iou,"valid",valid.sum(),"range",float(z[valid].min()),float(z[valid].max()))
-Path("registration-003.json").write_text(json.dumps({"silhouette_iou":iou,"valid_pixels":int(valid.sum())})+"\n")
+Path(f"registration-{tag}.json").write_text(json.dumps({"silhouette_iou":iou,"valid_pixels":int(valid.sum())})+"\n")
 np.savez_compressed("exact-"+tag+".npz",depth_mm=z,valid=valid)
 rgb=np.asarray(Image.open("rgb-"+tag+".png").convert("RGB"))
 yy,xx=np.where(valid)

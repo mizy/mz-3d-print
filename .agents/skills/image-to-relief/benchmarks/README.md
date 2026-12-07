@@ -258,3 +258,19 @@ RELIEF_IMAGE_PYTHON="$g" PYTHONPATH=scripts "$i" scripts/martine/score.py "$f" "
 ```
 
 旧网页模型在脸部和胡须强变化区域的坡向余弦为 −0.065 / −0.133；不重训的深度先验为 +0.737 / +0.413。这说明先验至少在本张实拍上找对了一部分凹凸方向，但坡度幅值依然弱，边坡误差大多与平面差不多。一张人物图也不能替代双光真槽与纯漆门槛。不升级网页权重。报告见 [martine-warrior-photo-v1.json](martine-warrior-photo-v1.json)。
+
+### 冻结法线模型：同一实拍人物三机位
+
+在上面的固定人物扫描上加测 069（侧面）和 072（斜侧）。输入仍是三张各自独立推理的原始实拍，不是把三张喂给模型，不是三个独立物体。用 [Marigold Normals v1.1 固定版本](https://huggingface.co/prs-eth/marigold-normals-v1-1/tree/09cfdd258cb281fa006cf1afcd2284376d16687d)，先用解析球检查 X、Y、Z 符号，再按三个机位各自固定的 ROI，比对扫描深度强边坡向。遮罩、深度及 ROI 不进入推理。三个实拍的扫描投影 IoU 均 ≥99.93%；源图、遮罩、相机、扫描及权重校验值见 [fixture 清单](martine-warrior-normal-fixtures-v1.json)。
+
+复用前一节的扫描、栅格化程序和 d8 MVS TAR。另解出 069/072 的 EXR 及对应遮罩，文件名沿用 003 的规则。权重本机下载后校验，不随仓库分发；此轮环境 Diffusers 0.38.0、Transformers 5.17.0、Pillow 12.1.1、PyTorch 2.14.0，Apple MPS fp16。定版结果使用同一随机种子两次运行、报告逐字节相同。
+
+```sh
+for frame in 069 072; do
+  ffmpeg -loglevel error -y -gamma 2.2 -i "$f/$frame.exr" -frames:v 1 "$f/rgb-$frame.png"
+  OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 "$g" scripts/martine/project.py "$f" "$f/raster-repro" --frame "$frame"
+done
+"$i" scripts/martine/score_normals.py "$f" /path/to/pinned-marigold-normals-fp16 /tmp/martine-normals.json
+```
+
+[固定报告](martine-warrior-normal-directions-v1.json)：正面脸部坡向余弦 0.737 → 0.953、胡须 0.413 → 0.797（相对冻结深度先验）；其余两机位的脸部为 0.951/0.890、胡须为 0.834/0.872。法线转成高度之后是否保得住细槽、读回 STL 的实际幅值以及纯漆误挖，**都还没通过验收**。因此不更新网页默认、生产权重或 STL 后端。

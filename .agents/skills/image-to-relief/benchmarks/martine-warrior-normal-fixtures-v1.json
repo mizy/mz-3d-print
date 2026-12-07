@@ -1,0 +1,85 @@
+{
+  "source": "https://doi.org/10.7910/DVN/2BEPEH",
+  "dataset_version": 4,
+  "dataset_license": "CC BY 4.0",
+  "source_sha256": {
+    "gt.ply": "4c24ec550a4c271d5ce68e69e6634eaa4f5d496eed7f4b9a33950fd3ad549058",
+    "003.exr": "3e2ffe20bd4fe843be8d2ba4e5506c29017b6333607350a2ba559fe10f72314b",
+    "mask-003.png": "ec7bf6314fed9c7e8cd0f6b45c2792a6e7433678964c7b8fa665cba259f14e3b",
+    "rgb-003.png": "f0f403123cc6ed79451e908120f887f9f631b69a000c40c49c1f69db702c1d98",
+    "mvs-d8-camera.json": "d8b1609d680b0fb026d8239ad367772007a21dd9c11cf078654a77d0742dcc3e",
+    "069.exr": "023e33d0bde949380b51522a19f9517ca3267a73e832b25111cb1efedde52446",
+    "mask-069.png": "521468a7ce649f39a43628dedc7de62242234696c3a81c6242653d0004e60abe",
+    "rgb-069.png": "c9d9a95e383cbb9dab74a9a5c956c0d94198bde87618519922ff7b1dfd46cc1c",
+    "072.exr": "b04c92d76d935a4a77943ccb3a0007e26004194fcadba1dd5778bdfd788eaea9",
+    "mask-072.png": "4d038373d698b4fba5d11a5bcb2018aa03443f624a4bf70209e95ac4ba4f8b32",
+    "rgb-072.png": "dce462fd3e7d3f10bd13aad6c49c19db5f65b9b694e72b929ee734a12684ffcb"
+  },
+  "rois": {
+    "003": {
+      "face_core": [
+        546,
+        314,
+        632,
+        400
+      ],
+      "beard": [
+        575,
+        422,
+        636,
+        477
+      ],
+      "helmet": [
+        480,
+        192,
+        558,
+        273
+      ]
+    },
+    "069": {
+      "face_core": [
+        569,
+        286,
+        660,
+        387
+      ],
+      "beard": [
+        590,
+        385,
+        710,
+        447
+      ],
+      "helmet": [
+        446,
+        162,
+        581,
+        270
+      ]
+    },
+    "072": {
+      "face_core": [
+        565,
+        281,
+        684,
+        393
+      ],
+      "beard": [
+        572,
+        389,
+        677,
+        482
+      ],
+      "helmet": [
+        563,
+        126,
+        707,
+        225
+      ]
+    }
+  },
+  "checkpoint_weights_sha256": {
+    "text_encoder/model.fp16.safetensors": "bc1827c465450322616f06dea41596eac7d493f4e95904dcb51f0fc745c4e13f",
+    "unet/diffusion_pytorch_model.fp16.safetensors": "e90ff52ea6b56275a633cab0138ef8448fb5cffc9c1f283fb13520233b46d947",
+    "vae/diffusion_pytorch_model.fp16.safetensors": "3e4c08995484ee61270175e9e7a072b66a6e4eeb5f0c266667fe1f45b90daf9a"
+  }
+}

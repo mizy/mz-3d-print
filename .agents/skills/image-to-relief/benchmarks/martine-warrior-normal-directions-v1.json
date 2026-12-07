@@ -1,0 +1,94 @@
+{
+  "model": "prs-eth/marigold-normals-v1-1",
+  "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+  "device": "mps",
+  "seed": 371,
+  "resolution": 448,
+  "inference_steps": 4,
+  "ensemble_size": 1,
+  "axis_check": {
+    "opposite_hemisphere_medians": [
+      [
+        0.268310546875,
+        -0.13427734375
+      ],
+      [
+        0.13800048828125,
+        -0.17919921875
+      ]
+    ],
+    "center_normal_z": 0.984375
+  },
+  "scope": "Single-image signed direction only; three photos of the same whole-object holdout. No metric width/depth fit or STL evaluation.",
+  "results": {
+    "003": {
+      "registration": {
+        "silhouette_iou": 0.9993783027665527,
+        "valid_pixels": 80375
+      },
+      "regions": {
+        "face_core": {
+          "strong_edge_direction_cosine": 0.9527921911683405,
+          "positive_direction_fraction": 1.0,
+          "strong_edge_pixels": 1480
+        },
+        "beard": {
+          "strong_edge_direction_cosine": 0.79736196672444,
+          "positive_direction_fraction": 0.9761549925484352,
+          "strong_edge_pixels": 671
+        },
+        "helmet": {
+          "strong_edge_direction_cosine": 0.7601738336085583,
+          "positive_direction_fraction": 0.8710443037974683,
+          "strong_edge_pixels": 1264
+        }
+      }
+    },
+    "069": {
+      "registration": {
+        "silhouette_iou": 0.999606542633916,
+        "valid_pixels": 88920
+      },
+      "regions": {
+        "face_core": {
+          "strong_edge_direction_cosine": 0.9512157853647436,
+          "positive_direction_fraction": 0.9976945244956772,
+          "strong_edge_pixels": 1735
+        },
+        "beard": {
+          "strong_edge_direction_cosine": 0.8342622152144626,
+          "positive_direction_fraction": 0.9540059347181009,
+          "strong_edge_pixels": 1348
+        },
+        "helmet": {
+          "strong_edge_direction_cosine": 0.9757267984024591,
+          "positive_direction_fraction": 0.9947662247034194,
+          "strong_edge_pixels": 2866
+        }
+      }
+    },
+    "072": {
+      "registration": {
+        "silhouette_iou": 0.999367277914548,
+        "valid_pixels": 86871
+      },
+      "regions": {
+        "face_core": {
+          "strong_edge_direction_cosine": 0.8899575119593153,
+          "positive_direction_fraction": 0.9894973743435859,
+          "strong_edge_pixels": 2666
+        },
+        "beard": {
+          "strong_edge_direction_cosine": 0.8717072009402851,
+          "positive_direction_fraction": 0.9964120963608406,
+          "strong_edge_pixels": 1951
+        },
+        "helmet": {
+          "strong_edge_direction_cosine": 0.941944099253865,
+          "positive_direction_fraction": 0.9897233201581027,
+          "strong_edge_pixels": 2530
+        }
+      }
+    }
+  }
+}
