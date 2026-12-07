@@ -1,0 +1,150 @@
+{
+  "scope": "Exploratory relative-depth diagnostic on one capture per held-out specimen; within-specimen pairs are dependent; aggregates are not paint-only.",
+  "source": "10.5281/zenodo.18457948",
+  "prediction": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 720,
+    "steps": 4,
+    "ensemble": 1,
+    "axis_check_resolution": 448,
+    "axis_check": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "normal_sha256": {
+      "M1.npy": "ef944c32cbf25cd98d16ab389be51609d06a5c944c839166b5b562570ed015b1",
+      "M2.npy": "6d121f996fe587f68aa10b50f515a3c2b6146d1ad1baced51be8a7607a335fe6"
+    }
+  },
+  "results": {
+    "M1": {
+      "supported_pores": 16,
+      "predicted_negative": 14,
+      "signed_depth_rank": 0.17352941176470588,
+      "paired": {
+        "1.25": {
+          "pairs": 21,
+          "scores": {
+            "model": {
+              "correct": 12,
+              "reversed": 9,
+              "tied": 0
+            },
+            "width": {
+              "correct": 9,
+              "reversed": 11,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 13,
+              "reversed": 8,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 21
+            }
+          }
+        },
+        "1.5": {
+          "pairs": 37,
+          "scores": {
+            "model": {
+              "correct": 21,
+              "reversed": 16,
+              "tied": 0
+            },
+            "width": {
+              "correct": 21,
+              "reversed": 15,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 23,
+              "reversed": 14,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 37
+            }
+          }
+        }
+      },
+      "appearance_decoys": 4,
+      "decoys_deeper_than_median_pore": 1
+    },
+    "M2": {
+      "supported_pores": 3,
+      "predicted_negative": 3,
+      "signed_depth_rank": -0.5,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          }
+        }
+      },
+      "appearance_decoys": 1,
+      "decoys_deeper_than_median_pore": 0
+    }
+  }
+}

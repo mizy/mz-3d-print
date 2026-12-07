@@ -1,0 +1,40 @@
+{
+  "doi": "10.5281/zenodo.18457948",
+  "license": "CC BY 4.0",
+  "groups": {
+    "M1": {
+      "M1S1_1_P_O1-GR2020_10_105_height-mappings.csv": {
+        "member": "test_files/M1/height-data/M1S1_1_P_O1-GR2020_10_105_height-mappings.csv",
+        "sha256": "61d31630c8c1a9d5db7a4c944aadf9a87454b3e6d4fc4abdc0ea93aa5134d846",
+        "size": 23798369
+      },
+      "M1S1_1_P_O1-GR2020_10_105_rgb-image.png": {
+        "member": "test_files/M1/RGB/M1S1_1_P_O1-GR2020_10_105_rgb-image.png",
+        "sha256": "1c542ec39bf9b0811dbde74a2705b49276b9fd1a0a0e0a823ee6bfe8d8c33b3f",
+        "size": 3500284
+      },
+      "M1S1_1_P_O1-GR2020_10_105_Mask.png": {
+        "member": "test_masks/M1/M1S1_1_P_O1-GR2020_10_105_Mask.png",
+        "sha256": "a9e4a11f2d1b29b58f0f7e148c23e2b39f7141a126b640e814add231d20e76b8",
+        "size": 21066
+      }
+    },
+    "M2": {
+      "M2S2_O-GR0505_5_10_height-mappings.csv": {
+        "member": "test_files/M2/height-data/M2S2_O-GR0505_5_10_height-mappings.csv",
+        "sha256": "6064160e421fbc86a6351e019d28c920a6e4ef59bfde43baa69b04583eb4ad49",
+        "size": 23227277
+      },
+      "M2S2_O-GR0505_5_10_rgb-image.png": {
+        "member": "test_files/M2/RGB/M2S2_O-GR0505_5_10_rgb-image.png",
+        "sha256": "b2997bcb0c0ffdc5db2cafca0a96308dba7cbd9f34a8a834c6b093c606c88c6e",
+        "size": 3479822
+      },
+      "M2S2_O-GR0505_5_10_Mask.png": {
+        "member": "test_masks/M2/M2S2_O-GR0505_5_10_Mask.png",
+        "sha256": "f01e663d12628d82ef6f59fad6b65588cf6def2dffb647d15a2219c8575f4064",
+        "size": 18912
+      }
+    }
+  }
+}

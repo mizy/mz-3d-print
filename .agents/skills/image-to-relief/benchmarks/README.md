@@ -295,3 +295,24 @@ PYTHONPATH="$PWD/$deps/deps:$PWD/$deps/more" "$(cat .runtime/inference-python)" 
 本次基线见 [evalflash-marigold-v1.json](evalflash-marigold-v1.json)。
 
 补充细坡度幅值验收：方向余弦不会惩罚「方向正确但只剩 1% 起伏」的结果。现在同一批固定扫描像素也计算细坡度向量的相对误差：准确为 0，平面为 1，等幅反向为 2。正式数字使用零偏移，两轴各 ±1、±2 像素只作配准敏感性说明，不能挑最佳偏移替代正式评分。Guanyu 面部无闪光 **0.978**、闪光 **1.128**；后者各固定偏移仍为 **1.061–1.146**，均劣于平面。Lady 面部与头发两种光照的区间都跨过 1，因此不据此给小变化排优劣。这里没有调整默认模型或毫米深度门槛。
+
+### 独立显微实测：真凹孔的深浅排序
+
+[Viktor Kostic 的抛光混凝土显微数据 v3](https://doi.org/10.5281/zenodo.18457948)（CC BY 4.0）提供已配准的单张 RGB、共焦高度和分区标注。[原论文](https://doi.org/10.1016/j.jobe.2026.115753)。
+冻结两个不同试件 M1/M2 各一张图；模型只读 RGB，标注与扫描只用于评分。CSV 高度保留原始计数，不把未知的 Z 单位当毫米；只看凹凸和相对深浅，不作为 STL 的毫米精度或合成漆线测试。保存的数值是探索性基线；同一试件的像素、孔和孔对都不是独立样本。
+
+按孔内中央相对周围浆体拟合平面的高度读数，排除浅到不足三倍背景波动的孔。孔口内接半径相差不超过 25%（另列 50% 对照），且扫描深度差超过两孔背景波动的合成量，才比较深浅。只有 M1 有足够接近宽度且深度有别的孔对；加入同一测量区域的亮度、孔口尺寸和固定值基线，避免把一律判为凹当成深度准确。另列有明显颜色反差、但扫描中心近似平坦的骨料对照；它不等同于纯平漆线。法线推理用原图和重复的固定权重（720 内部像素）；独立球面坐标预检使用已有 448 设定，和几何数值的矩形积分回归测试分开。
+
+[可复现基线结果](concrete-pores-marigold-v1.json)：M1 相近孔径的 21 对中，模型排对 12 对，亮度对照排对 13 对。M2 没有满足该可分辨配对条件的孔；不把 M1 的结果当跨试件结论。
+
+```bash
+# 从 DOI 下载 test_files.zip 和 test_masks.zip；提取仅验证固定成员，不把数据提交到仓库。
+gpy="$(cat .runtime/geometry-python)"
+ipy="$(cat .runtime/inference-python)"
+d=.runtime/marigold-normals-probe
+"$gpy" scripts/benchmark_concrete_pores.py extract /path/to/test_files.zip /path/to/test_masks.zip .runtime/concrete-raw
+PYTHONPATH="$PWD/$d/deps:$PWD/$d/more:$PWD/scripts/martine" "$ipy" \
+  scripts/benchmark_concrete_pores.py predict .runtime/concrete-raw "$d/checkpoint" .runtime/concrete-pred
+"$gpy" scripts/benchmark_concrete_pores.py score .runtime/concrete-raw .runtime/concrete-pred .runtime/concrete-report.json
+"$gpy" -m unittest discover -s tests -p test_concrete_pores.py
+```
