@@ -19,6 +19,21 @@ def fixture():
     return json.loads((ROOT / "benchmarks/concrete-pores-fixtures-v1.json").read_text())
 
 
+def capture_rows(spec):
+    if "captures" in spec:
+        rows = spec["captures"]
+    else:
+        rows = {key: dict(specimen=key, files=files, selection="v1")
+                for key, files in spec["groups"].items()}
+    if not rows or any(not key or Path(key).name != key or key in (".", "..")
+                       for key in rows):
+        raise ValueError("Invalid capture keys")
+    for row in rows.values():
+        if any(Path(name).name != name or name in (".", "..") for name in row["files"]):
+            raise ValueError("Invalid data filename")
+    return rows
+
+
 def digest(path):
     with path.open("rb") as stream:
         return hashlib.file_digest(stream, "sha256").hexdigest()
@@ -30,11 +45,12 @@ def check(path, sha):
     return path
 
 
-def extract(height_archive, mask_archive, output):
+def extract(height_archive, mask_archive, output, spec=None):
+    spec = fixture() if spec is None else spec
     output.mkdir(exist_ok=True)
     with ZipFile(height_archive) as data, ZipFile(mask_archive) as masks:
-        for files in fixture()["groups"].values():
-            for name, record in files.items():
+        for row in capture_rows(spec).values():
+            for name, record in row["files"].items():
                 archive = masks if name.endswith("_Mask.png") else data
                 member = record["member"]
                 if archive.getinfo(member).file_size != record["size"]:
@@ -50,19 +66,22 @@ def extract(height_archive, mask_archive, output):
                         out.write(raw)
 
 
-def paths(data, group):
+def paths(data, group, spec=None):
+    spec = fixture() if spec is None else spec
     return {name: check(data / name, record["sha256"])
-            for name, record in fixture()["groups"][group].items()}
+            for name, record in capture_rows(spec)[group]["files"].items()}
 
 
 def by_suffix(files, suffix):
     return next(path for name, path in files.items() if name.endswith(suffix))
 
 
-def predict(data, checkpoint, output):
+def predict(data, checkpoint, output, spec=None):
     from martine.score_normals import (FIXTURE, MODEL, REVISION, MarigoldNormalsPipeline,
                                        sphere_check, torch, verify)
 
+    spec = fixture() if spec is None else spec
+    captures = capture_rows(spec)
     weights = json.loads(FIXTURE.read_text())["checkpoint_weights_sha256"]
     verify(checkpoint, weights)
     torch.set_num_threads(3)
@@ -84,7 +103,8 @@ def predict(data, checkpoint, output):
 
     axis = sphere_check(lambda image: infer(image, 448))
     hashes = {}
-    for group, files in fixture()["groups"].items():
+    for group, row in captures.items():
+        files = row["files"]
         name = next(n for n in files if n.endswith("_rgb-image.png"))
         # Prediction only receives one RGB image; neither mask nor CSV is loaded.
         image = Image.open(check(data / name, files[name]["sha256"])).convert("RGB")
@@ -96,6 +116,10 @@ def predict(data, checkpoint, output):
         hashes[path.name] = digest(path)
     payload = dict(model=MODEL, revision=REVISION, seed=371, resolution=720, steps=4,
                    ensemble=1, axis_check_resolution=448, axis_check=axis, normal_sha256=hashes)
+    if "captures" in spec:
+        payload["input_sha256"] = {
+            group: next(rec["sha256"] for n, rec in row["files"].items() if n.endswith("_rgb-image.png"))
+            for group, row in captures.items()}
     (output / "receipt.json").write_text(json.dumps(payload, indent=2) + "\n")
 
 
@@ -162,7 +186,7 @@ def regions(labels, height, luma, predicted, cls):
     return rows
 
 
-def compare(pores, aggregates):
+def compare(pores, aggregates, paired_overlap=False):
     from scipy.stats import spearmanr
 
     supported = [r for r in pores if r["ref_counts"] < -3 * r["ring_rms_counts"]]
@@ -186,6 +210,17 @@ def compare(pores, aggregates):
                 counts[key] += 1
             result[name] = counts
         comp[str(ratio)] = dict(pairs=len(pairs), scores=result)
+        if paired_overlap:
+            overlap = dict(both=0, model_only=0, darkness_only=0, neither=0)
+            for a, b in pairs:
+                truth = b["ref_counts"] - a["ref_counts"]
+                model_delta = probes["model"](a) - probes["model"](b)
+                dark_delta = probes["darkness"](a) - probes["darkness"](b)
+                mc = abs(model_delta) > 1e-8 and model_delta * truth > 0
+                dc = abs(dark_delta) > 1e-8 and dark_delta * truth > 0
+                key = "both" if mc and dc else "model_only" if mc else "darkness_only" if dc else "neither"
+                overlap[key] += 1
+            comp[str(ratio)]["overlap"] = overlap
     measured = np.array([r["ref_counts"] for r in supported])
     pred = np.array([r["pred_px"] for r in supported])
     rank = (float(spearmanr(measured, pred).statistic)
@@ -196,11 +231,37 @@ def compare(pores, aggregates):
                                                 if len(pred) else None))
 
 
-def score(data, predicted, output):
+def summarize_specimens(captures, result):
+    """Keep all pairs within fields; sum counts by specimen without treating views as objects."""
+    specimens = {}
+    for key, row in result.items():
+        name = captures[key]["specimen"]
+        group = specimens.setdefault(name, dict(captures=[], supported_pores=0,
+                                                 predicted_negative=0, paired={}))
+        group["captures"].append(key)
+        for name in ("supported_pores", "predicted_negative"):
+            group[name] += row[name]
+        for ratio, observed in row["paired"].items():
+            combined = group["paired"].setdefault(ratio, dict(pairs=0, overlap=dict.fromkeys(
+                ("both", "model_only", "darkness_only", "neither"), 0)))
+            combined["pairs"] += observed["pairs"]
+            for name, count in observed["overlap"].items():
+                combined["overlap"][name] += count
+    return specimens
+
+
+def score(data, predicted, output, spec=None):
+    spec = fixture() if spec is None else spec
+    captures = capture_rows(spec)
+    v2 = "captures" in spec
     receipt = json.loads((predicted / "receipt.json").read_text())
+    if v2 and receipt.get("input_sha256") != {
+            key: next(rec["sha256"] for n, rec in row["files"].items() if n.endswith("_rgb-image.png"))
+            for key, row in captures.items()}:
+        raise ValueError("Prediction receipt does not match the capture RGBs")
     result = {}
-    for group in fixture()["groups"]:
-        files = paths(data, group)
+    for group in captures:
+        files = paths(data, group, spec)
         normals_path = f"{group}.npy"
         normals = np.load(check(predicted / normals_path, receipt["normal_sha256"][normals_path]),
                           allow_pickle=False)
@@ -214,10 +275,16 @@ def score(data, predicted, output):
         luma = rgb @ np.array([.2126, .7152, .0722])
         prediction = integrate(normals)
         result[group] = compare(regions(labels, height, luma, prediction, 255),
-                                regions(labels, height, luma, prediction, 128))
-    payload = dict(scope="Exploratory relative-depth diagnostic on one capture per held-out specimen; "
-                         "within-specimen pairs are dependent; aggregates are not paint-only.",
-                   source=fixture()["doi"], prediction=receipt, results=result)
+                                regions(labels, height, luma, prediction, 128),
+                                paired_overlap=v2)
+    scope = ("Exploratory relative-depth diagnostic on one capture per held-out specimen; "
+             "within-specimen pairs are dependent; aggregates are not paint-only.")
+    if v2:
+        scope = ("Three held-out specimens and eight captures. Same-field pairs only, "
+                 "reported by capture and grouped by specimen. Aggregates are not paint-only.")
+    payload = dict(scope=scope, source=spec["doi"], prediction=receipt, results=result)
+    if v2:
+        payload["by_specimen"] = summarize_specimens(captures, result)
     serialized = json.dumps(payload, indent=2, allow_nan=False) + "\n"
     with output.open("x") as stream:
         stream.write(serialized)
@@ -232,9 +299,11 @@ def main():
         sub = subs.add_parser(name)
         for arg in nargs:
             sub.add_argument(arg, type=Path)
+        sub.add_argument("--manifest", type=Path)
         sub.set_defaults(run=action, positional=nargs)
     args = parser.parse_args()
-    args.run(*(getattr(args, x) for x in args.positional))
+    spec = json.loads(args.manifest.read_text()) if args.manifest else None
+    args.run(*(getattr(args, x) for x in args.positional), spec=spec)
 
 
 if __name__ == "__main__":

@@ -5,7 +5,7 @@ import unittest
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from benchmark_concrete_pores import compare, integrate, regions
+from benchmark_concrete_pores import compare, integrate, regions, summarize_specimens
 
 
 class ConcretePoresTest(unittest.TestCase):
@@ -50,6 +50,21 @@ class ConcretePoresTest(unittest.TestCase):
         for r in pores:
             r["pred_px"] *= -1
         self.assertEqual(compare(pores, [])["paired"]["1.25"]["scores"]["model"]["reversed"], 3)
+
+
+    def test_capture_grouping_preserves_same_field_pair_counts(self):
+        def pore(h, p, luma):
+            return dict(ref_counts=h, pred_px=p, radius_px=10., ring_rms_counts=1., luma=luma)
+        model = compare([pore(-15, -5., -3.), pore(-4, -1., -7.)], [], paired_overlap=True)
+        dark = compare([pore(-15, -1., -7.), pore(-4, -5., -3.)], [], paired_overlap=True)
+        empty = compare([pore(-8, -5., -3.)], [], paired_overlap=True)
+        results = {"A": model, "B": dark, "C": empty}
+        manifest = {k: {"specimen": "M3"} for k in results}
+        report = summarize_specimens(manifest, results)
+        self.assertEqual(report["M3"]["captures"], ["A", "B", "C"])
+        self.assertEqual(report["M3"]["paired"]["1.25"],
+                         dict(pairs=2, overlap=dict(both=0, model_only=1, darkness_only=1,
+                                                  neither=0)))
 
 
 if __name__ == "__main__":

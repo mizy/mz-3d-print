@@ -1,0 +1,174 @@
+{
+  "doi": "10.5281/zenodo.18457948",
+  "license": "CC BY 4.0",
+  "captures": {
+    "M1": {
+      "specimen": "M1",
+      "selection": "v1",
+      "files": {
+        "M1S1_1_P_O1-GR2020_10_105_height-mappings.csv": {
+          "member": "test_files/M1/height-data/M1S1_1_P_O1-GR2020_10_105_height-mappings.csv",
+          "sha256": "61d31630c8c1a9d5db7a4c944aadf9a87454b3e6d4fc4abdc0ea93aa5134d846",
+          "size": 23798369
+        },
+        "M1S1_1_P_O1-GR2020_10_105_rgb-image.png": {
+          "member": "test_files/M1/RGB/M1S1_1_P_O1-GR2020_10_105_rgb-image.png",
+          "sha256": "1c542ec39bf9b0811dbde74a2705b49276b9fd1a0a0e0a823ee6bfe8d8c33b3f",
+          "size": 3500284
+        },
+        "M1S1_1_P_O1-GR2020_10_105_Mask.png": {
+          "member": "test_masks/M1/M1S1_1_P_O1-GR2020_10_105_Mask.png",
+          "sha256": "a9e4a11f2d1b29b58f0f7e148c23e2b39f7141a126b640e814add231d20e76b8",
+          "size": 21066
+        }
+      }
+    },
+    "M2": {
+      "specimen": "M2",
+      "selection": "v1",
+      "files": {
+        "M2S2_O-GR0505_5_10_height-mappings.csv": {
+          "member": "test_files/M2/height-data/M2S2_O-GR0505_5_10_height-mappings.csv",
+          "sha256": "6064160e421fbc86a6351e019d28c920a6e4ef59bfde43baa69b04583eb4ad49",
+          "size": 23227277
+        },
+        "M2S2_O-GR0505_5_10_rgb-image.png": {
+          "member": "test_files/M2/RGB/M2S2_O-GR0505_5_10_rgb-image.png",
+          "sha256": "b2997bcb0c0ffdc5db2cafca0a96308dba7cbd9f34a8a834c6b093c606c88c6e",
+          "size": 3479822
+        },
+        "M2S2_O-GR0505_5_10_Mask.png": {
+          "member": "test_masks/M2/M2S2_O-GR0505_5_10_Mask.png",
+          "sha256": "f01e663d12628d82ef6f59fad6b65588cf6def2dffb647d15a2219c8575f4064",
+          "size": 18912
+        }
+      }
+    },
+    "M3-O-1": {
+      "specimen": "M3",
+      "files": {
+        "M3A_O-GR-5X5_5_1_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_O-GR-5X5_5_1_height-mappings.csv",
+          "size": 23860967,
+          "sha256": "44211b7870006368ca8df68dada3b895f88879a821bfc1c6627b5d42170d002a"
+        },
+        "M3A_O-GR-5X5_5_1_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_O-GR-5X5_5_1_rgb-image.png",
+          "size": 3279613,
+          "sha256": "656fb27d2db3f882d65ea2d712dd9d8ae54aac1525fe76f2948fe355e0baab1c"
+        },
+        "M3A_O-GR-5X5_5_1_Mask.png": {
+          "member": "test_masks/M3/M3A_O-GR-5X5_5_1_Mask.png",
+          "size": 18895,
+          "sha256": "c9423153a89a66f3eacd44ddf4360a94a9ef75ed0056702afd367796d13ef2e8"
+        }
+      },
+      "selection": "fixed-index"
+    },
+    "M3-O-20": {
+      "specimen": "M3",
+      "files": {
+        "M3A_O-GR-5X5_5_20_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_O-GR-5X5_5_20_height-mappings.csv",
+          "size": 23811892,
+          "sha256": "31c9e92e19ecf65eaa3193f0d73d61bfbfe4ab47484f67fe1204d5b63018ac11"
+        },
+        "M3A_O-GR-5X5_5_20_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_O-GR-5X5_5_20_rgb-image.png",
+          "size": 3373123,
+          "sha256": "c43e5df39af54e96db4e7e3aee07a391d8873af6c731cd136938c1717e0fde95"
+        },
+        "M3A_O-GR-5X5_5_20_Mask.png": {
+          "member": "test_masks/M3/M3A_O-GR-5X5_5_20_Mask.png",
+          "size": 22975,
+          "sha256": "3e73f8b32cab70745e59522bb606c9590164d69d57d4103e08b72647c65d8897"
+        }
+      },
+      "selection": "fixed-index"
+    },
+    "M3-U-1": {
+      "specimen": "M3",
+      "files": {
+        "M3A_U-GR0505_10_1_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_U-GR0505_10_1_height-mappings.csv",
+          "size": 23220134,
+          "sha256": "06c56b7f5b15841fca5116b32335610a3fe6bd3716d8803a14e513f6075536ad"
+        },
+        "M3A_U-GR0505_10_1_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_U-GR0505_10_1_rgb-image.png",
+          "size": 3473854,
+          "sha256": "a8ced60d0214301fc90c1a04c9377bbff8472bd2296d6f1be90e82b05e4f3a74"
+        },
+        "M3A_U-GR0505_10_1_Mask.png": {
+          "member": "test_masks/M3/M3A_U-GR0505_10_1_Mask.png",
+          "size": 19550,
+          "sha256": "f19747774bab3e1ad2fc4ee837195304915c7bb189d086797a5adcdccc3eeb2b"
+        }
+      },
+      "selection": "fixed-index"
+    },
+    "M3-U-20": {
+      "specimen": "M3",
+      "files": {
+        "M3A_U-GR0505_10_20_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_U-GR0505_10_20_height-mappings.csv",
+          "size": 23851852,
+          "sha256": "d28e5728f1d97a782fa471c8636a3b3201894eefed932ec07b6e52a4b565b580"
+        },
+        "M3A_U-GR0505_10_20_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_U-GR0505_10_20_rgb-image.png",
+          "size": 3868107,
+          "sha256": "83626d404cb4f62a2e1d37a774920c9604b72ce30c3b0b3c00e88f54438934bb"
+        },
+        "M3A_U-GR0505_10_20_Mask.png": {
+          "member": "test_masks/M3/M3A_U-GR0505_10_20_Mask.png",
+          "size": 10127,
+          "sha256": "313570436488fd15b72589803505e0f066d8072d657b7ab3662ea31f64ae89e5"
+        }
+      },
+      "selection": "fixed-index"
+    },
+    "M3-O-2-mask-selected": {
+      "specimen": "M3",
+      "files": {
+        "M3A_O-GR-5X5_5_2_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_O-GR-5X5_5_2_height-mappings.csv",
+          "size": 23773532,
+          "sha256": "5ce490a0ab3afaeecaf79666a80c37c6be7200be46473147bb2132855079e9a2"
+        },
+        "M3A_O-GR-5X5_5_2_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_O-GR-5X5_5_2_rgb-image.png",
+          "size": 3232189,
+          "sha256": "9fdf3b0acaf49f15ad856fc90d73f1d77a4e1b63ccafabe9d8603e875e2a4628"
+        },
+        "M3A_O-GR-5X5_5_2_Mask.png": {
+          "member": "test_masks/M3/M3A_O-GR-5X5_5_2_Mask.png",
+          "size": 22521,
+          "sha256": "480d537d3bd75a6929fec3c0edc2d86dbf49a6a1b308cdb77cbfe052fa32443f"
+        }
+      },
+      "selection": "mask-size-only"
+    },
+    "M3-U-11-mask-selected": {
+      "specimen": "M3",
+      "files": {
+        "M3A_U-GR0505_10_11_height-mappings.csv": {
+          "member": "test_files/M3/height-data/M3A_U-GR0505_10_11_height-mappings.csv",
+          "size": 23722167,
+          "sha256": "ba9890a38b5754065f330dab4824e49ace057a1aa178bcd41f6a22d94211665f"
+        },
+        "M3A_U-GR0505_10_11_rgb-image.png": {
+          "member": "test_files/M3/RGB/M3A_U-GR0505_10_11_rgb-image.png",
+          "size": 3444328,
+          "sha256": "abebad4254b03b6e09c9bf7e975540b99a393a8e6c58e0a3e869d5ed21e7b014"
+        },
+        "M3A_U-GR0505_10_11_Mask.png": {
+          "member": "test_masks/M3/M3A_U-GR0505_10_11_Mask.png",
+          "size": 16337,
+          "sha256": "5c3976b1c06e53a282b0a1d8a157a70de4af6904a10276986a7b8cea1ee8a848"
+        }
+      },
+      "selection": "mask-size-only"
+    }
+  }
+}

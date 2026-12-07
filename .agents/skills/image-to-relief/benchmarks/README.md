@@ -316,3 +316,11 @@ PYTHONPATH="$PWD/$d/deps:$PWD/$d/more:$PWD/scripts/martine" "$ipy" \
 "$gpy" scripts/benchmark_concrete_pores.py score .runtime/concrete-raw .runtime/concrete-pred .runtime/concrete-report.json
 "$gpy" -m unittest discover -s tests -p test_concrete_pores.py
 ```
+
+### 真凹孔基准扩展：分开视野与试件
+
+v2 保留 v1 两个视野，另收录 M3 的六个显微视野。O/U 各先固定索引 1 与 20；这四张没有通过宽度和深差两个条件的孔对，再从同一试件两边各选一个视野，按**作者掩膜**里相近宽度的候选孔对数排序（其次候选孔数，最后文件名），不看 RGB、深度排序或模型分数。正式比较仍在同一视野内进行；不要跨视野配对，也不要把 M3 的六个视野当作六件实物。报告区分模型和亮度同时排对、各自单独排对，以及两者都错，并保留没有合格孔对的视野。原毫米门槛与默认模型不变。
+
+沿用上方命令，对 `extract`、`predict`、`score` 都加
+`--manifest benchmarks/concrete-pores-fixtures-v2.json`，并使用新输出目录。
+[第三件试件的结果](concrete-pores-marigold-v2.json) 单列于 `by_specimen.M3`。

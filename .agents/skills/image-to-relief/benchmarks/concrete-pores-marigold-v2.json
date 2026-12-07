@@ -1,0 +1,704 @@
+{
+  "scope": "Three held-out specimens and eight captures. Same-field pairs only, reported by capture and grouped by specimen. Aggregates are not paint-only.",
+  "source": "10.5281/zenodo.18457948",
+  "prediction": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 720,
+    "steps": 4,
+    "ensemble": 1,
+    "axis_check_resolution": 448,
+    "axis_check": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "normal_sha256": {
+      "M1.npy": "ef944c32cbf25cd98d16ab389be51609d06a5c944c839166b5b562570ed015b1",
+      "M2.npy": "6d121f996fe587f68aa10b50f515a3c2b6146d1ad1baced51be8a7607a335fe6",
+      "M3-O-1.npy": "ac8bb1ea51ce8b44d2719e36e861a5e78d40657b4a1840d7d3b1f3188f359e1f",
+      "M3-O-20.npy": "2a785e790eeff3ac9220f0d80c37c8ba87fa49ce840dcbee4246a97fc8647600",
+      "M3-U-1.npy": "509fe5d7beaa7a828d13b1d2cb13d7e1f0bdb610c5b32a3583efecc5c3060faa",
+      "M3-U-20.npy": "3ba35ea6c3ae776ae438a06a71d032b0324000a16ef65411bdbc06b67587d527",
+      "M3-O-2-mask-selected.npy": "65419e070469e1e0aecafba23584f4434da66dcea48b19fafc35519480e55889",
+      "M3-U-11-mask-selected.npy": "d16d745462f93036579076b6e41f9fc43818b3842d700e59fa266e0d746c4890"
+    },
+    "input_sha256": {
+      "M1": "1c542ec39bf9b0811dbde74a2705b49276b9fd1a0a0e0a823ee6bfe8d8c33b3f",
+      "M2": "b2997bcb0c0ffdc5db2cafca0a96308dba7cbd9f34a8a834c6b093c606c88c6e",
+      "M3-O-1": "656fb27d2db3f882d65ea2d712dd9d8ae54aac1525fe76f2948fe355e0baab1c",
+      "M3-O-20": "c43e5df39af54e96db4e7e3aee07a391d8873af6c731cd136938c1717e0fde95",
+      "M3-U-1": "a8ced60d0214301fc90c1a04c9377bbff8472bd2296d6f1be90e82b05e4f3a74",
+      "M3-U-20": "83626d404cb4f62a2e1d37a774920c9604b72ce30c3b0b3c00e88f54438934bb",
+      "M3-O-2-mask-selected": "9fdf3b0acaf49f15ad856fc90d73f1d77a4e1b63ccafabe9d8603e875e2a4628",
+      "M3-U-11-mask-selected": "abebad4254b03b6e09c9bf7e975540b99a393a8e6c58e0a3e869d5ed21e7b014"
+    }
+  },
+  "results": {
+    "M1": {
+      "supported_pores": 16,
+      "predicted_negative": 14,
+      "signed_depth_rank": 0.17352941176470588,
+      "paired": {
+        "1.25": {
+          "pairs": 21,
+          "scores": {
+            "model": {
+              "correct": 12,
+              "reversed": 9,
+              "tied": 0
+            },
+            "width": {
+              "correct": 9,
+              "reversed": 11,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 13,
+              "reversed": 8,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 21
+            }
+          },
+          "overlap": {
+            "both": 9,
+            "model_only": 3,
+            "darkness_only": 4,
+            "neither": 5
+          }
+        },
+        "1.5": {
+          "pairs": 37,
+          "scores": {
+            "model": {
+              "correct": 21,
+              "reversed": 16,
+              "tied": 0
+            },
+            "width": {
+              "correct": 21,
+              "reversed": 15,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 23,
+              "reversed": 14,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 37
+            }
+          },
+          "overlap": {
+            "both": 15,
+            "model_only": 6,
+            "darkness_only": 8,
+            "neither": 8
+          }
+        }
+      },
+      "appearance_decoys": 4,
+      "decoys_deeper_than_median_pore": 1
+    },
+    "M2": {
+      "supported_pores": 3,
+      "predicted_negative": 3,
+      "signed_depth_rank": -0.5,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 1,
+      "decoys_deeper_than_median_pore": 0
+    },
+    "M3-O-1": {
+      "supported_pores": 0,
+      "predicted_negative": 0,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 5,
+      "decoys_deeper_than_median_pore": null
+    },
+    "M3-O-20": {
+      "supported_pores": 3,
+      "predicted_negative": 0,
+      "signed_depth_rank": -0.5,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 2,
+      "decoys_deeper_than_median_pore": 1
+    },
+    "M3-U-1": {
+      "supported_pores": 1,
+      "predicted_negative": 1,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 1,
+      "decoys_deeper_than_median_pore": 0
+    },
+    "M3-U-20": {
+      "supported_pores": 0,
+      "predicted_negative": 0,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 0,
+      "decoys_deeper_than_median_pore": null
+    },
+    "M3-O-2-mask-selected": {
+      "supported_pores": 7,
+      "predicted_negative": 1,
+      "signed_depth_rank": -0.8928571428571429,
+      "paired": {
+        "1.25": {
+          "pairs": 3,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 3,
+              "tied": 0
+            },
+            "width": {
+              "correct": 2,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 2,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 3
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 2
+          }
+        },
+        "1.5": {
+          "pairs": 5,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 5,
+              "tied": 0
+            },
+            "width": {
+              "correct": 4,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 4,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 5
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 4
+          }
+        }
+      },
+      "appearance_decoys": 12,
+      "decoys_deeper_than_median_pore": 10
+    },
+    "M3-U-11-mask-selected": {
+      "supported_pores": 3,
+      "predicted_negative": 0,
+      "signed_depth_rank": -1.0,
+      "paired": {
+        "1.25": {
+          "pairs": 1,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 1
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 1,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 1
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 2,
+      "decoys_deeper_than_median_pore": 1
+    }
+  },
+  "by_specimen": {
+    "M1": {
+      "captures": [
+        "M1"
+      ],
+      "supported_pores": 16,
+      "predicted_negative": 14,
+      "paired": {
+        "1.25": {
+          "pairs": 21,
+          "overlap": {
+            "both": 9,
+            "model_only": 3,
+            "darkness_only": 4,
+            "neither": 5
+          }
+        },
+        "1.5": {
+          "pairs": 37,
+          "overlap": {
+            "both": 15,
+            "model_only": 6,
+            "darkness_only": 8,
+            "neither": 8
+          }
+        }
+      }
+    },
+    "M2": {
+      "captures": [
+        "M2"
+      ],
+      "supported_pores": 3,
+      "predicted_negative": 3,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "M3": {
+      "captures": [
+        "M3-O-1",
+        "M3-O-20",
+        "M3-U-1",
+        "M3-U-20",
+        "M3-O-2-mask-selected",
+        "M3-U-11-mask-selected"
+      ],
+      "supported_pores": 14,
+      "predicted_negative": 2,
+      "paired": {
+        "1.25": {
+          "pairs": 4,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 2,
+            "neither": 2
+          }
+        },
+        "1.5": {
+          "pairs": 6,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 2,
+            "neither": 4
+          }
+        }
+      }
+    }
+  }
+}
