@@ -324,3 +324,15 @@ v2 保留 v1 两个视野，另收录 M3 的六个显微视野。O/U 各先固�
 沿用上方命令，对 `extract`、`predict`、`score` 都加
 `--manifest benchmarks/concrete-pores-fixtures-v2.json`，并使用新输出目录。
 [第三件试件的结果](concrete-pores-marigold-v2.json) 单列于 `by_specimen.M3`。
+
+### 混凝土实测正对照：固定积分器，替换法线来源
+
+```sh
+python scripts/benchmark_concrete_oracle.py DATA_DIR integration-oracle.json
+```
+
+沿用 v2 的试件、视野和孔筛选。实测高度只用于构建正对照法线，未输入模型。
+[结果](concrete-pores-integration-oracle-v1.json)：M3 用模型法线只能保住 2/14 个凹孔的符号；
+同一积分器用实测法线保住 14/14，相近孔径的深浅排序从 0/4 到 4/4。
+三件试件合计，模型 19/33，正对照 33/33。视野内配对不独立。
+这是积分环节保真能力的正对照，并非模型精度提升，也不是毫米深度或可打印性验证。

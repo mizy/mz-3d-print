@@ -1,0 +1,175 @@
+{
+  "scope": "Positive integration control, not image inference or absolute depth. Same-field pairs share pores and are not independent.",
+  "fixture_sha256": "07888acf38b089f6c87941c39f5bc602cde9d44c42f8c44c903cad98d027332b",
+  "baseline_sha256": "568c946c89d47957b14fd3c23f4da40bd6cc782714ef430845e3f320035ddbe4",
+  "captures": {
+    "M1": {
+      "specimen": "M1",
+      "predicted_normals": {
+        "pores": 16,
+        "negative": 14,
+        "same_width": {
+          "correct": 12,
+          "reversed": 9,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 16,
+        "negative": 16,
+        "same_width": {
+          "correct": 20,
+          "reversed": 1,
+          "tied": 0
+        }
+      }
+    },
+    "M2": {
+      "specimen": "M2",
+      "predicted_normals": {
+        "pores": 3,
+        "negative": 3,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 3,
+        "negative": 3,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-O-1": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 0,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 0,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-O-20": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 3,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 3,
+        "negative": 3,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-U-1": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 1,
+        "negative": 1,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 1,
+        "negative": 1,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-U-20": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 0,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 0,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-O-2-mask-selected": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 7,
+        "negative": 1,
+        "same_width": {
+          "correct": 0,
+          "reversed": 3,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 7,
+        "negative": 7,
+        "same_width": {
+          "correct": 3,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    },
+    "M3-U-11-mask-selected": {
+      "specimen": "M3",
+      "predicted_normals": {
+        "pores": 3,
+        "negative": 0,
+        "same_width": {
+          "correct": 0,
+          "reversed": 1,
+          "tied": 0
+        }
+      },
+      "scan_normals": {
+        "pores": 3,
+        "negative": 3,
+        "same_width": {
+          "correct": 1,
+          "reversed": 0,
+          "tied": 0
+        }
+      }
+    }
+  }
+}

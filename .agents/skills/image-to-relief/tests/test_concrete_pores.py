@@ -5,10 +5,24 @@ import unittest
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from benchmark_concrete_oracle import scan_normals
 from benchmark_concrete_pores import compare, integrate, regions, summarize_specimens
 
 
 class ConcretePoresTest(unittest.TestCase):
+    def test_scan_oracle_sign_with_invalid_edge(self):
+        y, x = np.indices((120, 220))
+        z = 100 - 15 * np.exp(-((x-110)/24)**2-((y-60)/17)**2)
+        z[:5] = np.nan
+        normal = scan_normals(z)
+        np.testing.assert_allclose(np.linalg.norm(normal, axis=-1), 1.)
+        h = integrate(normal)
+        self.assertLess(h[60, 110], h[60, 175])
+        normal[..., :2] *= -1
+        np.testing.assert_allclose(integrate(normal), -h)
+        with self.assertRaisesRegex(ValueError, "No valid"):
+            scan_normals(np.zeros((10, 10)))
+
     def test_rectangular_signed_integration(self):
         y, x = np.indices((120, 240))
         r = ((x - 121) / 24.)**2 + ((y - 58) / 16.)**2
