@@ -343,3 +343,18 @@ python scripts/benchmark_concrete_oracle.py DATA_DIR integration-oracle.json
 M3-O-2 的 12 个外观对照里，10 个比模型预测的孔深中位数更低，但只有 3 个是负高度；
 该参考中位数本身是正的。M3-O-1 没有合格真孔作相对参考，仍能测得 5 个外观对照中有 3 个是负高度。
 预测单位不是毫米，零仅用来区分凹凸，机械上有意义的误挖仍须使用单独标定的板件阈值。
+
+### 同材质异形状实拍：DiLiGenT10² GOLF/SPIKE
+
+[原始数据](https://photometricstereo.github.io/diligent102.html)选两件 POM 试件，每件两张近反向光照照片，按标定方向选图，不看预测。
+原始数据仅留本地。按 [清单](diligent102-details-fixtures-v1.json) 从归档提取指定文件，按试件目录平铺。
+用 Marigold 推理环境运行（每次只输入一张 RGB，不输入光照、掩膜或真值）：
+
+```sh
+python scripts/benchmark_diligent102_details.py DATA benchmarks/diligent102-details-fixtures-v1.json PRED --predict-checkpoint CHECKPOINT
+python scripts/benchmark_diligent102_details.py DATA benchmarks/diligent102-details-fixtures-v1.json RESULT.json --prediction-dir PRED
+```
+
+[结果](diligent102-details-marigold-v1.json) 用同一真值支撑比较局部坡度，不把球面大轮廓算成细节命中。
+GOLF 两光照的带符号幅度约为参考的 0.7% 和 16.1%；SPIKE 两张都近乎抹平，一张的平均坡向反转。
+每组只是一件试件，反向照明并非严格等仰角，不可推断任意凹凸或毫米深度。

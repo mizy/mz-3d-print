@@ -1,0 +1,68 @@
+{
+  "source": "https://photometricstereo.github.io/diligent102.html",
+  "archive": "https://www.kaggle.com/api/v1/datasets/download/zaiyanyang/diligent-102?datasetVersionNumber=1",
+  "lights": "Nearest normalized light to (+/-sqrt(1-.65**2),0,.65) per specimen, using calibration, not RGB or predictions.",
+  "shapes": {
+    "GOLF_POM": [
+      "44.png",
+      "30.png"
+    ],
+    "SPIKE_POM": [
+      "31.png",
+      "47.png"
+    ]
+  },
+  "source_sha256": {
+    "GOLF_POM/Normal_gt.mat": "38dfa90103ae4f919ae936604c2170df9edc21c6370a33b27e8086f4ef7beba0",
+    "GOLF_POM/mask.png": "7ecb5cc2cfee9db5cd1662be7004543d2f39b634a87defa450ad87b04300dfa4",
+    "GOLF_POM/filenames.txt": "6f991336d6626264d5e60df64e652e48fb2ddf55e25c4617f26fdd4f1938b1f0",
+    "GOLF_POM/light_directions.txt": "fd868a474df2825925be79a5c3a2fbcca9cd6b0c873cf560720f00b6d413462e",
+    "GOLF_POM/44.png": "f55194d843f6a4f25290cb2f9353cd2a32fa4576d0ab0ff099fb65071e2b0789",
+    "GOLF_POM/30.png": "36dfa9ffadd8e94a24fbd26877bb18a4d9676c2348013a2701c127d43c12f39f",
+    "SPIKE_POM/Normal_gt.mat": "2aa6137c9fb2b81ceeb9399958416010c5a2b27d41d8421e0f484a5044bf3f2f",
+    "SPIKE_POM/mask.png": "53dab332711001299ccb5b16e88be9e47bc735f64586adef23b1c8168c50eff7",
+    "SPIKE_POM/filenames.txt": "6f991336d6626264d5e60df64e652e48fb2ddf55e25c4617f26fdd4f1938b1f0",
+    "SPIKE_POM/light_directions.txt": "8c86344391c3ebc6f026443a8e0bec183107a944ea6ae8600cf0241f1f81d6fa",
+    "SPIKE_POM/31.png": "a061ffe720ac5f477ed810feaa9abdb3ebe0cc76d77c0aac7fb8dbdd16c6a9f6",
+    "SPIKE_POM/47.png": "7b519dce7990c4347dd42b8590cf18130990128ee7f36e741d10ec78c64238a4"
+  },
+  "prediction": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 720,
+    "steps": 4,
+    "ensemble": 1,
+    "axis": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "files": {
+      "GOLF_POM/44.png": {
+        "rgb_sha256": "f55194d843f6a4f25290cb2f9353cd2a32fa4576d0ab0ff099fb65071e2b0789",
+        "normal_sha256": "e052919d32c5d463623b8b3c7fbf26dfbce524b777ce08e4ca00eabf4f3436fb"
+      },
+      "GOLF_POM/30.png": {
+        "rgb_sha256": "36dfa9ffadd8e94a24fbd26877bb18a4d9676c2348013a2701c127d43c12f39f",
+        "normal_sha256": "11e21b0d9edca4d7531279e76012d3402cdde15e099017a92f7705735f687c49"
+      },
+      "SPIKE_POM/31.png": {
+        "rgb_sha256": "a061ffe720ac5f477ed810feaa9abdb3ebe0cc76d77c0aac7fb8dbdd16c6a9f6",
+        "normal_sha256": "10763ee7ac24d704ca8f14e63abaae6dba69e86f6c6efbcc925ad5bf127c5794"
+      },
+      "SPIKE_POM/47.png": {
+        "rgb_sha256": "7b519dce7990c4347dd42b8590cf18130990128ee7f36e741d10ec78c64238a4",
+        "normal_sha256": "eaac56ac13fd0648e5ccf7e15b2dbc0d8cb7143c1084027a76de6d85f2c07be4"
+      }
+    }
+  }
+}
