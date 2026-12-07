@@ -274,3 +274,22 @@ done
 ```
 
 [固定报告](martine-warrior-normal-directions-v1.json)：正面脸部坡向余弦 0.737 → 0.953、胡须 0.413 → 0.797（相对冻结深度先验）；其余两机位的脸部为 0.951/0.890、胡须为 0.834/0.872。法线转成高度之后是否保得住细槽、读回 STL 的实际幅值以及纯漆误挖，**都还没通过验收**。因此不更新网页默认、生产权重或 STL 后端。
+
+### 独立扫描实物：EvalFlash 闪光与常光对照
+
+[EvalFlash](https://arxiv.org/abs/2608.25360) 给出同机位实拍和独立扫描生成的法线。两件整件留出的实物为 Guanyu、Lady。每次推理只读原始的闪光或无闪光 RGB，另一张图、扫描和前景遮罩都不输入模型。整件评分保留较差光照；面部与衣饰另有预先选定区域，统计细节坡向正负是否正确，恒平对照得零。比较不以预测去拟合参考的像素偏移，局部配准不确定性仍会影响细纹分数。
+
+冻结 Marigold 的全前景平均法线误差，Guanyu 是 **24.01° → 28.35°**（无闪光 → 闪光），Lady 是 **18.52° → 19.03°**。Guanyu 面部的细坡向余弦 **0.165 → −0.231**，说明光照变化可以让局部坡向反过来。这是可复现的验收基准，不是新权重或毫米深度精度声明；真凹槽、漆线误刻与 STL 继续走单独的原门槛。
+
+原图不入库。使用[固定发布版本](https://huggingface.co/datasets/richardchencccc/EvalFlash/tree/1b63327e12f14e053dcdb7fdcd3b6926ed0b3702/real_benchmark)中的两个目录和 [SHA-256 清单](evalflash-fixtures-v1.json)核对本地文件。原始素材的再分发许可未核实，不随代码分发。以下分别用已有 Marigold 推理环境与含 NumPy、Pillow、SciPy 的几何环境：
+
+```bash
+# 先按本页 Martine 基准准备同一个固定 Marigold checkpoint 和本机依赖。
+deps=.runtime/marigold-normals-probe
+PYTHONPATH="$PWD/$deps/deps:$PWD/$deps/more" "$(cat .runtime/inference-python)" \
+  scripts/benchmark_evalflash.py predict /path/to/real_benchmark "$deps/checkpoint" /tmp/evalflash-pred
+"$(cat .runtime/geometry-python)" scripts/benchmark_evalflash.py score \
+  /path/to/real_benchmark /tmp/evalflash-pred /tmp/evalflash-score.json
+```
+
+本次基线见 [evalflash-marigold-v1.json](evalflash-marigold-v1.json)。

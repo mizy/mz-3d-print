@@ -1,0 +1,154 @@
+{
+  "scope": "Two held-out objects; one photograph per prediction; directions only.",
+  "caveat": "Internal registration uncertainty affects fine slopes; no fitted shift, metric depth, or STL claim.",
+  "source_revision": "1b63327e12f14e053dcdb7fdcd3b6926ed0b3702",
+  "prediction": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "model_revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 448,
+    "inference_steps": 4,
+    "ensemble_size": 1,
+    "axis_check": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "inputs": {
+      "Guanyu/guanyu.png": "58339463ed7af52b4974a0893df080116654b938766faa4717d4d9dccafcae6c",
+      "Guanyu/guanyu_flash.png": "ca007bde0f022bb7cfb39d5a3daf06a1ba12884412a20243c921b02936b55862",
+      "Guanyu/guanyu_mask.png": "0bb71a5dc282f3beef38bdd900f3320504ee365483445740593bd2770cc9f995",
+      "Guanyu/guanyu_gt.png": "96cfc8cd32da724a60ec6358c5b3233055f06f207673de15282b7fd456fbe680",
+      "Lady/lady.png": "f10ff1fa82d37412e39decf4467dd130bc3f2cb1306c0b49453902b22fa93579",
+      "Lady/lady_flash.png": "5a998d4ac5529bcec19287dca3d05c4ece15f95242bcb1ca21fe38abc9a522ec",
+      "Lady/lady_mask.png": "b3f8aa172a1eeeb27363bc4734ab12ceee0bcea7b88e5e611a3b1bea8a927af0",
+      "Lady/lady_gt.png": "4505dde6d9019ef14005069311f489a56738693937c2ab580007f20ab593735f"
+    },
+    "normal_sha256": {
+      "guanyu.npy": "87e9b2c43a0edf716bd56aed3b61eade6c3072ab35370565973119f7012b369e",
+      "guanyu_flash.npy": "7ca08c72173b2dda335fb81f8fe799d05ddd458d3bcfb023dfb5f785ff9db2bd",
+      "lady.npy": "1eca26798afacb23ae736893b9c97ff4901ac480029689e8de99031ab6e86bac",
+      "lady_flash.npy": "52a05112b5b89d59b73fa9de4745f7c0a6dc96533770e41a0fc624fe46fdc158"
+    }
+  },
+  "results": {
+    "Guanyu": {
+      "mask_pixels": 56663,
+      "whole_mask_mae_deg": {
+        "no_flash": 24.006635665893555,
+        "flash": 28.35358238220215
+      },
+      "worst_light_mae_deg": 28.35358238220215,
+      "between_lights_deg": 12.878242492675781,
+      "rois": {
+        "face": {
+          "xyxy": [
+            157,
+            200,
+            293,
+            281
+          ],
+          "edge_pixels": 1593,
+          "worst_signed_cosine": -0.2314946949481964,
+          "scores": {
+            "no_flash": {
+              "angle_mae_deg": 23.859111785888672,
+              "fine_signed_cosine": 0.16452564299106598,
+              "fine_slope_energy_ratio": 0.3923902213573456
+            },
+            "flash": {
+              "angle_mae_deg": 27.779388427734375,
+              "fine_signed_cosine": -0.2314946949481964,
+              "fine_slope_energy_ratio": 0.39960598945617676
+            }
+          }
+        },
+        "ornament": {
+          "xyxy": [
+            156,
+            328,
+            293,
+            412
+          ],
+          "edge_pixels": 2162,
+          "worst_signed_cosine": 0.374820351600647,
+          "scores": {
+            "no_flash": {
+              "angle_mae_deg": 25.387920379638672,
+              "fine_signed_cosine": 0.409248948097229,
+              "fine_slope_energy_ratio": 0.48299920558929443
+            },
+            "flash": {
+              "angle_mae_deg": 30.43157386779785,
+              "fine_signed_cosine": 0.374820351600647,
+              "fine_slope_energy_ratio": 0.3354312479496002
+            }
+          }
+        }
+      }
+    },
+    "Lady": {
+      "mask_pixels": 24934,
+      "whole_mask_mae_deg": {
+        "no_flash": 18.523757934570312,
+        "flash": 19.03074073791504
+      },
+      "worst_light_mae_deg": 19.03074073791504,
+      "between_lights_deg": 13.096092224121094,
+      "rois": {
+        "face_and_hair": {
+          "xyxy": [
+            169,
+            108,
+            274,
+            203
+          ],
+          "edge_pixels": 341,
+          "worst_signed_cosine": -0.006076035089790821,
+          "scores": {
+            "no_flash": {
+              "angle_mae_deg": 18.549633026123047,
+              "fine_signed_cosine": 0.08348748832941055,
+              "fine_slope_energy_ratio": 0.2574189305305481
+            },
+            "flash": {
+              "angle_mae_deg": 15.305301666259766,
+              "fine_signed_cosine": -0.006076035089790821,
+              "fine_slope_energy_ratio": 0.2852223217487335
+            }
+          }
+        },
+        "drapery": {
+          "xyxy": [
+            172,
+            198,
+            277,
+            289
+          ],
+          "edge_pixels": 1174,
+          "worst_signed_cosine": 0.23102155327796936,
+          "scores": {
+            "no_flash": {
+              "angle_mae_deg": 21.338516235351562,
+              "fine_signed_cosine": 0.23102155327796936,
+              "fine_slope_energy_ratio": 0.52480149269104
+            },
+            "flash": {
+              "angle_mae_deg": 21.36488151550293,
+              "fine_signed_cosine": 0.3635869324207306,
+              "fine_slope_energy_ratio": 0.2784474492073059
+            }
+          }
+        }
+      }
+    }
+  }
+}
