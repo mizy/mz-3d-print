@@ -1,0 +1,82 @@
+{
+  "GOLF_POM": {
+    "frames": [
+      "44.png",
+      "38.png",
+      "33.png",
+      "30.png",
+      "46.png",
+      "48.png"
+    ],
+    "ring_condition": 1.2794915304071948,
+    "full_support_pixels": 6364,
+    "reliable_support_pixels": 6364,
+    "reliable_fraction": 1.0,
+    "scores": {
+      "least_squares_full_support": {
+        "positive": 1.0,
+        "cosine": 0.9874407306684183,
+        "signed_gain": 0.15558841596928186,
+        "relative_error": 0.8505296352179492
+      },
+      "least_squares_reliable_support": {
+        "positive": 1.0,
+        "cosine": 0.9874407306684183,
+        "signed_gain": 0.15558841596928186,
+        "relative_error": 0.8505296352179492
+      },
+      "marigold_44.png_full_support": {
+        "positive": 0.7988686360779385,
+        "cosine": 0.4954580392765653,
+        "signed_gain": 0.0070500139882143965,
+        "relative_error": 0.9930022801097232
+      },
+      "marigold_30.png_full_support": {
+        "positive": 1.0,
+        "cosine": 0.9791923634999833,
+        "signed_gain": 0.16142166950346684,
+        "relative_error": 0.8405677096806107
+      }
+    }
+  },
+  "SPIKE_POM": {
+    "frames": [
+      "31.png",
+      "27.png",
+      "34.png",
+      "47.png",
+      "28.png",
+      "37.png"
+    ],
+    "ring_condition": 1.4407090271547545,
+    "full_support_pixels": 13144,
+    "reliable_support_pixels": 13144,
+    "reliable_fraction": 1.0,
+    "scores": {
+      "least_squares_full_support": {
+        "positive": 0.9184418746195983,
+        "cosine": 0.7234512292593624,
+        "signed_gain": 0.09509209557597749,
+        "relative_error": 0.9109036495482702
+      },
+      "least_squares_reliable_support": {
+        "positive": 0.9184418746195983,
+        "cosine": 0.7234512292593624,
+        "signed_gain": 0.09509209557597749,
+        "relative_error": 0.9109036495482702
+      },
+      "marigold_31.png_full_support": {
+        "positive": 0.563603164942179,
+        "cosine": 0.11300398173229405,
+        "signed_gain": 2.9613171953276216e-05,
+        "relative_error": 0.9999721682316661
+      },
+      "marigold_47.png_full_support": {
+        "positive": 0.44712416311625075,
+        "cosine": -0.10169774495065159,
+        "signed_gain": -0.00012674117479461656,
+        "relative_error": 1.0001276015093037
+      }
+    }
+  }
+}
