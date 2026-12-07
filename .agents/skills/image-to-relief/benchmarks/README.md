@@ -239,3 +239,22 @@ done
 ```
 
 固定裁块上，实拍光差与来源高度图的横向坡度相关约 +0.844；单图 Native 的横向预测坡度与参考分别约 −0.221 和 +0.010，两个光向的预测横向坡度互相关为 −0.259。说明基线在此实拍对照下对光向敏感；不作绝对精度或通用泛化结论。仅入库工具及数值，不换权重。
+
+### Martine 人物实拍与独立扫描
+
+[Martine 数据集 v4（CC BY 4.0）](https://doi.org/10.7910/DVN/2BEPEH) 的 warrior_head 整件只用于外部留出。用实际 MVS d8 003 照片，不是扫描重打光。按[相机约定](https://github.com/martine-benchmark/martine-dataset/blob/main/docs/DATA_FORMAT.md#camera-conventions)将三角网格投回同一台相机，做透视正确的深度插值。独立扫描投影与官方遮罩的 IoU 为 99.94%；另外目视核对头盔边缘、鼻梁和胡须轮廓。用固定方框及三块 ROI，只评有效像素。遮罩和深度不进入推理。将独立深度图的第 1–99 百分位整体映到 1.2 mm 起伏（无逐区域、逐模型拟合），因此误差指目标打印浮雕，不是雕像原尺寸误差。
+
+用官方数据文件 ID 14387441 的完整 d8 MVS TAR（MD5 `7d56a4ff0ac8a019a8d6958e62c082ee`），以及 ID 14479849 的 `gt.ply` 成员（HTTP 字节范围 513826816–862090698，校验 Content-Range 与报告中的 SHA-256）。数据不放进仓库。将 003.exr、003.png 遮罩和 sfm.json 分别存为 `003.exr`、`mask-003.png` 和 `mvs-d8-camera.json`。在 skill 目录复跑：
+
+```bash
+f="$PWD/.runtime/martine-probe"  # 只用独立的本地基准数据目录
+g="$(cat .runtime/geometry-python)"
+i="$(cat .runtime/inference-python)"
+ffmpeg -loglevel error -y -gamma 2.2 -i "$f/003.exr" -frames:v 1 "$f/rgb-003.png"
+clang++ -O3 -std=c++17 scripts/martine/raster.cpp -o "$f/raster-repro"
+OPENBLAS_NUM_THREADS=2 VECLIB_MAXIMUM_THREADS=2 "$g" scripts/martine/project.py "$f" "$f/raster-repro"
+# 先检查 landmarks-003.png，确认照片和网格的面部特征对齐。
+RELIEF_IMAGE_PYTHON="$g" PYTHONPATH=scripts "$i" scripts/martine/score.py "$f" "$f/report-new.json"
+```
+
+旧网页模型在脸部和胡须强变化区域的坡向余弦为 −0.065 / −0.133；不重训的深度先验为 +0.737 / +0.413。这说明先验至少在本张实拍上找对了一部分凹凸方向，但坡度幅值依然弱，边坡误差大多与平面差不多。一张人物图也不能替代双光真槽与纯漆门槛。不升级网页权重。报告见 [martine-warrior-photo-v1.json](martine-warrior-photo-v1.json)。

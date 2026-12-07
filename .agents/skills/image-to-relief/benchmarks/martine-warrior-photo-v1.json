@@ -1,0 +1,118 @@
+{
+  "source": "https://doi.org/10.7910/DVN/2BEPEH",
+  "dataset_version": 4,
+  "license": "CC BY 4.0",
+  "group": "Martine warrior_head (whole-object held out; never used to tune)",
+  "frame": "MVS d8 photo 003; independent scan z-buffer",
+  "scope": "Photo under one light. Independently measured camera-axis depth globally mapped to a 1.2 mm percentile relief span, not an absolute original-size depth prediction.",
+  "source_sha256": {
+    "gt.ply": "4c24ec550a4c271d5ce68e69e6634eaa4f5d496eed7f4b9a33950fd3ad549058",
+    "003.exr": "3e2ffe20bd4fe843be8d2ba4e5506c29017b6333607350a2ba559fe10f72314b",
+    "mask-003.png": "ec7bf6314fed9c7e8cd0f6b45c2792a6e7433678964c7b8fa665cba259f14e3b",
+    "rgb-003.png": "f0f403123cc6ed79451e908120f887f9f631b69a000c40c49c1f69db702c1d98",
+    "mvs-d8-camera.json": "d8b1609d680b0fb026d8239ad367772007a21dd9c11cf078654a77d0742dcc3e"
+  },
+  "projection_sha256": "cb43b44ec0dcd538bedd462ebde6c47b4d66b0a05916ee56869f348a64d0bd83",
+  "registration": {
+    "silhouette_iou": 0.9993783027665527,
+    "valid_pixels": 80375
+  },
+  "crop_xyxy": [
+    332,
+    72,
+    844,
+    584
+  ],
+  "rois_full_frame_xyxy": {
+    "face_core": [
+      546,
+      314,
+      632,
+      400
+    ],
+    "beard": [
+      575,
+      422,
+      636,
+      477
+    ],
+    "helmet": [
+      480,
+      192,
+      558,
+      273
+    ]
+  },
+  "scan_p01_p99_span_original_mm": 124.43903930664067,
+  "model_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e",
+    "depth_model": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+    "prior_calibration": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6"
+  },
+  "results": {
+    "face_core": {
+      "pixels": 7396,
+      "truth_contrast_p90_p10_mm": 0.25903738065300674,
+      "models": {
+        "web_native": {
+          "centered_mae_mm": 0.07491684526862362,
+          "edge_gradient_mae_mm_per_px": 0.00891525839496666,
+          "top20pct_edge_direction_cosine": -0.06504331454022445
+        },
+        "frozen_depth_prior": {
+          "centered_mae_mm": 0.07057457876109935,
+          "edge_gradient_mae_mm_per_px": 0.008743033991415213,
+          "top20pct_edge_direction_cosine": 0.7370838329067
+        },
+        "flat": {
+          "centered_mae_mm": 0.07416894313173929,
+          "edge_gradient_mae_mm_per_px": 0.008797129756337256,
+          "top20pct_edge_direction_cosine": null
+        }
+      }
+    },
+    "beard": {
+      "pixels": 3355,
+      "truth_contrast_p90_p10_mm": 0.05379398863028484,
+      "models": {
+        "web_native": {
+          "centered_mae_mm": 0.022053530692611057,
+          "edge_gradient_mae_mm_per_px": 0.009693322479341163,
+          "top20pct_edge_direction_cosine": -0.13252986402667774
+        },
+        "frozen_depth_prior": {
+          "centered_mae_mm": 0.02043241141719665,
+          "edge_gradient_mae_mm_per_px": 0.009546831606425995,
+          "top20pct_edge_direction_cosine": 0.4134603015029373
+        },
+        "flat": {
+          "centered_mae_mm": 0.020956568436471475,
+          "edge_gradient_mae_mm_per_px": 0.009620239180491517,
+          "top20pct_edge_direction_cosine": null
+        }
+      }
+    },
+    "helmet": {
+      "pixels": 6318,
+      "truth_contrast_p90_p10_mm": 0.03631984752354611,
+      "models": {
+        "web_native": {
+          "centered_mae_mm": 0.014352939905581624,
+          "edge_gradient_mae_mm_per_px": 0.0016816246011585642,
+          "top20pct_edge_direction_cosine": 0.40130836664249686
+        },
+        "frozen_depth_prior": {
+          "centered_mae_mm": 0.010917804919580032,
+          "edge_gradient_mae_mm_per_px": 0.0016867977671150248,
+          "top20pct_edge_direction_cosine": 0.6684402242744448
+        },
+        "flat": {
+          "centered_mae_mm": 0.011073787370391193,
+          "edge_gradient_mae_mm_per_px": 0.00178902536463311,
+          "top20pct_edge_direction_cosine": null
+        }
+      }
+    }
+  }
+}
