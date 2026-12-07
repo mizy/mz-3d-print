@@ -1,0 +1,104 @@
+{
+  "scope": "Known-depth representation test, not image inference or a held-out model score.",
+  "height_sha256": "6c2866f7d15b0acf36eeaf5c509b9fee719ee9c5bdc5cd6c4767007f2e38c6c7",
+  "roi_sha256": "f16eca4ab6fa457ff19750d79e34cfaedf03dbfcb4a8194157f7fe41930dc8ae",
+  "truth": {
+    "centered_mae_mm": 0.0,
+    "centered_rmse_mm": 0.0,
+    "interior_hair": 0.5445677280426026,
+    "cheek_surface": 0.1383517622947693,
+    "face_profile_band": 0.23413582444190978,
+    "field_control": 0.02889403998851775
+  },
+  "valid_fraction": 0.8936875,
+  "control": {
+    "72_external": {
+      "cap": [
+        70,
+        72
+      ],
+      "lattice": [
+        70,
+        72
+      ],
+      "area": {
+        "centered_mae_mm": 0.00895675987264939,
+        "centered_rmse_mm": 0.017178384380463707,
+        "interior_hair": 0.5294443678159079,
+        "cheek_surface": 0.1377947128763981,
+        "face_profile_band": 0.230861797769661,
+        "field_control": 0.03056811035335069
+      }
+    },
+    "72_internal": {
+      "cap": [
+        70,
+        72
+      ],
+      "lattice": [
+        18,
+        18
+      ],
+      "area": {
+        "centered_mae_mm": 0.031151229253975243,
+        "centered_rmse_mm": 0.047019030504636565,
+        "interior_hair": 0.5207791796879988,
+        "cheek_surface": 0.13783409308618005,
+        "face_profile_band": 0.2031561120780891,
+        "field_control": 0.0713804553827655
+      },
+      "least_squares_valid_only": {
+        "centered_mae_mm": 0.022820650491971583,
+        "centered_rmse_mm": 0.0348898115895823,
+        "interior_hair": 0.5278444184953356,
+        "cheek_surface": 0.14033393820159218,
+        "face_profile_band": 0.23339973830755711,
+        "field_control": 0.08630423358715927
+      }
+    },
+    "144_external": {
+      "cap": [
+        141,
+        144
+      ],
+      "lattice": [
+        141,
+        144
+      ],
+      "area": {
+        "centered_mae_mm": 0.004396073373076533,
+        "centered_rmse_mm": 0.009774718666859774,
+        "interior_hair": 0.5350044142061431,
+        "cheek_surface": 0.13843770638170344,
+        "face_profile_band": 0.23171980370399026,
+        "field_control": 0.02785237714505448
+      }
+    },
+    "144_internal": {
+      "cap": [
+        141,
+        144
+      ],
+      "lattice": [
+        36,
+        36
+      ],
+      "area": {
+        "centered_mae_mm": 0.01810900438396641,
+        "centered_rmse_mm": 0.029865738822686488,
+        "interior_hair": 0.5083737332418039,
+        "cheek_surface": 0.13780116400533737,
+        "face_profile_band": 0.21884485147953592,
+        "field_control": 0.03640183237067435
+      },
+      "least_squares_valid_only": {
+        "centered_mae_mm": 0.011989542730491713,
+        "centered_rmse_mm": 0.019599107288328078,
+        "interior_hair": 0.5193610783978773,
+        "cheek_surface": 0.13825481672240247,
+        "face_profile_band": 0.23093243721439521,
+        "field_control": 0.03175137495270203
+      }
+    }
+  }
+}
