@@ -8,6 +8,9 @@ import numpy as np
 from PIL import Image
 
 
+SHIFT_OFFSETS_XY = ((0, 0), (-2, 0), (-1, 0), (1, 0), (2, 0),
+                    (0, -2), (0, -1), (0, 1), (0, 2))
+
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = json.loads((ROOT / "benchmarks/evalflash-fixtures-v1.json").read_text())
 
@@ -42,6 +45,19 @@ def fine_slopes(normal, mask):
 
 def signed_direction(pred, truth, front):
     return np.where(front, (unit(pred) * unit(truth)).sum(axis=-1), 0)
+
+
+def relative_slope_errors(detail, reference, edge):
+    """Retain magnitude and sign; perturb registration only as a diagnostic."""
+    y, x = np.where(edge)
+    target = reference[y, x]
+    magnitude = np.linalg.norm(target)
+    h, w = edge.shape
+    if (not np.isfinite(magnitude) or magnitude <= 1e-9
+            or np.any((x < 2) | (x >= w - 2) | (y < 2) | (y >= h - 2))):
+        raise ValueError("Slope diagnostic needs nonzero interior reference samples")
+    return [float(np.linalg.norm(detail[y + dy, x + dx] - target) / magnitude)
+            for dx, dy in SHIFT_OFFSETS_XY]
 
 
 def run_predict(data, checkpoint, output):
@@ -136,11 +152,17 @@ def score_case(target, mask, pred, regions):
             detail = fine_slopes(raw, mask)
             # True identical/opposed vectors score +1/-1; a flat field scores zero.
             cosine = signed_direction(detail, gt, raw[..., 2] > .3)
-            scores[light] = dict(angle_mae_deg=float(angle(raw, target)[inside].mean()),
+            shift_errors = relative_slope_errors(detail, gt, edge)
+            scores[light] = dict(relative_fine_slope_error=shift_errors[0],
+                                 registration_sensitivity=list((min(shift_errors), max(shift_errors))),
+                                 error_by_offset=shift_errors,
+                                 angle_mae_deg=float(angle(raw, target)[inside].mean()),
                                  fine_signed_cosine=float(cosine[edge].mean()),
                                  fine_slope_energy_ratio=float(np.linalg.norm(detail[edge]) /
                                                                np.linalg.norm(gt[edge])))
         row["rois"][label] = dict(xyxy=[x, y, x2, y2], edge_pixels=int(edge.sum()),
+                                  worst_fine_slope_error=max(s["relative_fine_slope_error"]
+                                                             for s in scores.values()),
                                   worst_signed_cosine=min(s["fine_signed_cosine"]
                                                           for s in scores.values()), scores=scores)
     return row
@@ -157,7 +179,9 @@ def run_score(data, predictions, output):
         rows[obj] = score_case(target, mask, pred, regions)
     payload = dict(scope="Two held-out objects; one photograph per prediction; directions only.",
                    caveat="Internal registration uncertainty affects fine slopes; no fitted shift, metric depth, or STL claim.",
-                   source_revision=SPEC["source_revision"], prediction=receipt, results=rows)
+                   source_revision=SPEC["source_revision"], prediction=receipt, results=rows,
+                   registration_diagnostic_offsets_xy=SHIFT_OFFSETS_XY,
+                   relative_fine_slope_error_controls={"exact": 0, "flat": 1, "inverted": 2})
     with output.open("x") as stream:
         stream.write(json.dumps(payload, indent=2, allow_nan=False) + "\n")
 
