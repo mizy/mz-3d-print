@@ -186,7 +186,7 @@ def regions(labels, height, luma, predicted, cls):
     return rows
 
 
-def compare(pores, aggregates, paired_overlap=False):
+def compare(pores, aggregates, paired_overlap=False, signed_decoys=False):
     from scipy.stats import spearmanr
 
     supported = [r for r in pores if r["ref_counts"] < -3 * r["ring_rms_counts"]]
@@ -225,10 +225,20 @@ def compare(pores, aggregates, paired_overlap=False):
     pred = np.array([r["pred_px"] for r in supported])
     rank = (float(spearmanr(measured, pred).statistic)
             if len(pred) > 2 and np.ptp(measured) > 0 and np.ptp(pred) > 0 else None)
-    return dict(supported_pores=len(pred), predicted_negative=int((pred < 0).sum()),
+    result = dict(supported_pores=len(pred), predicted_negative=int((pred < 0).sum()),
                 signed_depth_rank=rank, paired=comp, appearance_decoys=len(decoys),
                 decoys_deeper_than_median_pore=(sum(bool(r["pred_px"] < np.median(pred)) for r in decoys)
                                                 if len(pred) else None))
+    if signed_decoys:
+        # Signed depth remains defined when no pore qualifies as a reference.
+        result["appearance_signed"] = dict(
+            predicted_negative=sum(r["pred_px"] < 0 for r in decoys),
+            relative_pore_median_px=float(np.median(pred)) if len(pred) else None,
+            controls=[dict(region_px=r["xyxy"], measured_height_counts=r["ref_counts"],
+                           ring_rms_counts=r["ring_rms_counts"],
+                           predicted_height_px=r["pred_px"], luma_delta=r["luma"])
+                      for r in decoys])
+    return result
 
 
 def summarize_specimens(captures, result):
@@ -250,7 +260,7 @@ def summarize_specimens(captures, result):
     return specimens
 
 
-def score(data, predicted, output, spec=None):
+def score(data, predicted, output, spec=None, signed_decoys=False):
     spec = fixture() if spec is None else spec
     captures = capture_rows(spec)
     v2 = "captures" in spec
@@ -276,7 +286,7 @@ def score(data, predicted, output, spec=None):
         prediction = integrate(normals)
         result[group] = compare(regions(labels, height, luma, prediction, 255),
                                 regions(labels, height, luma, prediction, 128),
-                                paired_overlap=v2)
+                                paired_overlap=v2, signed_decoys=signed_decoys)
     scope = ("Exploratory relative-depth diagnostic on one capture per held-out specimen; "
              "within-specimen pairs are dependent; aggregates are not paint-only.")
     if v2:
@@ -285,6 +295,9 @@ def score(data, predicted, output, spec=None):
     payload = dict(scope=scope, source=spec["doi"], prediction=receipt, results=result)
     if v2:
         payload["by_specimen"] = summarize_specimens(captures, result)
+    if signed_decoys:
+        payload["appearance_note"] = ("Negative-height counts use zero as a sign boundary only, "
+                                      "not a millimetre cut or calibrated magnitude threshold.")
     serialized = json.dumps(payload, indent=2, allow_nan=False) + "\n"
     with output.open("x") as stream:
         stream.write(serialized)
@@ -300,10 +313,13 @@ def main():
         for arg in nargs:
             sub.add_argument(arg, type=Path)
         sub.add_argument("--manifest", type=Path)
+        if name == "score":
+            sub.add_argument("--signed-decoys", action="store_true")
         sub.set_defaults(run=action, positional=nargs)
     args = parser.parse_args()
     spec = json.loads(args.manifest.read_text()) if args.manifest else None
-    args.run(*(getattr(args, x) for x in args.positional), spec=spec)
+    extras = {"signed_decoys": True} if getattr(args, "signed_decoys", False) else {}
+    args.run(*(getattr(args, x) for x in args.positional), spec=spec, **extras)
 
 
 if __name__ == "__main__":

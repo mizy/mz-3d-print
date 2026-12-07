@@ -66,6 +66,21 @@ class ConcretePoresTest(unittest.TestCase):
         self.assertEqual(compare(pores, [])["paired"]["1.25"]["scores"]["model"]["reversed"], 3)
 
 
+    def test_signed_appearance_does_not_depend_on_pore_reference(self):
+        common = dict(xyxy=[0, 0, 10, 10], radius_px=10., ring_rms_counts=2., luma=-30.)
+        controls = [dict(common, ref_counts=0., pred_px=h) for h in (-1., .1, .5, 0.)]
+        pore = dict(common, ref_counts=-20., pred_px=1.)
+        scored = compare([pore], controls, signed_decoys=True)
+        self.assertEqual(scored["decoys_deeper_than_median_pore"], 4)
+        signed = scored["appearance_signed"]
+        self.assertEqual(signed["predicted_negative"], 1)
+        self.assertEqual(signed["relative_pore_median_px"], 1.)
+        self.assertEqual([r["predicted_height_px"] for r in signed["controls"]],
+                         [-1., .1, .5, 0.])
+        no_pores = compare([], controls, signed_decoys=True)
+        self.assertIsNone(no_pores["decoys_deeper_than_median_pore"])
+        self.assertEqual(no_pores["appearance_signed"]["predicted_negative"], 1)
+
     def test_capture_grouping_preserves_same_field_pair_counts(self):
         def pore(h, p, luma):
             return dict(ref_counts=h, pred_px=p, radius_px=10., ring_rms_counts=1., luma=luma)

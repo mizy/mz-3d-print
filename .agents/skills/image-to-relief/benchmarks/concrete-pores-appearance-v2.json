@@ -1,0 +1,1076 @@
+{
+  "scope": "Three held-out specimens and eight captures. Same-field pairs only, reported by capture and grouped by specimen. Aggregates are not paint-only.",
+  "source": "10.5281/zenodo.18457948",
+  "prediction": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 720,
+    "steps": 4,
+    "ensemble": 1,
+    "axis_check_resolution": 448,
+    "axis_check": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "normal_sha256": {
+      "M1.npy": "ef944c32cbf25cd98d16ab389be51609d06a5c944c839166b5b562570ed015b1",
+      "M2.npy": "6d121f996fe587f68aa10b50f515a3c2b6146d1ad1baced51be8a7607a335fe6",
+      "M3-O-1.npy": "ac8bb1ea51ce8b44d2719e36e861a5e78d40657b4a1840d7d3b1f3188f359e1f",
+      "M3-O-20.npy": "2a785e790eeff3ac9220f0d80c37c8ba87fa49ce840dcbee4246a97fc8647600",
+      "M3-U-1.npy": "509fe5d7beaa7a828d13b1d2cb13d7e1f0bdb610c5b32a3583efecc5c3060faa",
+      "M3-U-20.npy": "3ba35ea6c3ae776ae438a06a71d032b0324000a16ef65411bdbc06b67587d527",
+      "M3-O-2-mask-selected.npy": "65419e070469e1e0aecafba23584f4434da66dcea48b19fafc35519480e55889",
+      "M3-U-11-mask-selected.npy": "d16d745462f93036579076b6e41f9fc43818b3842d700e59fa266e0d746c4890"
+    },
+    "input_sha256": {
+      "M1": "1c542ec39bf9b0811dbde74a2705b49276b9fd1a0a0e0a823ee6bfe8d8c33b3f",
+      "M2": "b2997bcb0c0ffdc5db2cafca0a96308dba7cbd9f34a8a834c6b093c606c88c6e",
+      "M3-O-1": "656fb27d2db3f882d65ea2d712dd9d8ae54aac1525fe76f2948fe355e0baab1c",
+      "M3-O-20": "c43e5df39af54e96db4e7e3aee07a391d8873af6c731cd136938c1717e0fde95",
+      "M3-U-1": "a8ced60d0214301fc90c1a04c9377bbff8472bd2296d6f1be90e82b05e4f3a74",
+      "M3-U-20": "83626d404cb4f62a2e1d37a774920c9604b72ce30c3b0b3c00e88f54438934bb",
+      "M3-O-2-mask-selected": "9fdf3b0acaf49f15ad856fc90d73f1d77a4e1b63ccafabe9d8603e875e2a4628",
+      "M3-U-11-mask-selected": "abebad4254b03b6e09c9bf7e975540b99a393a8e6c58e0a3e869d5ed21e7b014"
+    }
+  },
+  "results": {
+    "M1": {
+      "supported_pores": 16,
+      "predicted_negative": 14,
+      "signed_depth_rank": 0.17352941176470588,
+      "paired": {
+        "1.25": {
+          "pairs": 21,
+          "scores": {
+            "model": {
+              "correct": 12,
+              "reversed": 9,
+              "tied": 0
+            },
+            "width": {
+              "correct": 9,
+              "reversed": 11,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 13,
+              "reversed": 8,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 21
+            }
+          },
+          "overlap": {
+            "both": 9,
+            "model_only": 3,
+            "darkness_only": 4,
+            "neither": 5
+          }
+        },
+        "1.5": {
+          "pairs": 37,
+          "scores": {
+            "model": {
+              "correct": 21,
+              "reversed": 16,
+              "tied": 0
+            },
+            "width": {
+              "correct": 21,
+              "reversed": 15,
+              "tied": 1
+            },
+            "darkness": {
+              "correct": 23,
+              "reversed": 14,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 37
+            }
+          },
+          "overlap": {
+            "both": 15,
+            "model_only": 6,
+            "darkness_only": 8,
+            "neither": 8
+          }
+        }
+      },
+      "appearance_decoys": 4,
+      "decoys_deeper_than_median_pore": 1,
+      "appearance_signed": {
+        "predicted_negative": 3,
+        "relative_pore_median_px": -0.03570669054877773,
+        "controls": [
+          {
+            "region_px": [
+              848,
+              755,
+              1270,
+              1064
+            ],
+            "measured_height_counts": 13424.813641999615,
+            "ring_rms_counts": 24092.579781109805,
+            "predicted_height_px": -0.29889258604508484,
+            "luma_delta": 16.71920000000003
+          },
+          {
+            "region_px": [
+              1330,
+              829,
+              1460,
+              967
+            ],
+            "measured_height_counts": 12437.150724687846,
+            "ring_rms_counts": 27176.655990485582,
+            "predicted_height_px": -0.006401798641704204,
+            "luma_delta": -10.244100000000003
+          },
+          {
+            "region_px": [
+              1180,
+              1045,
+              1337,
+              1171
+            ],
+            "measured_height_counts": 7874.938931860728,
+            "ring_rms_counts": 25141.259138039357,
+            "predicted_height_px": -0.03142645087839746,
+            "luma_delta": -27.0086
+          },
+          {
+            "region_px": [
+              774,
+              1052,
+              1054,
+              1270
+            ],
+            "measured_height_counts": 22012.291416884633,
+            "ring_rms_counts": 33468.94488782427,
+            "predicted_height_px": 0.05848365943059264,
+            "luma_delta": -14.41680000000001
+          }
+        ]
+      }
+    },
+    "M2": {
+      "supported_pores": 3,
+      "predicted_negative": 3,
+      "signed_depth_rank": -0.5,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 1,
+      "decoys_deeper_than_median_pore": 0,
+      "appearance_signed": {
+        "predicted_negative": 1,
+        "relative_pore_median_px": -0.3377513674876649,
+        "controls": [
+          {
+            "region_px": [
+              1330,
+              99,
+              1499,
+              239
+            ],
+            "measured_height_counts": 13906.595093676704,
+            "ring_rms_counts": 25113.290021431658,
+            "predicted_height_px": -0.0366310355821895,
+            "luma_delta": -26.959100000000007
+          }
+        ]
+      }
+    },
+    "M3-O-1": {
+      "supported_pores": 0,
+      "predicted_negative": 0,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 5,
+      "decoys_deeper_than_median_pore": null,
+      "appearance_signed": {
+        "predicted_negative": 3,
+        "relative_pore_median_px": null,
+        "controls": [
+          {
+            "region_px": [
+              1613,
+              34,
+              1823,
+              238
+            ],
+            "measured_height_counts": 6489.3194354404695,
+            "ring_rms_counts": 23645.003860091503,
+            "predicted_height_px": 0.7519254880615702,
+            "luma_delta": 10.063599999999994
+          },
+          {
+            "region_px": [
+              1298,
+              58,
+              1452,
+              225
+            ],
+            "measured_height_counts": 5946.859915616456,
+            "ring_rms_counts": 20769.563213120462,
+            "predicted_height_px": 0.829280045334359,
+            "luma_delta": -21.254800000000017
+          },
+          {
+            "region_px": [
+              1435,
+              122,
+              1555,
+              263
+            ],
+            "measured_height_counts": 5925.576808170299,
+            "ring_rms_counts": 23411.8851916562,
+            "predicted_height_px": -0.10424783106242166,
+            "luma_delta": -31.0762
+          },
+          {
+            "region_px": [
+              1277,
+              241,
+              1415,
+              431
+            ],
+            "measured_height_counts": -2044.5527766678715,
+            "ring_rms_counts": 22483.485521278635,
+            "predicted_height_px": -0.21223126189493513,
+            "luma_delta": -38.21440000000001
+          },
+          {
+            "region_px": [
+              477,
+              425,
+              702,
+              626
+            ],
+            "measured_height_counts": -13694.084652158199,
+            "ring_rms_counts": 29487.117826929363,
+            "predicted_height_px": -0.66658699700526,
+            "luma_delta": -19.81219999999999
+          }
+        ]
+      }
+    },
+    "M3-O-20": {
+      "supported_pores": 3,
+      "predicted_negative": 0,
+      "signed_depth_rank": -0.5,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 2,
+      "decoys_deeper_than_median_pore": 1,
+      "appearance_signed": {
+        "predicted_negative": 0,
+        "relative_pore_median_px": 7.666710116643225,
+        "controls": [
+          {
+            "region_px": [
+              1809,
+              320,
+              1972,
+              454
+            ],
+            "measured_height_counts": 5131.717098925728,
+            "ring_rms_counts": 18815.051265086087,
+            "predicted_height_px": 1.6019501219670738,
+            "luma_delta": -37.361000000000004
+          },
+          {
+            "region_px": [
+              427,
+              365,
+              693,
+              709
+            ],
+            "measured_height_counts": 37434.85932157049,
+            "ring_rms_counts": 40430.32900655008,
+            "predicted_height_px": 21.237080933702227,
+            "luma_delta": -24.130799999999994
+          }
+        ]
+      }
+    },
+    "M3-U-1": {
+      "supported_pores": 1,
+      "predicted_negative": 1,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 1,
+      "decoys_deeper_than_median_pore": 0,
+      "appearance_signed": {
+        "predicted_negative": 0,
+        "relative_pore_median_px": -0.03265400130526808,
+        "controls": [
+          {
+            "region_px": [
+              1298,
+              369,
+              1554,
+              604
+            ],
+            "measured_height_counts": 15885.446947171527,
+            "ring_rms_counts": 22749.091528648736,
+            "predicted_height_px": 0.008997298774275908,
+            "luma_delta": 15.16040000000001
+          }
+        ]
+      }
+    },
+    "M3-U-20": {
+      "supported_pores": 0,
+      "predicted_negative": 0,
+      "signed_depth_rank": null,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 0
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 0,
+      "decoys_deeper_than_median_pore": null,
+      "appearance_signed": {
+        "predicted_negative": 0,
+        "relative_pore_median_px": null,
+        "controls": []
+      }
+    },
+    "M3-O-2-mask-selected": {
+      "supported_pores": 7,
+      "predicted_negative": 1,
+      "signed_depth_rank": -0.8928571428571429,
+      "paired": {
+        "1.25": {
+          "pairs": 3,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 3,
+              "tied": 0
+            },
+            "width": {
+              "correct": 2,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 2,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 3
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 2
+          }
+        },
+        "1.5": {
+          "pairs": 5,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 5,
+              "tied": 0
+            },
+            "width": {
+              "correct": 4,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 4,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 5
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 4
+          }
+        }
+      },
+      "appearance_decoys": 12,
+      "decoys_deeper_than_median_pore": 10,
+      "appearance_signed": {
+        "predicted_negative": 3,
+        "relative_pore_median_px": 1.3057243359173114,
+        "controls": [
+          {
+            "region_px": [
+              198,
+              42,
+              389,
+              259
+            ],
+            "measured_height_counts": 7660.644605908776,
+            "ring_rms_counts": 23797.155340459798,
+            "predicted_height_px": 0.16422068688754443,
+            "luma_delta": 39.14320000000001
+          },
+          {
+            "region_px": [
+              392,
+              174,
+              589,
+              310
+            ],
+            "measured_height_counts": -21643.20091446978,
+            "ring_rms_counts": 25918.004766334026,
+            "predicted_height_px": 0.06510430927563893,
+            "luma_delta": -27.009800000000027
+          },
+          {
+            "region_px": [
+              49,
+              254,
+              401,
+              549
+            ],
+            "measured_height_counts": 14035.87901320844,
+            "ring_rms_counts": 24380.764119543564,
+            "predicted_height_px": 4.294336092906336,
+            "luma_delta": 34.07700000000001
+          },
+          {
+            "region_px": [
+              551,
+              276,
+              880,
+              489
+            ],
+            "measured_height_counts": 25433.600451619597,
+            "ring_rms_counts": 43263.10562811698,
+            "predicted_height_px": -0.15900061192962323,
+            "luma_delta": 12.87160000000003
+          },
+          {
+            "region_px": [
+              1398,
+              656,
+              1845,
+              1102
+            ],
+            "measured_height_counts": 10218.625015277648,
+            "ring_rms_counts": 26030.496965146413,
+            "predicted_height_px": 0.9660575107861376,
+            "luma_delta": -15.586799999999982
+          },
+          {
+            "region_px": [
+              781,
+              699,
+              921,
+              848
+            ],
+            "measured_height_counts": 8858.485688077519,
+            "ring_rms_counts": 28705.180790498816,
+            "predicted_height_px": 0.17255603504262051,
+            "luma_delta": -14.34899999999999
+          },
+          {
+            "region_px": [
+              323,
+              776,
+              528,
+              1016
+            ],
+            "measured_height_counts": 14722.400893322541,
+            "ring_rms_counts": 24233.230166081714,
+            "predicted_height_px": 4.7816354466035165,
+            "luma_delta": -14.869400000000013
+          },
+          {
+            "region_px": [
+              600,
+              847,
+              849,
+              1118
+            ],
+            "measured_height_counts": 18520.24058512831,
+            "ring_rms_counts": 25591.65953954889,
+            "predicted_height_px": -0.06933510500062923,
+            "luma_delta": 17.292800000000028
+          },
+          {
+            "region_px": [
+              3,
+              1021,
+              153,
+              1150
+            ],
+            "measured_height_counts": 3567.918899645796,
+            "ring_rms_counts": 25922.873704879803,
+            "predicted_height_px": -0.10720708869510265,
+            "luma_delta": -10.642999999999986
+          },
+          {
+            "region_px": [
+              1346,
+              1108,
+              1521,
+              1318
+            ],
+            "measured_height_counts": 8519.523399704369,
+            "ring_rms_counts": 21824.33768612238,
+            "predicted_height_px": 0.6988622959028465,
+            "luma_delta": -51.85800000000002
+          },
+          {
+            "region_px": [
+              151,
+              1145,
+              292,
+              1315
+            ],
+            "measured_height_counts": 11953.710789167322,
+            "ring_rms_counts": 26859.083939582404,
+            "predicted_height_px": 0.2683666372930458,
+            "luma_delta": -26.943600000000004
+          },
+          {
+            "region_px": [
+              779,
+              1252,
+              952,
+              1387
+            ],
+            "measured_height_counts": 8331.130672958912,
+            "ring_rms_counts": 21850.634257597725,
+            "predicted_height_px": 0.9725050946474595,
+            "luma_delta": -32.2466
+          }
+        ]
+      }
+    },
+    "M3-U-11-mask-selected": {
+      "supported_pores": 3,
+      "predicted_negative": 0,
+      "signed_depth_rank": -1.0,
+      "paired": {
+        "1.25": {
+          "pairs": 1,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 1
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 1,
+          "scores": {
+            "model": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "width": {
+              "correct": 0,
+              "reversed": 1,
+              "tied": 0
+            },
+            "darkness": {
+              "correct": 1,
+              "reversed": 0,
+              "tied": 0
+            },
+            "fixed": {
+              "correct": 0,
+              "reversed": 0,
+              "tied": 1
+            }
+          },
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 1,
+            "neither": 0
+          }
+        }
+      },
+      "appearance_decoys": 2,
+      "decoys_deeper_than_median_pore": 1,
+      "appearance_signed": {
+        "predicted_negative": 0,
+        "relative_pore_median_px": 0.20034080400902887,
+        "controls": [
+          {
+            "region_px": [
+              903,
+              467,
+              1034,
+              605
+            ],
+            "measured_height_counts": 5422.461706904694,
+            "ring_rms_counts": 25065.76484704126,
+            "predicted_height_px": 0.3686304817294519,
+            "luma_delta": -37.21440000000001
+          },
+          {
+            "region_px": [
+              391,
+              939,
+              553,
+              1142
+            ],
+            "measured_height_counts": 9713.474367639632,
+            "ring_rms_counts": 33147.236661423514,
+            "predicted_height_px": 0.11456168019454704,
+            "luma_delta": -30.205200000000005
+          }
+        ]
+      }
+    }
+  },
+  "by_specimen": {
+    "M1": {
+      "captures": [
+        "M1"
+      ],
+      "supported_pores": 16,
+      "predicted_negative": 14,
+      "paired": {
+        "1.25": {
+          "pairs": 21,
+          "overlap": {
+            "both": 9,
+            "model_only": 3,
+            "darkness_only": 4,
+            "neither": 5
+          }
+        },
+        "1.5": {
+          "pairs": 37,
+          "overlap": {
+            "both": 15,
+            "model_only": 6,
+            "darkness_only": 8,
+            "neither": 8
+          }
+        }
+      }
+    },
+    "M2": {
+      "captures": [
+        "M2"
+      ],
+      "supported_pores": 3,
+      "predicted_negative": 3,
+      "paired": {
+        "1.25": {
+          "pairs": 0,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        },
+        "1.5": {
+          "pairs": 0,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 0,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "M3": {
+      "captures": [
+        "M3-O-1",
+        "M3-O-20",
+        "M3-U-1",
+        "M3-U-20",
+        "M3-O-2-mask-selected",
+        "M3-U-11-mask-selected"
+      ],
+      "supported_pores": 14,
+      "predicted_negative": 2,
+      "paired": {
+        "1.25": {
+          "pairs": 4,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 2,
+            "neither": 2
+          }
+        },
+        "1.5": {
+          "pairs": 6,
+          "overlap": {
+            "both": 0,
+            "model_only": 0,
+            "darkness_only": 2,
+            "neither": 4
+          }
+        }
+      }
+    }
+  },
+  "appearance_note": "Negative-height counts use zero as a sign boundary only, not a millimetre cut or calibrated magnitude threshold."
+}
