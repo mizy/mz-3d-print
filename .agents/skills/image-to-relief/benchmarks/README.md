@@ -219,3 +219,23 @@ python scripts/prepare_nummi_26078.py /path/to/s008.zip /tmp/coin-26078.stl
 把校准裸槽从约 −0.173 mm 填回到 −0.098 mm；NASA 坑的检出从
 46/58 变为 22/58。结果表明不能只换粗形而沿用旧的细节网络；
 该网络没有按新粗形训练，这个对照也不等于已证明重训后会如何。
+
+## 真实双光：罗塞塔石碑刻纹
+
+[Digital Epigraphy 的 BM_EA_24_part1](https://github.com/digitalepigraphy/RosettaStone/tree/941cd2d72156b41e569810aa4c9acd5f2a5531c5/BM_EA_24_part1) 提供左右打光的实拍及同组照片重建的相对高度图。数据仅用于本地非商业评测，不随仓库分发，也未用于训练。按上游查看器取 HSL 亮度，固定内部裁块；**参考高度由同组照片计算，不是独立扫描，也没有毫米标定**。不同光向各输入一张图，不把两张给模型。真槽和毫米深度继续由独立校准板和扫描把关。
+
+将三张源 PNG 放进 `DIR`，按相同基线运行：
+
+```bash
+geo="$(cat .runtime/geometry-python)"
+infer="$(cat .runtime/inference-python)"
+"$geo" scripts/benchmark_rosetta_relative.py "$DIR" --prepare
+for light in ImageLeft ImageRight; do
+  RELIEF_IMAGE_PYTHON="$geo" "$infer" scripts/intuition_native.py \
+     "$DIR/$light-crop.png" "$DIR/$light-native.npz" \
+     checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors --max-edge 512
+done
+"$geo" scripts/benchmark_rosetta_relative.py "$DIR" --score /tmp/rosetta-relative.json
+```
+
+固定裁块上，实拍光差与来源高度图的横向坡度相关约 +0.844；单图 Native 的横向预测坡度与参考分别约 −0.221 和 +0.010，两个光向的预测横向坡度互相关为 −0.259。说明基线在此实拍对照下对光向敏感；不作绝对精度或通用泛化结论。仅入库工具及数值，不换权重。

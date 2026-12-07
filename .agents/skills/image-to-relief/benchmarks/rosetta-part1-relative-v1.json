@@ -1,0 +1,38 @@
+{
+  "source": "https://github.com/digitalepigraphy/RosettaStone/tree/941cd2d72156b41e569810aa4c9acd5f2a5531c5",
+  "credit": "Amin, Barmpoutis, Berti, Bozia, Hensel and Naether; Depth map of the Rosetta Stone (2018), doi:10.17613/t1e2-0w02.",
+  "source_terms": "CC BY-NC-SA 4.0. Local evaluation only; no dataset images or trained derivatives distributed.",
+  "scope": "Real captured lighting; relative photometric reconstruction of the same object, not independent measured depth. No millimetres or promotion.",
+  "fixture_sha256": {
+    "Heightmap.png": "793ce23c0ef6ab1524e0f5809e98812a3f22cc4bb0bdf26c6aa93097f8fab43f",
+    "ImageLeft.png": "27c8e84fa3f760358090297892ed96d68c54daf370edcd483b6c44fd8d5023bb",
+    "ImageRight.png": "0cfaf0877482ca0a0d675e5351c7e67d4ba8cfa73930758a75556b40fc8f80d2"
+  },
+  "crop_xyxy": [
+    3800,
+    2550,
+    4824,
+    3574
+  ],
+  "photo_difference_crosscheck_x_slope_corr": 0.8441686516598551,
+  "per_light": {
+    "ImageLeft": {
+      "prediction_sha256": "80eb873377fdeb6a2ce59aba6ac7ea8693624ec3d1fd9b523ea6a3b547a2d373",
+      "x_slope_corr": -0.22126026937915858,
+      "y_slope_corr": -0.325515448308155,
+      "signed_accuracy_top_20pct_x_slope": 0.3392890885804867,
+      "signed_accuracy_top_20pct_y_slope": 0.26937370089651264
+    },
+    "ImageRight": {
+      "prediction_sha256": "1592bc921500110ab66f38772eb9ecbe8b98b81678746729b000605e1d34419d",
+      "x_slope_corr": 0.00989744864623211,
+      "y_slope_corr": -0.21093633092731773,
+      "signed_accuracy_top_20pct_x_slope": 0.477251254487812,
+      "signed_accuracy_top_20pct_y_slope": 0.3103151441348758
+    }
+  },
+  "between_lights": {
+    "x_slope_corr": -0.2585712688876802,
+    "y_slope_corr": 0.31456880946435123
+  }
+}
