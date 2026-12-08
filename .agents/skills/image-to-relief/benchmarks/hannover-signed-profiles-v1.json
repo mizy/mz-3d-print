@@ -1,0 +1,55 @@
+{
+  "source": "https://doi.org/10.25835/pngok8op",
+  "minimum_scan_depth_mm": 0.01,
+  "model": "Depth Anything V2 Small; single RGB input; requested 720 px",
+  "weights_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "scope": "Two separate steel specimens, local noncommercial research. Profiles within each specimen are correlated. Negation is an oracle-direction diagnostic, not an inference change or a raised-feature/paint regression test.",
+  "results": {
+    "JC-Kerbe": {
+      "scored_profiles": 105,
+      "scan_core_median_mm": -0.010849008106140562,
+      "readouts": {
+        "scan": {
+          "correct_negative_core_count": 105,
+          "mean_within_profile_auc": 0.982693921724534
+        },
+        "disparity": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "negative_disparity": {
+          "correct_negative_core_count": 105,
+          "mean_within_profile_auc": 1.0
+        },
+        "brightness": {
+          "correct_negative_core_count": 32,
+          "mean_within_profile_auc": 0.4202480342786465
+        }
+      },
+      "prediction_sha256": "c66c375e38964dd354f619238c6a136fe24182192ee912080c8c52bc91be3e21"
+    },
+    "JC-Rillen": {
+      "scored_profiles": 425,
+      "scan_core_median_mm": -0.02924643908851718,
+      "readouts": {
+        "scan": {
+          "correct_negative_core_count": 425,
+          "mean_within_profile_auc": 1.0
+        },
+        "disparity": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "negative_disparity": {
+          "correct_negative_core_count": 425,
+          "mean_within_profile_auc": 1.0
+        },
+        "brightness": {
+          "correct_negative_core_count": 264,
+          "mean_within_profile_auc": 0.6005756862745097
+        }
+      },
+      "prediction_sha256": "ddeb020bde07cdc13c4a520d96f89a8cd89c9ec18845a92d17e8f12681cba0d1"
+    }
+  }
+}

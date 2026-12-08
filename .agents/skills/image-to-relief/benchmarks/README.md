@@ -395,3 +395,21 @@ done
 ```
 
 [验证结果](hannover-notch-depth-v1.json)：按实测扫描固定刻槽中线与两侧，396 行剖面中 110 行实测凹深超过 10 µm；冻结基线把这 110 行全部判成了凸起，简单亮度对照判对 26 行。逐像素比较槽芯与肩部位置，AUC 为 0.361，亮度对照为 0.427。无人工刻槽的试件仍有真实磨纹，去掉平面后的绝对地形残差 P99 为 7.06 µm；其暗纹不能称为纯颜色负对照。行和像素不是独立作品，预测值不是毫米。这不是双光照、涂漆误挖或实物打印验收；不更换默认权重，不调低原验收门槛。
+
+#### 区分「位置找不准」与「看见了，但凹凸判反」
+
+补入另一件独立试件 `JC-Rillen` 的真实窄槽。每行只在槽外的两侧拟合直线，分别从扫描高度、模型预测和亮度中扣除倾斜；筛选只用扫描结果（槽芯低于基线至少 10 µm），不看预测。把每行槽芯和两侧比较后再平均 AUC，不把整块图像较高或较低误计为局部信号。[固定成员与窗口](hannover-signed-profile-fixtures-v1.json) · [报告](hannover-signed-profiles-v1.json)。
+
+```sh
+D=.runtime/hannover-signed-profiles-v1
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_hannover_signed_profiles.py "$D" --acquire
+for input in "$D"/*.npy; do
+  case "$input" in *-mm.npy|*-depth.npy) continue ;; esac
+  "$I" scripts/infer.py "$input" "${input%.npy}-depth.npy" .runtime/model mps 720
+done
+"$G" scripts/benchmark_hannover_signed_profiles.py "$D" "$D/report.json" --weights .runtime/model/model.safetensors
+```
+
+刻痕和窄槽分别有 105 和 425 行进入剖面筛选（算法与上一节不同，不能直接比较行数）。冻结基线两件都是 0 行方向正确；沿行去倾斜后，模型仍将槽芯排为凸起，AUC 均为 0.0；诊断性反号后均为 1.0。扫描自身 AUC 为 0.983 和 1.0。这两件试件并不证明任意浅槽都会反向，也不支持全局反号：ETH3D 人物凸刻基准的相关系数会由 +0.443 变为 −0.443。下一步需要同尺度真实凸纹和无起伏的涂色对照约束局部修正，不更新推理或 STL 默认行为。

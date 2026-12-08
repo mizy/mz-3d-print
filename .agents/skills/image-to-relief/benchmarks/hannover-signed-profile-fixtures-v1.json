@@ -1,0 +1,84 @@
+[
+  {
+    "part": 3,
+    "stem": "JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10",
+    "group": "JC-Kerbe",
+    "shape": [
+      768,
+      1024
+    ],
+    "xy": [
+      0.0014018689999999998,
+      0.0014018689999999998
+    ],
+    "members": [
+      "measurement_data_part_3/JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10_img_rgb.npy",
+      "measurement_data_part_3/JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10_img_height.npy"
+    ],
+    "hashes": [
+      "5bd8e56f432023a1d7317737b352ba8cffa27ad2f05c0a67ceee78d1393fea01",
+      "fcadb86a9ba8c21ec113b6063b188d88f1066be7a1ccd5e4704af3ccb691e93f"
+    ],
+    "rows": [
+      170,
+      565
+    ],
+    "center_x_at_y_zero": 950,
+    "center_delta_per_y": -1.15,
+    "windows": [
+      [
+        -180,
+        -125
+      ],
+      [
+        -38,
+        38
+      ],
+      [
+        125,
+        180
+      ]
+    ]
+  },
+  {
+    "part": 5,
+    "stem": "JC-Rillen__Defect-Groove_10x_0-3_2020-9-15",
+    "group": "JC-Rillen",
+    "shape": [
+      768,
+      1024
+    ],
+    "xy": [
+      0.0014018689999999998,
+      0.0014018689999999998
+    ],
+    "members": [
+      "measurement_data_part_5/JC-Rillen__Defect-Groove_10x_0-3_2020-9-15_img_rgb.npy",
+      "measurement_data_part_5/JC-Rillen__Defect-Groove_10x_0-3_2020-9-15_img_height.npy"
+    ],
+    "hashes": [
+      "53c9dc41c2a1ad3305429b51026a4686b4ab27e01e1c1e94be7e485e60bb47b6",
+      "795a8e9426791c3297be5d1da823c9e04a32ca841eb3867a0ffbf108ec88006b"
+    ],
+    "rows": [
+      175,
+      599
+    ],
+    "center_x_at_y_zero": 0,
+    "center_delta_per_y": 0,
+    "windows": [
+      [
+        323,
+        372
+      ],
+      [
+        450,
+        494
+      ],
+      [
+        602,
+        651
+      ]
+    ]
+  }
+]
