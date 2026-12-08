@@ -1,0 +1,59 @@
+{
+  "recipe": {
+    "model": "prs-eth/marigold-normals-v1-1",
+    "revision": "09cfdd258cb281fa006cf1afcd2284376d16687d",
+    "seed": 371,
+    "resolution": 720,
+    "steps": 4,
+    "ensemble": 1,
+    "axis": {
+      "opposite_hemisphere_medians": [
+        [
+          0.268310546875,
+          -0.13427734375
+        ],
+        [
+          0.13800048828125,
+          -0.17919921875
+        ]
+      ],
+      "center_normal_z": 0.984375
+    },
+    "files": {
+      "DSC04102": {
+        "original_sha256": "c33f68417eaf6f003269c93750525280e7370a4e7ec44242f7df37a1659e3c46",
+        "prediction_sha256": "2086c682622216797b9e5146a719ef56bbf3a6fa1956258d631fb9cd728c365b"
+      },
+      "DSC04147": {
+        "original_sha256": "e1ab0930d27ba0007c43cff9fc74e9d9959b82c188980bd00acb4150b1287fc2",
+        "prediction_sha256": "9475e006499fcc53181f3563b29e5470d10e3f97d38b7ace5c6d7dba6158c4fd"
+      }
+    }
+  },
+  "geometry_sha256": "62a5edf40627449e2a56418ecf15d3e3400e60678d9de0c5836c2455cf412fcb",
+  "affine_report_sha256": "c5d113c8de3baabd1aa170a5d9ea14c9086de6f2bb1b16434553508c77f1bce4",
+  "fixed_support_pixels": 101329,
+  "band_as_gaussian_sigmas_roi_px": [
+    25,
+    80
+  ],
+  "results": {
+    "DSC04102": {
+      "global_signed_cosine": 0.28014238257551666,
+      "unsigned_global_cosine": 0.28014238257551666,
+      "relative_rmse_after_oracle_global_scale_sign": 0.9599584602913359,
+      "original_normal_valid_fraction": 1.0
+    },
+    "DSC04147": {
+      "global_signed_cosine": 0.30357353322564895,
+      "unsigned_global_cosine": 0.30357353322564895,
+      "relative_rmse_after_oracle_global_scale_sign": 0.9528080131510731,
+      "original_normal_valid_fraction": 1.0
+    }
+  },
+  "two_capture_consistency": {
+    "global_signed_cosine": 0.8801741200752279,
+    "unsigned_global_cosine": 0.8801741200752279,
+    "relative_rmse_after_oracle_global_scale_sign": 0.4746509436942044
+  }
+}
