@@ -1,0 +1,44 @@
+[
+  {
+    "part": 3,
+    "stem": "JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10",
+    "group": "JC-Kerbe",
+    "shape": [
+      768,
+      1024
+    ],
+    "xy": [
+      0.0014018689999999998,
+      0.0014018689999999998
+    ],
+    "members": [
+      "measurement_data_part_3/JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10_img_rgb.npy",
+      "measurement_data_part_3/JC-Kerbe__Defect-Notch_10x_0-3_2020-9-10_img_height.npy"
+    ],
+    "hashes": [
+      "5bd8e56f432023a1d7317737b352ba8cffa27ad2f05c0a67ceee78d1393fea01",
+      "fcadb86a9ba8c21ec113b6063b188d88f1066be7a1ccd5e4704af3ccb691e93f"
+    ]
+  },
+  {
+    "part": 5,
+    "stem": "JC-Ohne-Defekt__Defect-None_10x_0-3_2021-1-15",
+    "group": "JC-Ohne-Defekt",
+    "shape": [
+      768,
+      1024
+    ],
+    "xy": [
+      0.0014018689999999998,
+      0.0014018689999999998
+    ],
+    "members": [
+      "measurement_data_part_5/JC-Ohne-Defekt__Defect-None_10x_0-3_2021-1-15_img_rgb.npy",
+      "measurement_data_part_5/JC-Ohne-Defekt__Defect-None_10x_0-3_2021-1-15_img_height.npy"
+    ],
+    "hashes": [
+      "341591eb2d9d1f338515f65af35bd39a758c7caaa5c9431ff6edbf904da1f74f",
+      "9026473627dc310ef81593d3fab3cde75c0cba867ade17074eacca5fc133774e"
+    ]
+  }
+]

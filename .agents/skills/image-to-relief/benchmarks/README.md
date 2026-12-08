@@ -377,3 +377,21 @@ I="$(cat .runtime/inference-python)"
 ```
 
 沿相机标定逆投影测四块肉眼平坦的邻近底面；逐块留出，90% 的平面残差最差为 1.19 mm。人物框内有 215,321 个有效扫描像素（34.4%）；不插补未扫描区域。去除底面后的冻结单图基线与扫描高度相关为 0.443。这一面超过 10 mm 的样本全是凸起，简单地判断「全凸」就能得 100% 方向命中，不能据此宣称识别凹凸。这个场景只补上**真实人物粗形对照**，不替代裸槽／漆线校准，也不用于评估打印 STL 的毫米精度。不更新模型或网页默认。
+
+### Hannover Micro-Topo：真实刻槽与有纹理无刻槽对照
+
+[Stefan Siemens, Micro-Topo-Dataset](https://doi.org/10.25835/pngok8op) 使用 Keyence VK-X210 共焦显微镜采集 RGB 和同像素网格的高度；预测只看单张 RGB，不读取共焦高度或激光强度。按作者标定，横纵采样为 1.401869 µm/pixel，高度每数字单位为 0.1 nm（数字单位不等于仪器测量精度）。按试件分组：`JC-Kerbe` 和 `JC-Ohne-Defekt` 各取作者目录第一张未编号的 10× 图。仅下载两个 ZIP 中固定的四个成员，大小受限的 HTTP Range + CRC + SHA-256 校验；原始数据、裁图和中间数组依 CC BY-NC 3.0 仅在本机非商用验证，不入 Git。
+
+```sh
+D=.runtime/hannover-notch-v1
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_hannover_notch.py "$D" --acquire
+for input in "$D"/*.npy; do
+  case "$input" in *-mm.npy|*-depth.npy) continue ;; esac
+  "$I" scripts/infer.py "$input" "${input%.npy}-depth.npy" .runtime/model mps 720
+done
+"$G" scripts/benchmark_hannover_notch.py "$D" "$D/report.json" --weights .runtime/model/model.safetensors
+```
+
+[验证结果](hannover-notch-depth-v1.json)：按实测扫描固定刻槽中线与两侧，396 行剖面中 110 行实测凹深超过 10 µm；冻结基线把这 110 行全部判成了凸起，简单亮度对照判对 26 行。逐像素比较槽芯与肩部位置，AUC 为 0.361，亮度对照为 0.427。无人工刻槽的试件仍有真实磨纹，去掉平面后的绝对地形残差 P99 为 7.06 µm；其暗纹不能称为纯颜色负对照。行和像素不是独立作品，预测值不是毫米。这不是双光照、涂漆误挖或实物打印验收；不更换默认权重，不调低原验收门槛。

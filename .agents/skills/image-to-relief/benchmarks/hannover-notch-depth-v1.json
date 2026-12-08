@@ -1,0 +1,26 @@
+{
+  "source": "https://doi.org/10.25835/pngok8op",
+  "license": "CC BY-NC 3.0; local noncommercial validation only",
+  "model": "Depth Anything V2 Small; RGB only; requested 720 px",
+  "weights_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "scope": "Two physically distinct specimens: one bare notch, one textured control without deliberate defect; rows are not independent. Relative model output is not millimeters. Not a painted negative, opposite-light pair, or print qualification.",
+  "scores": {
+    "JC-Kerbe": {
+      "valid_pixels": 74844,
+      "scored_rows": 396,
+      "reference_median_mm": -0.009169624999999994,
+      "rows_at_least_0.01_mm_deep": 110,
+      "relative_disparity_median": 0.3145787715911865,
+      "correct_depression_sign_rows": 0,
+      "darker_baseline_rows": 26,
+      "relative_notch_core_auc": 0.36067527532577515,
+      "darker_baseline_notch_core_auc": 0.42695446766878414
+    },
+    "JC-Ohne-Defekt": {
+      "valid_pixels": 573440,
+      "reference_abs_residual_p99_mm": 0.0070577035565998975,
+      "dark_minus_bright_reference_mm": 0.0013838276882388832,
+      "dark_minus_bright_relative_disparity": 0.007069491023231178
+    }
+  }
+}
