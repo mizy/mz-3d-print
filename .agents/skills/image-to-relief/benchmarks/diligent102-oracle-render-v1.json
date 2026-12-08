@@ -1,0 +1,58 @@
+{
+  "GOLF_POM/44.png": {
+    "real": {
+      "positive": 0.7988686360779385,
+      "cosine": 0.4954580392765653,
+      "signed_gain": 0.0070500139882143965,
+      "relative_error": 0.9930022801097232
+    },
+    "oracle_render": {
+      "positive": 0.8552796983029541,
+      "cosine": 0.6275920306573908,
+      "signed_gain": 0.19443184030639016,
+      "relative_error": 0.8393798196768792
+    }
+  },
+  "GOLF_POM/30.png": {
+    "real": {
+      "positive": 1.0,
+      "cosine": 0.9791923634999833,
+      "signed_gain": 0.16142166950346684,
+      "relative_error": 0.8405677096806107
+    },
+    "oracle_render": {
+      "positive": 0.7231301068510371,
+      "cosine": 0.44355523048082207,
+      "signed_gain": 0.16707825429898376,
+      "relative_error": 0.8654820547458056
+    }
+  },
+  "SPIKE_POM/31.png": {
+    "real": {
+      "positive": 0.563603164942179,
+      "cosine": 0.11300398173229405,
+      "signed_gain": 2.9613171953276216e-05,
+      "relative_error": 0.9999721682316661
+    },
+    "oracle_render": {
+      "positive": 0.6807668898356665,
+      "cosine": 0.3008630737514084,
+      "signed_gain": 0.030162692806301263,
+      "relative_error": 0.9805102854721848
+    }
+  },
+  "SPIKE_POM/47.png": {
+    "real": {
+      "positive": 0.44712416311625075,
+      "cosine": -0.10169774495065159,
+      "signed_gain": -0.00012674117479461656,
+      "relative_error": 1.0001276015093037
+    },
+    "oracle_render": {
+      "positive": 0.9871424223980524,
+      "cosine": 0.9257858312403768,
+      "signed_gain": 0.5962545346917909,
+      "relative_error": 0.5171711672770557
+    }
+  }
+}
