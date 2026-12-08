@@ -358,3 +358,22 @@ python scripts/benchmark_diligent102_details.py DATA benchmarks/diligent102-deta
 [结果](diligent102-details-marigold-v1.json) 用同一真值支撑比较局部坡度，不把球面大轮廓算成细节命中。
 GOLF 两光照的带符号幅度约为参考的 0.7% 和 16.1%；SPIKE 两张都近乎抹平，一张的平均坡向反转。
 每组只是一件试件，反向照明并非严格等仰角，不可推断任意凹凸或毫米深度。
+
+### ETH3D：真实人物石刻与独立激光扫描
+
+使用 [ETH3D high-res relief](https://www.eth3d.net/datasets) 中的 DSC_0436。作者把独立激光扫描投影到原始、有镜头畸变的 JPEG 网格；深度文件虽然同名，实际是逐像素 float32，缺测为 infinity。只下载 `relief_dslr_jpg.7z` 和 `relief_dslr_depth.7z`，分别从原包路径提取 DSC_0436、JPG 相机内参与外参。数据按 [ETH3D CC BY-NC-SA 4.0](https://www.eth3d.net/) 仅用于本地非商用验证，照片、深度、裁图与预测数组都不入库。引用 Schöps 等，[A Multi-View Stereo Benchmark with High-Resolution Images and Multi-Camera Videos](https://www.eth3d.net/data/schoeps2017cvpr.pdf)，CVPR 2017。所有同一场景的照片属同一留出组，不当成独立作品，不用来训练。
+
+```bash
+D=.runtime/eth3d-relief-v1  # 置入两个官方 7z 包后执行
+(cd "$D" && bsdtar -xf relief_dslr_jpg.7z relief/images/dslr_images/DSC_0436.JPG \
+  relief/dslr_calibration_jpg/cameras.txt relief/dslr_calibration_jpg/images.txt && \
+  bsdtar -xf relief_dslr_depth.7z relief/ground_truth_depth/dslr_images/DSC_0436.JPG)
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_eth3d_relief.py "$D" "$D/geometry.json" --write-rgb "$D/panel-rgb.npy"
+"$I" scripts/infer.py "$D/panel-rgb.npy" "$D/frozen-depth-anything.npy" .runtime/model mps 720
+"$G" scripts/benchmark_eth3d_relief.py "$D" "$D/report.json" \
+  --prediction "$D/frozen-depth-anything.npy" --weights .runtime/model/model.safetensors
+```
+
+沿相机标定逆投影测四块肉眼平坦的邻近底面；逐块留出，90% 的平面残差最差为 1.19 mm。人物框内有 215,321 个有效扫描像素（34.4%）；不插补未扫描区域。去除底面后的冻结单图基线与扫描高度相关为 0.443。这一面超过 10 mm 的样本全是凸起，简单地判断「全凸」就能得 100% 方向命中，不能据此宣称识别凹凸。这个场景只补上**真实人物粗形对照**，不替代裸槽／漆线校准，也不用于评估打印 STL 的毫米精度。不更新模型或网页默认。
