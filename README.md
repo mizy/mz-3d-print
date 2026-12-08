@@ -23,7 +23,7 @@
 - **AI 生成网格**：如 deepfish 玩偶，轮廓来自生成模型，我们做的是可打印化处理（分盘、支撑、朝向、首层工艺）。
 - **许可证**：本库**未采用开源许可证**。原创件可自由用于个人非商业用途，转载/使用请注明出处；商业用途请先开 issue 联系。若你是某个母版的作者且不希望它出现在这里，开 issue 我会立刻移除。
 
-原创新旧对照见 `models/ORIGINAL-ARCHIVE.md` 的上一级技能库归档规则（哪些算原创、哪些只算改造）。
+原创新旧对照以各模型 `MODEL.json` 的 `cls` 为准（哪些算原创、哪些只算改造）。
 
 ---
 
@@ -40,18 +40,24 @@
 ├── offline.html           # 断网兜底页
 ├── models/
 │   └── <模型目录>/
-│       ├── MODEL.json     # 元数据：id / 标题 / 分类 / 来源类别 / 一句话说明
+│       ├── MODEL.json     # 元数据：id / 标题 / 分类 / 来源类别 / 一句话说明 / 可选 viewerVersion（semver）
 │       └── ...           # stl / 3mf / preview png / 建模脚本 / 设计说明 md
 ├── tools/
 │   ├── build-site.mjs     # 扫描 models/*/MODEL.json → 生成 index.html + models.json
+│   ├── validate-models.mjs # 元数据校验：字段 / id / 路径 / 索引同步 / 文件尺寸 / 预览图（构建与 CI 复用）
+│   ├── validate-models.test.mjs # 校验器最小自测：临时 fixture，覆盖通过/缺字段/枚举/SemVer/缺文件
 │   └── check-site.mjs     # 发布前自检：页面链接 / manifest / SW 预缓存
 └── .github/workflows/
     └── deploy.yml         # push 到 main 即发布到 https://mizy.github.io/mz-3d-print/
 ```
 
-发布走本仓库自己的 Pages：push 到 `main` 后 workflow 先跑 `node tools/check-site.mjs`，再把 `index.html`、`models.json`、`models/`、`assets/`、PWA 文件装进产物发布。索引页是本仓库自己的，不再从别的仓库导出。
+发布走本仓库自己的 Pages：push 到 `main` 后 workflow 先跑 `node --test tools/validate-models.test.mjs`（校验器自测）、`node tools/validate-models.mjs` 与 `node tools/check-site.mjs`，再把 `index.html`、`models.json`、`models/`、`assets/`、PWA 文件与 `docs/PRINT-BASELINE.md` 装进产物发布。索引页是本仓库自己的，不再从别的仓库导出。
+
+本地改完校验器或元数据后可先跑同一条自测命令：`node --test tools/validate-models.test.mjs`（fixture 建在系统临时目录，跑完即删，不改动 `models/` 与 `models.json`）。
 
 LFS 文件（狗碗）在索引页里指向 `media.githubusercontent.com` 下载地址，所以 CI 不需要拉 LFS 内容。
+
+`MODEL.json` 的 `viewerVersion` 可选；一旦填写必须是 semver（例如 `1.3.0`）。`cls` 只允许 `original` / `derived` / `tool`，`status` 只允许 `idea` / `design` / `done`；字段缺失、`id` / 目录重复、文件缺失、`models.json` 与 `MODEL.json` 不一致、`files[]` 尺寸 / `bytes` / `html` / `downloadGroups` 对不上、cover 不是图片，都会让构建和 CI 直接失败。
 
 ## 什么进库、什么不进（2026-11-16 清理后的规则）
 
@@ -95,6 +101,8 @@ git add -A && git commit -m "feat: 加入 xxx" && git push
 - 本节只记录后续设计原则，不自动修改现有模型或当前打印工程的切片设置。
 
 ## 打印基线（P1S 走过坑之后的取值）
+
+一页汇总、来源文件与未收敛参数见 [docs/PRINT-BASELINE.md](docs/PRINT-BASELINE.md)。
 
 - **层高按可见性分档**：可见面 ≥ 0.12 mm；脸/头 0.08 mm；隐藏结构 / 底面 / 装配位 0.16–0.20 mm。
 - **竖纹还是顺纹**：头发平躺顺发丝、衣服竖打顺织纹；**纹路 > 竖打**。
