@@ -1,0 +1,520 @@
+{
+  "source": "https://www.ipol.im/pub/art/2011/dalmm_ps/revisions/2011-09-27/dalmm.html#anubis-bas-relief",
+  "archive_sha256": "41c69fadccc4587ad0a8b7d611f7eafb6390f05ee3adca09eab3e85914d99cc6",
+  "source_license": "CC BY 3.0",
+  "scope": "Scan-only stress test for horizontal profiles, not a calibrated photo registration, model score or independent groove count.",
+  "step_mm": 0.25,
+  "signed_threshold_mm": 0.1,
+  "scan_splits": "Even/odd rows of each front-facing sweep; sampling repeatability, not independent measurements.",
+  "offsets": "All integer-grid translations in each disk, same window and common coverage within each shoulder spacing.",
+  "origins": {
+    "xy_mm": [
+      -876,
+      226
+    ],
+    "h_w": [
+      1182,
+      778
+    ]
+  },
+  "windows": {
+    "kilt_pleats": {
+      "crop_xyxy_0.5mm": [
+        211,
+        363,
+        263,
+        398
+      ],
+      "shoulder_profiles": {
+        "1": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 4320,
+            "nominal_trough_pixels": 788,
+            "nominal_peak_pixels": 672,
+            "trough_robust_pixels": 788,
+            "peak_robust_pixels": 672,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 4320,
+            "nominal_trough_pixels": 788,
+            "nominal_peak_pixels": 672,
+            "trough_robust_pixels": 66,
+            "peak_robust_pixels": 181,
+            "nominal_trough_pixels_with_opposite_peak": 101,
+            "nominal_peak_pixels_with_opposite_trough": 98
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 4320,
+            "nominal_trough_pixels": 788,
+            "nominal_peak_pixels": 672,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 3,
+            "nominal_trough_pixels_with_opposite_peak": 577,
+            "nominal_peak_pixels_with_opposite_trough": 464
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 4320,
+            "nominal_trough_pixels": 788,
+            "nominal_peak_pixels": 672,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 776,
+            "nominal_peak_pixels_with_opposite_trough": 632
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 4320,
+            "nominal_trough_pixels": 788,
+            "nominal_peak_pixels": 672,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 788,
+            "nominal_peak_pixels_with_opposite_trough": 667
+          }
+        },
+        "2": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 3888,
+            "nominal_trough_pixels": 1075,
+            "nominal_peak_pixels": 728,
+            "trough_robust_pixels": 1075,
+            "peak_robust_pixels": 728,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 3888,
+            "nominal_trough_pixels": 1075,
+            "nominal_peak_pixels": 728,
+            "trough_robust_pixels": 386,
+            "peak_robust_pixels": 358,
+            "nominal_trough_pixels_with_opposite_peak": 89,
+            "nominal_peak_pixels_with_opposite_trough": 87
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 3888,
+            "nominal_trough_pixels": 1075,
+            "nominal_peak_pixels": 728,
+            "trough_robust_pixels": 82,
+            "peak_robust_pixels": 121,
+            "nominal_trough_pixels_with_opposite_peak": 297,
+            "nominal_peak_pixels_with_opposite_trough": 304
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 3888,
+            "nominal_trough_pixels": 1075,
+            "nominal_peak_pixels": 728,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 566,
+            "nominal_peak_pixels_with_opposite_trough": 547
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 3888,
+            "nominal_trough_pixels": 1075,
+            "nominal_peak_pixels": 728,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 827,
+            "nominal_peak_pixels_with_opposite_trough": 672
+          }
+        },
+        "3": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 3456,
+            "nominal_trough_pixels": 1359,
+            "nominal_peak_pixels": 884,
+            "trough_robust_pixels": 1359,
+            "peak_robust_pixels": 884,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 3456,
+            "nominal_trough_pixels": 1359,
+            "nominal_peak_pixels": 884,
+            "trough_robust_pixels": 709,
+            "peak_robust_pixels": 562,
+            "nominal_trough_pixels_with_opposite_peak": 81,
+            "nominal_peak_pixels_with_opposite_trough": 86
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 3456,
+            "nominal_trough_pixels": 1359,
+            "nominal_peak_pixels": 884,
+            "trough_robust_pixels": 328,
+            "peak_robust_pixels": 345,
+            "nominal_trough_pixels_with_opposite_peak": 275,
+            "nominal_peak_pixels_with_opposite_trough": 280
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 3456,
+            "nominal_trough_pixels": 1359,
+            "nominal_peak_pixels": 884,
+            "trough_robust_pixels": 98,
+            "peak_robust_pixels": 127,
+            "nominal_trough_pixels_with_opposite_peak": 518,
+            "nominal_peak_pixels_with_opposite_trough": 505
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 3456,
+            "nominal_trough_pixels": 1359,
+            "nominal_peak_pixels": 884,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 737,
+            "nominal_peak_pixels_with_opposite_trough": 703
+          }
+        }
+      }
+    },
+    "headpiece": {
+      "crop_xyxy_0.5mm": [
+        238,
+        212,
+        271,
+        257
+      ],
+      "shoulder_profiles": {
+        "1": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 3108,
+            "nominal_trough_pixels": 151,
+            "nominal_peak_pixels": 147,
+            "trough_robust_pixels": 151,
+            "peak_robust_pixels": 147,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 3108,
+            "nominal_trough_pixels": 151,
+            "nominal_peak_pixels": 147,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 8,
+            "nominal_trough_pixels_with_opposite_peak": 7,
+            "nominal_peak_pixels_with_opposite_trough": 14
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 3108,
+            "nominal_trough_pixels": 151,
+            "nominal_peak_pixels": 147,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 137,
+            "nominal_peak_pixels_with_opposite_trough": 121
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 3108,
+            "nominal_trough_pixels": 151,
+            "nominal_peak_pixels": 147,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 148,
+            "nominal_peak_pixels_with_opposite_trough": 145
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 3108,
+            "nominal_trough_pixels": 151,
+            "nominal_peak_pixels": 147,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 149,
+            "nominal_peak_pixels_with_opposite_trough": 147
+          }
+        },
+        "2": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 2516,
+            "nominal_trough_pixels": 177,
+            "nominal_peak_pixels": 185,
+            "trough_robust_pixels": 177,
+            "peak_robust_pixels": 185,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 2516,
+            "nominal_trough_pixels": 177,
+            "nominal_peak_pixels": 185,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 87,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 2516,
+            "nominal_trough_pixels": 177,
+            "nominal_peak_pixels": 185,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 33,
+            "nominal_trough_pixels_with_opposite_peak": 24,
+            "nominal_peak_pixels_with_opposite_trough": 7
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 2516,
+            "nominal_trough_pixels": 177,
+            "nominal_peak_pixels": 185,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 48,
+            "nominal_peak_pixels_with_opposite_trough": 32
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 2516,
+            "nominal_trough_pixels": 177,
+            "nominal_peak_pixels": 185,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 89,
+            "nominal_peak_pixels_with_opposite_trough": 83
+          }
+        },
+        "3": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 1924,
+            "nominal_trough_pixels": 468,
+            "nominal_peak_pixels": 279,
+            "trough_robust_pixels": 468,
+            "peak_robust_pixels": 279,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 1924,
+            "nominal_trough_pixels": 468,
+            "nominal_peak_pixels": 279,
+            "trough_robust_pixels": 124,
+            "peak_robust_pixels": 85,
+            "nominal_trough_pixels_with_opposite_peak": 3,
+            "nominal_peak_pixels_with_opposite_trough": 3
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 1924,
+            "nominal_trough_pixels": 468,
+            "nominal_peak_pixels": 279,
+            "trough_robust_pixels": 5,
+            "peak_robust_pixels": 29,
+            "nominal_trough_pixels_with_opposite_peak": 40,
+            "nominal_peak_pixels_with_opposite_trough": 55
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 1924,
+            "nominal_trough_pixels": 468,
+            "nominal_peak_pixels": 279,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 3,
+            "nominal_trough_pixels_with_opposite_peak": 87,
+            "nominal_peak_pixels_with_opposite_trough": 128
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 1924,
+            "nominal_trough_pixels": 468,
+            "nominal_peak_pixels": 279,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 137,
+            "nominal_peak_pixels_with_opposite_trough": 168
+          }
+        }
+      }
+    },
+    "visually_flat_candidate": {
+      "crop_xyxy_0.5mm": [
+        333,
+        164,
+        365,
+        196
+      ],
+      "shoulder_profiles": {
+        "1": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 1920,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 1920,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 1920,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 1920,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 1920,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          }
+        },
+        "2": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 1536,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 1536,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 1536,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 1536,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 1536,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          }
+        },
+        "3": {
+          "0": {
+            "offsets": 1,
+            "common_scan_pixels": 1152,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "0.5": {
+            "offsets": 13,
+            "common_scan_pixels": 1152,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1": {
+            "offsets": 49,
+            "common_scan_pixels": 1152,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "1.5": {
+            "offsets": 113,
+            "common_scan_pixels": 1152,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          },
+          "2": {
+            "offsets": 197,
+            "common_scan_pixels": 1152,
+            "nominal_trough_pixels": 0,
+            "nominal_peak_pixels": 0,
+            "trough_robust_pixels": 0,
+            "peak_robust_pixels": 0,
+            "nominal_trough_pixels_with_opposite_peak": 0,
+            "nominal_peak_pixels_with_opposite_trough": 0
+          }
+        }
+      }
+    }
+  }
+}
