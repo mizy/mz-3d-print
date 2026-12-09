@@ -1,0 +1,46 @@
+{
+  "source_step_sha256": "6a39930e7453b08b05bfdd536a4fb2ed97eeea21556f9c7d03a3a0f4c252ef2b",
+  "studio_version": "02.09.02.62",
+  "file_3mf_sha256": "db76acd22a1e82a4492cda6b29a0344e690656487a830d44d601f6134821dfd8",
+  "object_count": 1,
+  "plate_count": 1,
+  "faces": 337362,
+  "watertight": true,
+  "plate_bounds_mm": [
+    [
+      2.999989999999997,
+      78.0,
+      0.0
+    ],
+    [
+      252.99999,
+      178.0,
+      70.0
+    ]
+  ],
+  "volume_mm3": 124951.01940364919,
+  "projection_mesh_vs_step": {
+    "left": {
+      "count": 376904,
+      "coverage": 1.0,
+      "mean_mm": 0.00269988666647902,
+      "p95_mm": 0.008342343729075807,
+      "p99_mm": 0.018286229791599516
+    },
+    "right": {
+      "count": 127696,
+      "coverage": 1.0,
+      "mean_mm": 0.006944202075625793,
+      "p95_mm": 0.02373880024048347,
+      "p99_mm": 0.040531466540899445
+    },
+    "front": {
+      "count": 53320,
+      "coverage": 1.0,
+      "mean_mm": 0.003301660546694206,
+      "p95_mm": 0.009971598917378066,
+      "p99_mm": 0.015698878203318254
+    }
+  },
+  "slice_run": false
+}

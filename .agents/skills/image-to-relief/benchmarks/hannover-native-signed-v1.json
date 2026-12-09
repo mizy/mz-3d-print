@@ -1,0 +1,53 @@
+{
+  "source": "https://doi.org/10.25835/pngok8op",
+  "minimum_scan_depth_mm": 0.01,
+  "fixtures_sha256": "37e117e79ebe28ec55a1e1dd2e381df1d28f9567df898e8b4c55d6341f0ea05a",
+  "model": "Intuition Native (local web default); original RGB resolution",
+  "checkpoint_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "scope": "Two independent steel specimens, not independent rows. Signed groove diagnostic only; not a physical STL depth measurement, a texture-only control, or model promotion.",
+  "results": {
+    "JC-Kerbe": {
+      "rgb_sha256": "5bd8e56f432023a1d7317737b352ba8cffa27ad2f05c0a67ceee78d1393fea01",
+      "scan_sha256": "0a0c5e195b948655a6beb9c2e6093eb15ad4540fdb7a228644f9c655a44e70c0",
+      "scored_profiles": 105,
+      "scan_core_median_mm": -0.010849008106140562,
+      "local_signed_metrics": {
+        "coarse": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0006681243926141885
+        },
+        "correction": {
+          "correct_negative_core_count": 43,
+          "mean_within_profile_auc": 0.49383337750684697
+        },
+        "height": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.15283925258415051
+        }
+      }
+    },
+    "JC-Rillen": {
+      "rgb_sha256": "53c9dc41c2a1ad3305429b51026a4686b4ab27e01e1c1e94be7e485e60bb47b6",
+      "scan_sha256": "853b99be293ca27c387c1b90bdad32fe207b73a82e2004ba22cb09811ceda70a",
+      "scored_profiles": 425,
+      "scan_core_median_mm": -0.02924643908851718,
+      "local_signed_metrics": {
+        "coarse": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "correction": {
+          "correct_negative_core_count": 206,
+          "mean_within_profile_auc": 0.4859576470588235
+        },
+        "height": {
+          "correct_negative_core_count": 11,
+          "mean_within_profile_auc": 0.2270881045751634
+        }
+      }
+    }
+  }
+}

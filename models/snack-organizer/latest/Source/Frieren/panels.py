@@ -17,7 +17,7 @@ def draw_height(mesh,spec):
 old=Path(sys.argv[3])
 def load(f):
  v,t=json.loads(f.read_text());return np.array(v,dtype=float),t
-meshes=[load(old/'actual_mesh.json'),load(p/'actual_mesh.json')]
+meshes=[load(old/'actual_mesh.json'),load(p/'review_mesh.json')]
 specs={
 'front':((0,2,1),(-50,50),-1,-.8,100),
 'left':((1,2,0),(0,250),-1,49.2,250),
@@ -29,10 +29,11 @@ def project(mesh,k):
  z=draw_height(mesh,dict(axes=ax,sign=sg,u=lim,v=(0,70),size=size))
  if k=='left':z=z[:,::-1].copy()
  background=~np.isfinite(z)
+ if k=='front':background|=z<-18
  depth=np.where(background,0,np.clip(z-baseline,0,1.34))
  # Don't shade the sole margin as if it were decoration.
  depth[-26:,:]=0
- ds=gaussian_filter(depth,.88)
+ ds=gaussian_filter(depth,.72)
  gy,gx=np.gradient(ds,70/(size[1]-1),span/(size[0]-1))
  L=(.62*gx+.76*gy+.49)/np.sqrt(1+gx*gx+gy*gy)
  ao=np.clip((gaussian_filter(ds,5.5)-ds)*.43,0,.24)
@@ -50,7 +51,7 @@ def put(im,x,y,q,span):
 out=Image.new('RGB',(2188,850),bg)
 text(out,(20,14),'芙莉莲零食篮｜正面、左侧、右侧逐面对照',28)
 for x,label in [(20,'参考纹样'),(744,'修改前 · 模型'),(1468,'修改后 · 模型')]:text(out,(x,59),label,20)
-metrics={}
+metrics={'note':'Binary coverage compared to old vector approximation; not ground truth and not a likeness score. Flower coverage on the front excludes the new mouth rim.'}
 for n,(k,label) in enumerate([('front','正面 -Y｜两朵花、一朵花苞和草叶'),('left','左侧 -X｜人物、左端双花、手边主花'),('right','右侧 +X｜取自更早的右侧透视，拉正后作为暂定参考')]):
  y=89+n*244;span=specs[k][-1];text(out,(20,y),label,18)
  ref=Image.open(p/f'{k}ref.png').convert('RGB'); put(out,20,y+31,ref,span)
@@ -61,20 +62,22 @@ for n,(k,label) in enumerate([('front','正面 -Y｜两朵花、一朵花苞和�
  mask=np.asarray(Image.open(p/f'{k}-mask.png').resize((z[0].shape[1],z[0].shape[0]),Image.Resampling.NEAREST))>127
  # Exclude the strip below ornament mounting level and side corners.
  mask[-30:,:]=False; mask[:,:56]=False;mask[:,-56:]=False
+ if k=='front':mask[:238,:]=False
  scores=[]
  for h in z:
   a=(h>.10); a[-30:,:]=False;a[:,:56]=False;a[:,-56:]=False
+  if k=='front':a[:238,:]=False
   scores.append(round(float((mask&a).sum()/max(1,(mask|a).sum())),4))
  if k=='front':
   zz=np.linspace(70,0,z[1].shape[0])[:,None]
   xx=np.linspace(-50,50,z[1].shape[1])[None,:]
   title_zone=(zz>=34.5)&(zz<=44.1)&(abs(xx)<=32.15)
   before=int((z[0][title_zone]>.15).sum());after=int((z[1][title_zone]>.15).sum())
-  assert before>200,(before,after)
+  assert before==0,(before,after)
   assert after==0,(before,after)
   metrics['title_zone_samples_over_0_15mm']=[before,after]
- metrics[k]=dict(outline_IoU_at_0_10mm_before_after=scores,source='approved' if k!='right' else 'prior_right_perspective_rectification_pending_confirmation')
-text(out,(20,824),'同一物理比例。参考图用于核对轮廓和位置；单张图无法测到真实浮雕深度。',15)
+ metrics[k]=dict(overlap_with_legacy_vector_mask_before_after=scores,source='approved' if k!='right' else 'prior_right_perspective_rectification_pending_confirmation')
+text(out,(20,824),'各面的参考均按篮面范围排版。人物保持确认稿原比例，近景另作同尺度对照。',15)
 out.save(p/'Frieren_Three_Faces_Compare.jpg',quality=92,optimize=True,subsampling=0)
 (p/'alignment.json').write_text(json.dumps(metrics,indent=2)+'\n')
 # Current fundamentals: all views use a shared 3.9 px/mm scale.

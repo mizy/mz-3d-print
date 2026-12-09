@@ -5,8 +5,11 @@ sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
 import FreeCAD as A,Part
 V=A.Vector
 p=Path(sys.argv[1]); sys.path.insert(0,str(Path(sys.argv[2])/'Source'))
-from step_units import ensure_mm
+
 q=Part.read(str(p/'Frieren_Basket_Shell.step'))
+from rim import rim
+rim_shape=rim(); assert rim_shape.isValid() and rim_shape.isClosed()
+q=q.fuse(rim_shape).removeSplitter(); assert len(q.Solids)==1 and q.isValid()
 def knots(n):
  count=n-2; k=[a/(count-1) for a in range(count)]; m=[4]+[1]*(count-2)+[4]
  expanded=[a for a,b in zip(k,m) for _ in range(b)]
@@ -42,7 +45,7 @@ base=Part.read(str(p/'Frieren_Basket_Shell.step'))
 b=q.optimalBoundingBox(False,False)
 bounds=[getattr(b,k+s) for k in 'XYZ' for s in ('Min','Max')]
 assert max(abs(x-y) for x,y in zip(bounds,[-50,50,0,250,0,70]))<.015,bounds
-audit={'front_title_removed':True,'facial_features':'piecewise vector surface levels with focused knot density','portrait_mm_per_source_pixel_xy':[.220,.220],'solid_count':len(q.Solids),'bounds_xyz_mm':bounds,'volume_mm3':q.Volume,'substrate_volume_mm3':base.Volume,
+audit={'front_title_removed':True,'relief_method':'source registered closed curves with continuous medial domes and facial volumes','portrait_mm_per_source_pixel_xy':[.220,.220],'solid_count':len(q.Solids),'bounds_xyz_mm':bounds,'volume_mm3':q.Volume,'substrate_volume_mm3':base.Volume,
        'mouth_width_mm':49,'mouth_depth_mm':24,'slices_run':False,'actual_print_test':False}
 out=p/'Frieren_Flower_Field_Basket.step';q.exportStep(str(out));raw=out.read_bytes()
 old=b'LENGTH_UNIT() NAMED_UNIT(*) SI_UNIT($,.METRE.)'
@@ -55,5 +58,3 @@ audit['step_sha256']=hashlib.sha256(out.read_bytes()).hexdigest()
 audit['step_readback_volume_mm3']=rt.Volume
 (p/'geometry.json').write_text(json.dumps(audit,indent=2)+'\n')
 print('STEP verified',rt.Volume,flush=True)
-v,t=q.tessellate(.080);(p/'actual_mesh.tmp').write_text(json.dumps([[(a.x,a.y,a.z) for a in v],t],separators=(',',':'))); (p/'actual_mesh.tmp').rename(p/'actual_mesh.json')
-print('READY',len(v),len(t),flush=True)

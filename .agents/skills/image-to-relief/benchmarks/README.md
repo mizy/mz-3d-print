@@ -413,3 +413,33 @@ done
 ```
 
 刻痕和窄槽分别有 105 和 425 行进入剖面筛选（算法与上一节不同，不能直接比较行数）。冻结基线两件都是 0 行方向正确；沿行去倾斜后，模型仍将槽芯排为凸起，AUC 均为 0.0；诊断性反号后均为 1.0。扫描自身 AUC 为 0.983 和 1.0。这两件试件并不证明任意浅槽都会反向，也不支持全局反号：ETH3D 人物凸刻基准的相关系数会由 +0.443 变为 −0.443。下一步需要同尺度真实凸纹和无起伏的涂色对照约束局部修正，不更新推理或 STL 默认行为。
+
+#### 网页默认模型：拆开看粗形和细纹
+
+同一实测窗口直接复测本机网页的 Intuition Native 权重。原始 RGB 无损封装为 PNG，保持 1024 × 768；评分独立读取扫描，以及粗形、细纹修正及两者之和。没有用这些试件调参。
+
+```sh
+D=.runtime/hannover-signed-profiles-v1
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_hannover_native.py "$D" benchmarks/hannover-native-signed-v1.json --inference-python "$I"
+```
+
+[报告](hannover-native-signed-v1.json)：刻痕及窄槽的粗形都判对 0 行；完整预测分别判对 0/105、11/425 行，局部 AUC 为 0.153、0.227。细纹支路单独评分约 0.49，接近随机，不能独立纠正粗形的方向。下一步应测带几何证据的有符号中尺度修正，同时继续用真实凸起和无起伏的颜色对照约束；不把「统一反号」当修复。不修改模型权重、STL 或原晋级门槛。
+
+### Middlebury 棋盘：真实平面色差与凸起同测
+
+[Mobile Stereo 2021](https://vision.middlebury.edu/stereo/data/scenes2021/) 的 `chess1` 同时有原始实拍、同机位闪光实拍和独立的结构光视差。署名 Guanghan Pan、Tiansheng Sun、Toby Weed、Daniel Scharstein 等。下载[场景原目录](https://vision.middlebury.edu/stereo/data/scenes2021/data/chess1/) 的 `im0.png`、`disp0.pfm`、`calib.txt` 和 `ambient/F0/im0e0.png` 到同一目录；输入字节有固定 SHA-256，不重新分发现实图或视差。PFM 参考[官方格式](https://vision.middlebury.edu/stereo/submit3/upload-format.html)，其标记在此用于选择端序，不乘到视差上。
+
+```sh
+D=.runtime/middlebury-chess1
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_middlebury_chess.py "$D" "$D/metric-screen.json" --verify-geometry-only
+for n in im0 im0e0; do
+  RELIEF_IMAGE_PYTHON="$G" "$I" scripts/intuition_native.py "$D/$n.png" "$D/$n.npz" checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors
+done
+"$G" scripts/benchmark_middlebury_chess.py "$D" benchmarks/middlebury-chess-native-contrast-v1.json
+```
+
+[报告](middlebury-chess-native-contrast-v1.json)：校准相机三维坐标拟合平面，五处拟合区不包含三个留出区。实测暗格和亮格分别距平面 −0.24、+0.19 mm；真实上凸棋子 +18.97 mm。默认模型在非闪光的实拍把棋子排得比两块棋盘都低，闪光实拍才排对；暗格在两张图中都预测比亮格高，符号与实测微小差异相反。闪光图色差的预测幅度 0.0147，已经略大于棋子超过两格的幅度 0.0138（均为模型相对值，并非 mm）。该单场景可用于大尺度对照，不是纯涂漆、严格亚像素配准或打印精度门槛；两张照片不当成独立场景。未改默认权重。

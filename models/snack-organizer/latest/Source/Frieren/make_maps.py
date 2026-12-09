@@ -15,7 +15,8 @@ for face,(u,v) in walls().items():
  if face=='left':
   xx=np.interp(6.+237*U,[0.,45.50,208.74,250.],[0.,338.,1080.,img.shape[1]-1.])
   yy=263.-(zz-4.0)/.220
- z=np.clip(map_coordinates(img,[yy,xx],order=1),0,.779)
+ z=np.clip(map_coordinates(img,[yy,xx],order=1),0,1.23)
+ if face=='left':z=z*.635
  for a in (0,-1):z[a,:]=0;z[:,a]=0
  maps[face]={'height':z.round(5).tolist(),'uKnots':u[0],'uMult':u[1],'vKnots':v[0],'vMult':v[1],'uGreville':u[2],'vGreville':v[2]}
 (p/'freeform_maps.json').write_text(json.dumps(maps,separators=(',',':')))

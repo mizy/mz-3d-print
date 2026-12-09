@@ -13,7 +13,7 @@ def grid(samples,band=None):
  return xs,mult,[sum(full[i+1:i+4])/3 for i in range(len(full)-4)]
 def walls():
  return {
-  'left': (grid(365,(.439,.645)),grid(128,(.305,.755))),
+  'left': (grid(550,(.30,.73)),grid(170,(.12,.82))),
   'right':(grid(365),grid(128)),
   'front':(grid(135),grid(77))
  }

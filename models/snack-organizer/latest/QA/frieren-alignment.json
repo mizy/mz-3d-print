@@ -1,26 +1,27 @@
 {
+  "note": "Binary coverage compared to old vector approximation; not ground truth and not a likeness score. Flower coverage on the front excludes the new mouth rim.",
   "title_zone_samples_over_0_15mm": [
-    13461,
+    0,
     0
   ],
   "front": {
-    "outline_IoU_at_0_10mm_before_after": [
-      0.674,
-      0.8463
+    "overlap_with_legacy_vector_mask_before_after": [
+      0.8411,
+      0.8361
     ],
     "source": "approved"
   },
   "left": {
-    "outline_IoU_at_0_10mm_before_after": [
-      0.6176,
-      0.6175
+    "overlap_with_legacy_vector_mask_before_after": [
+      0.6205,
+      0.6102
     ],
     "source": "approved"
   },
   "right": {
-    "outline_IoU_at_0_10mm_before_after": [
-      0.8018,
-      0.8003
+    "overlap_with_legacy_vector_mask_before_after": [
+      0.8019,
+      0.7983
     ],
     "source": "prior_right_perspective_rectification_pending_confirmation"
   }

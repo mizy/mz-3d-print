@@ -23,14 +23,14 @@ def mouth(im):
  return Image.fromarray(ar)
 out=Image.new('RGB',(2188,850),bg); text(out,(20,14),'芙莉莲零食篮｜正面、左侧、右侧逐面对照',28)
 for x,label in [(20,'参考纹样'),(744,'修改前 · 模型'),(1468,'修改后 · 模型')]:text(out,(x,59),label,20)
-for n,(k,label,span) in enumerate([('front','正面 -Y｜去掉文字，花草保留',100),('left','左侧 -X｜人物源图等比重排，发束与眼口修清',250),('right','右侧 +X｜较早花田稿的右侧透视拉正，暂定参考',250)]):
+for n,(k,label,span) in enumerate([('front','正面 -Y｜正面无字，保留花草',100),('left','左侧 -X｜人物源图等比重排，发束与眼口修清',250),('right','右侧 +X｜较早花田稿的右侧透视拉正，暂定参考',250)]):
  y=89+n*244;text(out,(20,y),label,18)
  put(out,20,y+31,Image.open(p/f'{k}ref.png').convert('RGB'),span)
  for j in (0,1):
   im=Image.open(p/f'{k}-actual-{j}.jpg').convert('RGB')
   if k=='front': im=mouth(im)
   put(out,744+724*j,y+31,im,span)
-text(out,(20,824),'参考稿用于核对纹样；新版保留人物原比例，局部五官重建，正面去字。',15)
+text(out,(20,824),'参考稿用于核对纹样；新版只在原闭合分区上加主要线条。',15)
 out.save(p/'Frieren_Three_Faces_Compare.jpg',quality=93,optimize=True,subsampling=0)
 project=Image.open(p/'Frieren_STEP_Views.jpg').convert('RGB')
 project.paste(mouth(Image.open(p/'front-actual-1.jpg')).resize((390,273),Image.Resampling.LANCZOS),(26,439))

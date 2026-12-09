@@ -1,0 +1,94 @@
+{
+  "source": "approved drawing extracted left contour",
+  "source_pitch_mm": 0.22,
+  "nominal_change_mm": [
+    0,
+    0.11
+  ],
+  "strokes": [
+    {
+      "feature": "上眼睑",
+      "width_half_max_mm": 0.54,
+      "added_cut_mm": 0.1,
+      "source_registration_px_median": 0.292,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "眼睑折线",
+      "width_half_max_mm": 0.53,
+      "added_cut_mm": 0.065,
+      "source_registration_px_median": 0.153,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "眉毛",
+      "width_half_max_mm": 0.57,
+      "added_cut_mm": 0.08,
+      "source_registration_px_median": 0.254,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "虹膜左下沿",
+      "width_half_max_mm": 0.55,
+      "added_cut_mm": 0.092,
+      "source_registration_px_median": 0.25,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "唇缝",
+      "width_half_max_mm": 0.56,
+      "added_cut_mm": 0.1,
+      "source_registration_px_median": 0.295,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "额前发丝",
+      "width_half_max_mm": 0.65,
+      "added_cut_mm": 0.09,
+      "source_registration_px_median": 0.45,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "头顶发弧",
+      "width_half_max_mm": 0.6,
+      "added_cut_mm": 0.08,
+      "source_registration_px_median": 0.503,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "长发内部 1",
+      "width_half_max_mm": 0.63,
+      "added_cut_mm": 0.09,
+      "source_registration_px_median": 0.383,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "长发内部 2",
+      "width_half_max_mm": 0.67,
+      "added_cut_mm": 0.11,
+      "source_registration_px_median": 0.603,
+      "source_supported_fraction": 0.918
+    },
+    {
+      "feature": "长发内部 3",
+      "width_half_max_mm": 0.61,
+      "added_cut_mm": 0.1,
+      "source_registration_px_median": 0.797,
+      "source_supported_fraction": 0.964
+    },
+    {
+      "feature": "衣领折线",
+      "width_half_max_mm": 0.58,
+      "added_cut_mm": 0.08,
+      "source_registration_px_median": 0.562,
+      "source_supported_fraction": 1.0
+    },
+    {
+      "feature": "手指",
+      "width_half_max_mm": 0.56,
+      "added_cut_mm": 0.07,
+      "source_registration_px_median": 0.218,
+      "source_supported_fraction": 1.0
+    }
+  ]
+}
