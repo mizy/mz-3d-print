@@ -461,3 +461,26 @@ Frozen combined prediction ranked the measured raised chess piece below both fla
 沿用 ETH3D DSC_0436 的原图、独立扫描、裁剪和底面参考。把 `panel-rgb.npy` 按原像素转成无损 PNG；用 `./relief intuition-native INPUT.png OUT.npz checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors`，再给前述评分命令加 `--native-prediction OUT.npz --native-weights checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors`。程序核对预测输入原像素及粗形加细纹等于输出，原命令不变。
 
 [报告](eth3d-relief-native-branches-v1.json)：减去平面区域的估计斜坡后，冻结 Depth Anything 相关系数 +0.443；网页默认 Intuition Native 粗形 −0.520、合成 −0.519（不减斜坡时合成也为负，−0.442）。细纹支路单独 +0.054，未修复粗形。固定间距且不跨缺测的水平像素对中，默认模型对上升／下降方向分别判对约 28%／72%，整体反号不能同时改进两组。竖直方向只有 4 对上升点，不作归纳。单场景不证明其他题材、毫米深度或 STL 精度；不改默认模型。
+
+### Tainan Ciji temple: does the native detail head repair broad shape?
+
+The earlier [Tainan normals benchmark](tainan-photo-normals-v1.md) tests a different network. This test applies the workbench's frozen Intuition Native coarse and detail branches to the same two original photos, one at a time. It compares all three height maps with a projected independent 3D scan, in the same broad 25–80 pixel Gaussian band. The release is Hsieh, Chao, Shih, Li, Lu and Huang's [RTI–3D registration dataset v1.0](https://doi.org/10.5281/zenodo.22047335), CC BY 4.0. Images and scans are not redistributed.
+
+The shared test mask uses scan coverage, the highest 20% of scanned band-slope magnitudes and common image support. An independently fixed center and four 7 px translations probe sensitivity to alignment (published affine landmark RMSE about 6.79 comparison pixels). They do not estimate confidence intervals or validate fine carvings. Use unsigned slope cosine because the release PCA normal is not established as a sign reference. Two separate input photos still count as one held-out object.
+
+```sh
+# From the image-to-relief directory. Unpack the dataset release separately.
+DATA=/path/to/extracted/release
+OUT=/tmp/tainan-native-output
+mkdir -p "$OUT"
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+for name in DSC04102 DSC04147; do
+  RELIEF_IMAGE_PYTHON="$G" "$I" scripts/intuition_native.py \
+    "$DATA/data/rti_images/$name.JPG" "$OUT/$name.npz" \
+    checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors
+done
+"$G" scripts/benchmark_tainan_native.py "$DATA" "$OUT" "$OUT/report.json"
+```
+
+[Results and provenance](tainan-native-height-v1.json): nominal unsigned slope cosine is 0.016 / 0.013 for coarse, 0.101 / 0.296 for detail alone, and 0.024 / 0.026 for the sum (DSC04102 / DSC04147, respectively). The combined model still has almost no agreement with measured broad shape even though its two predictions agree with each other at 0.998 (signed cosine). Small gains from the detail branch do not recover the shape; the second capture's gain even changes sign under an alignment offset. Thus cross-capture consistency by itself is a poor acceptance gate on this real object. This is not a new model, a print-fidelity score, or proof that paint caused the error. No default weights or STL behavior changed.
