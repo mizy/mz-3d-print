@@ -29,6 +29,12 @@ jobs:
         with:
           node-version: 20
 
+      - name: Test validator
+        run: node --test tools/validate-models.test.mjs
+
+      - name: Validate model metadata
+        run: node tools/validate-models.mjs
+
       - name: Check site
         run: node tools/check-site.mjs
 
@@ -37,6 +43,8 @@ jobs:
           mkdir _site
           cp index.html models.json README.md manifest.json sw.js offline.html .nojekyll _site/
           cp -R assets models _site/
+          mkdir -p _site/docs
+          cp docs/PRINT-BASELINE.md _site/docs/
           rm -rf _site/models/modular-drawer/History
           rm -f _site/models/dog-bowl-lv/Design/bottom-personal-mark.png
           mkdir _site/tools

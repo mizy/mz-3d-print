@@ -1,0 +1,652 @@
+{
+  "source": "https://vision.middlebury.edu/stereo/data/scenes2021/data/chess1/",
+  "input_sha256": {
+    "im0.png": "51648f7690101567605d564832380268c80faa630313ee9d2f43fd905bae997d",
+    "disp0.pfm": "bbb83aadad141cc05231b5d4ca02c5f83a785e8822a5caa99da81440b764ef38",
+    "calib.txt": "9027051848cc40daf6ba0048b64cdf9a01a2e3035d71dcbff5bfcfe8ee02d7d1",
+    "im0e0.png": "33cb18397b1246627718eef83c8e038bb189d729e2015702ec7bfcbe573532c7",
+    "l0-e0.png": "99caa18f20c2725ca4f8d9845beaa61ea771f8944d210130f6767536b8346db5",
+    "l0-e1.png": "91a51188ae166c0d1065da8b990d959b1ec44ce93abe6b059efad276727c32b3",
+    "l0-e2.png": "51648f7690101567605d564832380268c80faa630313ee9d2f43fd905bae997d",
+    "l0-e3.png": "202c91f5234c378ac63db13c622ca80ca05814bdb7a56c6e990d429e629ace61",
+    "l0-e4.png": "2ae71d89711b04b3008160cedcdaac99d8d88fd3b9889a0433a5a876b1eb896b"
+  },
+  "fixture": "Middlebury Mobile 2021 chess1; five real exposures, same ambient L0 and left camera; one scene",
+  "plane_fit_regions": [
+    [
+      770,
+      535,
+      10
+    ],
+    [
+      913,
+      652,
+      11
+    ],
+    [
+      1225,
+      577,
+      10
+    ],
+    [
+      1190,
+      544,
+      9
+    ],
+    [
+      754,
+      557,
+      8
+    ]
+  ],
+  "held_regions": {
+    "dark": [
+      820,
+      594,
+      10
+    ],
+    "light": [
+      868,
+      652,
+      10
+    ],
+    "raised": [
+      866,
+      520,
+      8
+    ]
+  },
+  "plane_fit_kept_fraction": 0.982525814138205,
+  "measured_controls": {
+    "dark": {
+      "coverage": 1.0,
+      "height_mm": [
+        -1.3321,
+        -0.2426,
+        0.6336
+      ]
+    },
+    "light": {
+      "coverage": 0.9463722397476341,
+      "height_mm": [
+        -2.4474,
+        0.1898,
+        0.7181
+      ]
+    },
+    "raised": {
+      "coverage": 1.0,
+      "height_mm": [
+        16.0026,
+        18.9666,
+        22.3128
+      ]
+    }
+  },
+  "exposures_source": "https://vision.middlebury.edu/stereo/data/scenes2021/data/chess1/ambient/L0/",
+  "default_equals_e2": true,
+  "photometric_checks": {
+    "l0-e0": {
+      "registration_dx_dy_gradient_ncc": [
+        [
+          0,
+          0,
+          0.9031
+        ],
+        [
+          0,
+          0,
+          0.9643
+        ],
+        [
+          0,
+          0,
+          0.9547
+        ],
+        [
+          0,
+          0,
+          0.9317
+        ],
+        [
+          0,
+          0,
+          0.9491
+        ]
+      ],
+      "region_luma_and_clip_fraction": {
+        "dark": {
+          "median_rgb_mean": 19.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "light": {
+          "median_rgb_mean": 23.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "raised": {
+          "median_rgb_mean": 4.0,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        }
+      }
+    },
+    "l0-e1": {
+      "registration_dx_dy_gradient_ncc": [
+        [
+          0,
+          0,
+          0.9567
+        ],
+        [
+          0,
+          0,
+          0.9847
+        ],
+        [
+          0,
+          0,
+          0.9815
+        ],
+        [
+          0,
+          0,
+          0.9784
+        ],
+        [
+          0,
+          0,
+          0.9808
+        ]
+      ],
+      "region_luma_and_clip_fraction": {
+        "dark": {
+          "median_rgb_mean": 53.33,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "light": {
+          "median_rgb_mean": 69.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "raised": {
+          "median_rgb_mean": 14.0,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        }
+      }
+    },
+    "l0-e2": {
+      "registration_dx_dy_gradient_ncc": [
+        [
+          0,
+          0,
+          1.0
+        ],
+        [
+          0,
+          0,
+          1.0
+        ],
+        [
+          0,
+          0,
+          1.0
+        ],
+        [
+          0,
+          0,
+          1.0
+        ],
+        [
+          0,
+          0,
+          1.0
+        ]
+      ],
+      "region_luma_and_clip_fraction": {
+        "dark": {
+          "median_rgb_mean": 116.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "light": {
+          "median_rgb_mean": 139.0,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "raised": {
+          "median_rgb_mean": 35.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        }
+      }
+    },
+    "l0-e3": {
+      "registration_dx_dy_gradient_ncc": [
+        [
+          0,
+          0,
+          0.9743
+        ],
+        [
+          0,
+          0,
+          0.9917
+        ],
+        [
+          0,
+          0,
+          0.9875
+        ],
+        [
+          0,
+          0,
+          0.9857
+        ],
+        [
+          0,
+          0,
+          0.9845
+        ]
+      ],
+      "region_luma_and_clip_fraction": {
+        "dark": {
+          "median_rgb_mean": 141.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        },
+        "light": {
+          "median_rgb_mean": 162.0,
+          "all_black": 0.0,
+          "any_white_channel": 0.2208
+        },
+        "raised": {
+          "median_rgb_mean": 47.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        }
+      }
+    },
+    "l0-e4": {
+      "registration_dx_dy_gradient_ncc": [
+        [
+          1,
+          0,
+          0.7674
+        ],
+        [
+          1,
+          0,
+          0.9485
+        ],
+        [
+          0,
+          0,
+          0.9285
+        ],
+        [
+          1,
+          0,
+          0.7228
+        ],
+        [
+          0,
+          0,
+          0.8762
+        ]
+      ],
+      "region_luma_and_clip_fraction": {
+        "dark": {
+          "median_rgb_mean": 203.67,
+          "all_black": 0.0,
+          "any_white_channel": 0.3849
+        },
+        "light": {
+          "median_rgb_mean": 239.33,
+          "all_black": 0.0,
+          "any_white_channel": 0.4132
+        },
+        "raised": {
+          "median_rgb_mean": 90.0,
+          "all_black": 0.0,
+          "any_white_channel": 0.0
+        }
+      }
+    }
+  },
+  "models": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "model_scope": "Frozen Intuition Native; independent 1400-pixel RGB inference per photo; residuals are relative, not print millimeters.",
+  "frozen_native_comparison": {
+    "l0-e0": {
+      "coarse": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0021,
+            0.0023,
+            0.0025
+          ],
+          "light": [
+            -0.0019,
+            0.0,
+            0.0018
+          ],
+          "raised": [
+            -0.0008,
+            -0.0003,
+            0.0001
+          ]
+        },
+        "dark_minus_light": 0.0023,
+        "raised_over_both": -0.0026
+      },
+      "correction": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0018,
+            0.003,
+            0.0053
+          ],
+          "light": [
+            -0.0172,
+            -0.0052,
+            0.0115
+          ],
+          "raised": [
+            -0.0153,
+            -0.0055,
+            0.0003
+          ]
+        },
+        "dark_minus_light": 0.008199999999999999,
+        "raised_over_both": -0.0085
+      },
+      "height": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0003,
+            0.0053,
+            0.0075
+          ],
+          "light": [
+            -0.0177,
+            -0.0054,
+            0.0133
+          ],
+          "raised": [
+            -0.0158,
+            -0.0059,
+            0.0004
+          ]
+        },
+        "dark_minus_light": 0.010700000000000001,
+        "raised_over_both": -0.0112
+      }
+    },
+    "l0-e1": {
+      "coarse": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0019,
+            0.0021,
+            0.0023
+          ],
+          "light": [
+            -0.0019,
+            -0.0,
+            0.0017
+          ],
+          "raised": [
+            -0.0008,
+            -0.0004,
+            0.0001
+          ]
+        },
+        "dark_minus_light": 0.0021,
+        "raised_over_both": -0.0025
+      },
+      "correction": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0041,
+            0.0047,
+            0.0077
+          ],
+          "light": [
+            -0.0287,
+            -0.0072,
+            0.0182
+          ],
+          "raised": [
+            -0.0281,
+            -0.0148,
+            -0.0019
+          ]
+        },
+        "dark_minus_light": 0.0119,
+        "raised_over_both": -0.0195
+      },
+      "height": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0019,
+            0.0068,
+            0.0098
+          ],
+          "light": [
+            -0.0289,
+            -0.0078,
+            0.0199
+          ],
+          "raised": [
+            -0.0285,
+            -0.0152,
+            -0.0019
+          ]
+        },
+        "dark_minus_light": 0.014599999999999998,
+        "raised_over_both": -0.022
+      }
+    },
+    "l0-e2": {
+      "coarse": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0017,
+            0.0018,
+            0.002
+          ],
+          "light": [
+            -0.002,
+            -0.0002,
+            0.0015
+          ],
+          "raised": [
+            -0.0007,
+            -0.0003,
+            0.0002
+          ]
+        },
+        "dark_minus_light": 0.002,
+        "raised_over_both": -0.0021
+      },
+      "correction": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0041,
+            0.0018,
+            0.0048
+          ],
+          "light": [
+            -0.0166,
+            -0.0037,
+            0.0093
+          ],
+          "raised": [
+            -0.031,
+            -0.0252,
+            -0.0051
+          ]
+        },
+        "dark_minus_light": 0.0055,
+        "raised_over_both": -0.027
+      },
+      "height": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0022,
+            0.0036,
+            0.0066
+          ],
+          "light": [
+            -0.0173,
+            -0.0041,
+            0.0108
+          ],
+          "raised": [
+            -0.0317,
+            -0.0255,
+            -0.005
+          ]
+        },
+        "dark_minus_light": 0.0077,
+        "raised_over_both": -0.029099999999999997
+      }
+    },
+    "l0-e3": {
+      "coarse": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0015,
+            0.0017,
+            0.0018
+          ],
+          "light": [
+            -0.002,
+            -0.0003,
+            0.0014
+          ],
+          "raised": [
+            -0.0007,
+            -0.0002,
+            0.0002
+          ]
+        },
+        "dark_minus_light": 0.002,
+        "raised_over_both": -0.0019
+      },
+      "correction": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0029,
+            0.0003,
+            0.0024
+          ],
+          "light": [
+            -0.0075,
+            -0.0015,
+            0.0035
+          ],
+          "raised": [
+            -0.0323,
+            -0.0227,
+            -0.0055
+          ]
+        },
+        "dark_minus_light": 0.0018,
+        "raised_over_both": -0.023000000000000003
+      },
+      "height": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0012,
+            0.002,
+            0.004
+          ],
+          "light": [
+            -0.0079,
+            -0.0018,
+            0.0037
+          ],
+          "raised": [
+            -0.0325,
+            -0.0229,
+            -0.0054
+          ]
+        },
+        "dark_minus_light": 0.0038,
+        "raised_over_both": -0.0249
+      }
+    },
+    "l0-e4": {
+      "coarse": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            0.0012,
+            0.0014,
+            0.0016
+          ],
+          "light": [
+            -0.002,
+            -0.0003,
+            0.0012
+          ],
+          "raised": [
+            -0.0011,
+            -0.0006,
+            -0.0002
+          ]
+        },
+        "dark_minus_light": 0.0017,
+        "raised_over_both": -0.002
+      },
+      "correction": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.0035,
+            -0.0013,
+            0.0021
+          ],
+          "light": [
+            -0.0062,
+            0.0013,
+            0.0107
+          ],
+          "raised": [
+            -0.0245,
+            -0.0121,
+            0.0009
+          ]
+        },
+        "dark_minus_light": -0.0026,
+        "raised_over_both": -0.013399999999999999
+      },
+      "height": {
+        "relative_residual_p05_median_p95": {
+          "dark": [
+            -0.002,
+            0.0001,
+            0.0034
+          ],
+          "light": [
+            -0.005,
+            0.0006,
+            0.01
+          ],
+          "raised": [
+            -0.025,
+            -0.0129,
+            0.0006
+          ]
+        },
+        "dark_minus_light": -0.0004999999999999999,
+        "raised_over_both": -0.0135
+      }
+    }
+  }
+}

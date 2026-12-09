@@ -186,17 +186,17 @@
       },
       {
         "rel": "Models/Chanel_CC_print_flat.step",
-        "size": 132,
+        "size": 6801521,
         "url": "models/dog-bowl-chanel/Models/Chanel_CC_print_flat.step"
       },
       {
         "rel": "Models/Chanel_assembly.step",
-        "size": 133,
+        "size": 11539181,
         "url": "models/dog-bowl-chanel/Models/Chanel_assembly.step"
       },
       {
         "rel": "Models/Chanel_clip_fit_test.step",
-        "size": 130,
+        "size": 29038,
         "url": "models/dog-bowl-chanel/Models/Chanel_clip_fit_test.step"
       },
       {
@@ -545,7 +545,7 @@
         "url": "models/dog-bowl-chanel/Source/voxel_fuse--4f229288e3.py"
       }
     ],
-    "bytes": 53743472
+    "bytes": 72112817
   },
   {
     "id": "dog-bowl-lv",
@@ -802,12 +802,12 @@
       },
       {
         "rel": "Models/Bowl.3mf",
-        "size": 132,
+        "size": 1713408,
         "url": "models/dog-bowl-lv/Models/Bowl.3mf"
       },
       {
         "rel": "Models/LV_bowl_and_logo.step",
-        "size": 133,
+        "size": 10984971,
         "url": "models/dog-bowl-lv/Models/LV_bowl_and_logo.step"
       },
       {
@@ -1397,7 +1397,7 @@
       },
       {
         "rel": "Source/source--eda50631ae.ai",
-        "size": 132,
+        "size": 1070672,
         "url": "models/dog-bowl-lv/Source/source--eda50631ae.ai"
       },
       {
@@ -1421,7 +1421,7 @@
         "url": "models/dog-bowl-lv/Source/voxel_fuse--4f229288e3.py"
       }
     ],
-    "bytes": 66336566
+    "bytes": 80105220
   },
   {
     "id": "doubao-figure",
@@ -2005,6 +2005,11 @@
         "url": "models/deepfish-figure/01_当前_v2_2026-11-15/README.md"
       },
       {
+        "rel": "01_当前_v2_2026-11-15/deepfish_current_v2_full.3mf",
+        "size": 126517519,
+        "url": "models/deepfish-figure/01_当前_v2_2026-11-15/deepfish_current_v2_full.3mf"
+      },
+      {
         "rel": "02_历史_v1_2026-11-14/README.md",
         "size": 476,
         "url": "models/deepfish-figure/02_历史_v1_2026-11-14/README.md"
@@ -2055,7 +2060,7 @@
         "url": "models/deepfish-figure/README.md"
       }
     ],
-    "bytes": 239570
+    "bytes": 126757089
   },
   {
     "id": "idea-027",
@@ -2847,6 +2852,26 @@
         "url": "models/snack-organizer/latest/QA/D-rear-signature.png"
       },
       {
+        "rel": "latest/QA/Frieren_Closed_Contours_Comparison.jpg",
+        "size": 283699,
+        "url": "models/snack-organizer/latest/QA/Frieren_Closed_Contours_Comparison.jpg"
+      },
+      {
+        "rel": "latest/QA/Frieren_Face_Comparison.jpg",
+        "size": 175119,
+        "url": "models/snack-organizer/latest/QA/Frieren_Face_Comparison.jpg"
+      },
+      {
+        "rel": "latest/QA/Frieren_STEP_Views.jpg",
+        "size": 81304,
+        "url": "models/snack-organizer/latest/QA/Frieren_STEP_Views.jpg"
+      },
+      {
+        "rel": "latest/QA/Frieren_Three_Faces_Compare.jpg",
+        "size": 211068,
+        "url": "models/snack-organizer/latest/QA/Frieren_Three_Faces_Compare.jpg"
+      },
+      {
         "rel": "latest/QA/Openwork/BO.png",
         "size": 9542,
         "url": "models/snack-organizer/latest/QA/Openwork/BO.png"
@@ -2855,6 +2880,16 @@
         "rel": "latest/QA/Openwork/DO.png",
         "size": 12989,
         "url": "models/snack-organizer/latest/QA/Openwork/DO.png"
+      },
+      {
+        "rel": "latest/QA/frieren-alignment.json",
+        "size": 474,
+        "url": "models/snack-organizer/latest/QA/frieren-alignment.json"
+      },
+      {
+        "rel": "latest/QA/frieren-geometry.json",
+        "size": 624,
+        "url": "models/snack-organizer/latest/QA/frieren-geometry.json"
       },
       {
         "rel": "latest/QA/geometry.json",
@@ -2870,6 +2905,41 @@
         "rel": "latest/QA/print-package.json",
         "size": 963,
         "url": "models/snack-organizer/latest/QA/print-package.json"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Contours/Frieren_Extracted_Contours.png",
+        "size": 838768,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Contours/Frieren_Extracted_Contours.png"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Contours/Frieren_front_Extracted.svg",
+        "size": 18405,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Contours/Frieren_front_Extracted.svg"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Contours/Frieren_left_Extracted.svg",
+        "size": 102335,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Contours/Frieren_left_Extracted.svg"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Contours/extract_source_contours.py",
+        "size": 4880,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Contours/extract_source_contours.py"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Contours/extraction.json",
+        "size": 363,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Contours/extraction.json"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Flower_Field_Side.png",
+        "size": 1726662,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Flower_Field_Side.png"
+      },
+      {
+        "rel": "latest/Reference/Frieren_Right_Provisional.png",
+        "size": 269065,
+        "url": "models/snack-organizer/latest/Reference/Frieren_Right_Provisional.png"
       },
       {
         "rel": "latest/STEP/BO_Pattern_Openwork_Assembly_REFERENCE.step",
@@ -2912,9 +2982,124 @@
         "url": "models/snack-organizer/latest/STEP/D_Snack_Bin.step"
       },
       {
+        "rel": "latest/STEP/Frieren_Flower_Field_Basket.step",
+        "size": 16898075,
+        "url": "models/snack-organizer/latest/STEP/Frieren_Flower_Field_Basket.step"
+      },
+      {
         "rel": "latest/STEP/Shared_Divider.step",
         "size": 9718,
         "url": "models/snack-organizer/latest/STEP/Shared_Divider.step"
+      },
+      {
+        "rel": "latest/Source/Frieren/README.md",
+        "size": 1866,
+        "url": "models/snack-organizer/latest/Source/Frieren/README.md"
+      },
+      {
+        "rel": "latest/Source/Frieren/build_shell.py",
+        "size": 1049,
+        "url": "models/snack-organizer/latest/Source/Frieren/build_shell.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/closed_board.py",
+        "size": 2459,
+        "url": "models/snack-organizer/latest/Source/Frieren/closed_board.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/closed_region_heights.json",
+        "size": 14981,
+        "url": "models/snack-organizer/latest/Source/Frieren/closed_region_heights.json"
+      },
+      {
+        "rel": "latest/Source/Frieren/closed_regions.py",
+        "size": 6202,
+        "url": "models/snack-organizer/latest/Source/Frieren/closed_regions.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/compare.py",
+        "size": 2359,
+        "url": "models/snack-organizer/latest/Source/Frieren/compare.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/corners.py",
+        "size": 832,
+        "url": "models/snack-organizer/latest/Source/Frieren/corners.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/finish_panels.py",
+        "size": 2200,
+        "url": "models/snack-organizer/latest/Source/Frieren/finish_panels.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/focus.py",
+        "size": 1773,
+        "url": "models/snack-organizer/latest/Source/Frieren/focus.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/freeform.py",
+        "size": 3622,
+        "url": "models/snack-organizer/latest/Source/Frieren/freeform.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/freeform_maps.json.gz",
+        "size": 491833,
+        "url": "models/snack-organizer/latest/Source/Frieren/freeform_maps.json.gz"
+      },
+      {
+        "rel": "latest/Source/Frieren/knot_sampling.py",
+        "size": 775,
+        "url": "models/snack-organizer/latest/Source/Frieren/knot_sampling.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/make_maps.py",
+        "size": 892,
+        "url": "models/snack-organizer/latest/Source/Frieren/make_maps.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/panels.py",
+        "size": 5378,
+        "url": "models/snack-organizer/latest/Source/Frieren/panels.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/portrait_ratio.py",
+        "size": 2058,
+        "url": "models/snack-organizer/latest/Source/Frieren/portrait_ratio.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/raster.cpp",
+        "size": 1402,
+        "url": "models/snack-organizer/latest/Source/Frieren/raster.cpp"
+      },
+      {
+        "rel": "latest/Source/Frieren/recover.py",
+        "size": 2195,
+        "url": "models/snack-organizer/latest/Source/Frieren/recover.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/render_actual.py",
+        "size": 2759,
+        "url": "models/snack-organizer/latest/Source/Frieren/render_actual.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/review.py",
+        "size": 3137,
+        "url": "models/snack-organizer/latest/Source/Frieren/review.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/sample_surface.py",
+        "size": 1986,
+        "url": "models/snack-organizer/latest/Source/Frieren/sample_surface.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/trace.py",
+        "size": 9057,
+        "url": "models/snack-organizer/latest/Source/Frieren/trace.py"
+      },
+      {
+        "rel": "latest/Source/Frieren/verify.py",
+        "size": 1163,
+        "url": "models/snack-organizer/latest/Source/Frieren/verify.py"
       },
       {
         "rel": "latest/Source/build.py",
@@ -2993,15 +3178,15 @@
       },
       {
         "rel": "latest/index.html",
-        "size": 35158235,
+        "size": 46958175,
         "url": "models/snack-organizer/latest/index.html"
       }
     ],
-    "bytes": 92674690,
+    "bytes": 125645449,
     "html": [
       {
         "rel": "models/snack-organizer/latest/index.html",
-        "size": 35158235,
+        "size": 46958175,
         "title": "国风零食栏 · 模型评审"
       }
     ]

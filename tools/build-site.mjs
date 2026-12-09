@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { execFileSync } from "node:child_process";
+import { formatValidation, validateModels } from "./validate-models.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const MODELS = path.join(ROOT, "models");
@@ -53,6 +54,27 @@ const shortLabel = (text, max = 40) => (text.length > max ? `${text.slice(0, max
 const enc = (rel) => rel.split("/").map(encodeURIComponent).join("/");
 const human = (n) => (n >= 1048576 ? `${(n / 1048576).toFixed(1)} MB` : `${Math.max(1, Math.round(n / 1024))} KB`);
 
+const LFS_POINTER_PREFIX = "version https://git-lfs.github.com/spec/v1";
+// LFS pointer 在未 smudge 的 checkout 里只有 ~130 B；有 size 行时用声明的真实大小，
+// 这样 models.json 在 CI / 干净 clone 与本地保持一致。
+function storedFileSize(abs) {
+  const stat = fs.statSync(abs);
+  if (stat.size > 1024) return stat.size;
+  let fd;
+  try {
+    fd = fs.openSync(abs, "r");
+    const head = Buffer.alloc(256);
+    const bytes = fs.readSync(fd, head, 0, head.length, 0);
+    const text = head.subarray(0, bytes).toString("utf8");
+    if (!text.startsWith(`${LFS_POINTER_PREFIX}\n`)) return stat.size;
+    const match = text.match(/^size (\d+)$/m);
+    if (!match) throw new Error(`LFS pointer missing size line: ${path.relative(ROOT, abs)}`);
+    return Number(match[1]);
+  } finally {
+    if (fd !== undefined) fs.closeSync(fd);
+  }
+}
+
 const tracked = new Set(execFileSync("git", ["ls-files", "-z"], {cwd: ROOT, encoding: "utf8"}).split("\0").filter(Boolean));
 const isTracked = (file) => tracked.has(path.relative(ROOT, file)) || tracked.has(path.relative(ROOT, fs.realpathSync(file)));
 const models = [];
@@ -68,16 +90,12 @@ for (const dir of fs.readdirSync(MODELS, { withFileTypes: true })) {
       && !(dir.name === "snack-organizer" && r === "latest/Source/review-template.html")
       && !(dir.name === "dog-bowl-lv" && r === "Design/bottom-personal-mark.png")
       && !(dir.name === "filament-spool" && !new Set(["index.html", "README.md", meta.cover, ...(meta.downloads ?? [])]).has(r)))
-    .map((r) => ({ rel: r, size: fs.statSync(path.join(abs, r)).size }));
-  const cover = meta.cover ? files.find(f => f.rel === meta.cover && isImage(f.rel)) : null;
-  if (meta.cover && !cover) throw new Error(`${dir.name}: cover is missing or untracked: ${meta.cover}`);
-  for (const rel of [...(meta.downloads ?? []), ...(meta.gallery ?? [])]) {
-    if (!files.some(f => f.rel === rel)) throw new Error(`${dir.name}: selected file is missing or untracked: ${rel}`);
-  }
+    .map((r) => ({ rel: r, size: storedFileSize(path.join(abs, r)) }));
   models.push({
     ...meta,
     dir: dir.name,
-    cover: cover ? `${dir.name}/${cover.rel}` : null,
+    // cover 在 models.json 里是 models/ 相对路径；gallery/downloads 相对模型目录。
+    cover: typeof meta.cover === "string" ? `${dir.name}/${meta.cover}` : null,
     files: files.map((f) => ({ ...f, url: `models/${dir.name}/${f.rel}` })),
     bytes: files.reduce((s, f) => s + f.size, 0),
   });
@@ -93,6 +111,17 @@ for (const m of models) {
   if (html.length) m.html = html;
 }
 const htmlAssets = models.flatMap((m) => (m.html ?? []).map((a) => ({ ...a, modelTitle: m.title })));
+
+// 生成物必须带上 files / bytes / html 后再跑校验，否则校验器看不到这些字段。
+// cover / gallery / downloads 的发布范围（只含 git 跟踪文件）也由同一份 validator 检查；
+// 失败直接退出，不写 models.json / index.html，也不进入部署。
+const validation = validateModels({ root: ROOT, entries: models });
+if (!validation.ok) {
+  console.error("模型元数据校验失败：");
+  console.error(formatValidation(validation));
+  process.exit(1);
+}
+console.log(formatValidation(validation));
 
 fs.writeFileSync(path.join(ROOT, "models.json"), JSON.stringify(models, null, 2));
 
