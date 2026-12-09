@@ -1,0 +1,205 @@
+{
+  "patches": [
+    [
+      310,
+      230,
+      340,
+      264
+    ],
+    [
+      351,
+      217,
+      382,
+      244
+    ],
+    [
+      381,
+      259,
+      406,
+      289
+    ],
+    [
+      335,
+      270,
+      369,
+      295
+    ]
+  ],
+  "panel_polygon": [
+    [
+      95,
+      148
+    ],
+    [
+      882,
+      113
+    ],
+    [
+      920,
+      416
+    ],
+    [
+      205,
+      431
+    ]
+  ],
+  "region": [
+    2362,
+    1918,
+    3974,
+    2759
+  ],
+  "coverage": 0.3438781132467201,
+  "calibration_max_reprojection_error_px": 5.706862715019488e-13,
+  "leave_one_patch_out": [
+    {
+      "pixels": 1328,
+      "bias_mm": 0.5710697642662881,
+      "mae_mm": 0.5981598000584324,
+      "p90_mm": 1.0783206725720154
+    },
+    {
+      "pixels": 1117,
+      "bias_mm": -0.6611829615581697,
+      "mae_mm": 0.6734278597540778,
+      "p90_mm": 1.1481710205968831
+    },
+    {
+      "pixels": 973,
+      "bias_mm": 0.7150392640858146,
+      "mae_mm": 0.7189205440153131,
+      "p90_mm": 1.193669041701572
+    },
+    {
+      "pixels": 1134,
+      "bias_mm": -0.39742266097783985,
+      "mae_mm": 0.44239604552169576,
+      "p90_mm": 0.8291569818279597
+    }
+  ],
+  "height_mm_p10_p50_p90": [
+    3.908909296754179,
+    62.175752858938644,
+    80.21567685736242
+  ],
+  "orientation_to_camera_xyz": [
+    -0.16387515093769303,
+    0.597138936280707,
+    -0.7852197308286984
+  ],
+  "geometry": "ETH3D independent laser scan, local signed height along substrate normal",
+  "license": "CC BY-NC-SA 4.0",
+  "source": "https://www.eth3d.net/datasets",
+  "dataset_paper": "https://www.eth3d.net/data/schoeps2017cvpr.pdf",
+  "group": "ETH3D-relief",
+  "image_id": "DSC_0436",
+  "not_used_for_training": true,
+  "photo_sha256": "26ece57fab635ccdc8566226cb7e5b47b4b6e892d5bee7e288c8426b0d9e6f7e",
+  "depth_sha256": "be240d2a06d05a22d4c407f6641a865b985172a08390ee8ca70cbb9f6c40328d",
+  "cameras_sha256": "d700220838a8b94287285a48f0ab3bbd4eb6dce0d9d305821dbf7db6ccf89c87",
+  "images_sha256": "45350086d4a04d11d6eb8075a14865a4d5f9e2a8d9b868dece4d9ccb587cd5a0",
+  "usable_panel_pixels": 215321,
+  "crop_input_size": [
+    960,
+    501
+  ],
+  "frozen_depth_anything": {
+    "checkpoint_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+    "prediction_array_sha256": "931dfd9103880611a971cf16349e0cdffb720fcf634b83bac2c649da54bb8954",
+    "pearson_after_background_subtraction": 0.4433751429354055,
+    "signed_agreement_at_abs_height_ge_10mm": 0.836078431372549,
+    "true_raised": 179775,
+    "true_recessed": 0,
+    "always_raised_agreement": 1.0,
+    "raised_recall": 0.836078431372549,
+    "recessed_recall": null,
+    "balanced_signed_accuracy": null,
+    "sign_metric_scope": "Broad-height direction only; not metric disparity or an STL accuracy score"
+  },
+  "frozen_intuition_native": {
+    "checkpoint_sha256": {
+      "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+      "detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+    },
+    "model_scope": "Frozen web-default Intuition Native on one original photograph; no real depths supplied to inference.",
+    "positive_control": "Scanned height compared against its own slopes yielded 1.0 for every nonempty group.",
+    "pair_scope": "Overlapping pixel pairs at fixed 8 original pixels; 3\u201330 mm scanned endpoint difference.",
+    "branch": {
+      "coarse": {
+        "pearson_unadjusted": -0.4437468131619602,
+        "pearson_after_background_subtraction": -0.5201306605589869,
+        "pearson_of_subtracted_ramp": 0.31140735092271876,
+        "horizontal_order": {
+          "rising": {
+            "pixel_pairs": 264,
+            "agreement": 0.16287878787878787
+          },
+          "falling": {
+            "pixel_pairs": 145,
+            "agreement": 0.9517241379310345
+          }
+        },
+        "vertical_order": {
+          "rising": {
+            "pixel_pairs": 4,
+            "agreement": 0.0
+          },
+          "falling": {
+            "pixel_pairs": 71,
+            "agreement": 0.8028169014084507
+          }
+        }
+      },
+      "correction": {
+        "pearson_unadjusted": 0.030518067249313614,
+        "pearson_after_background_subtraction": 0.054333864159552395,
+        "pearson_of_subtracted_ramp": -0.331179634791024,
+        "horizontal_order": {
+          "rising": {
+            "pixel_pairs": 264,
+            "agreement": 0.4962121212121212
+          },
+          "falling": {
+            "pixel_pairs": 145,
+            "agreement": 0.3724137931034483
+          }
+        },
+        "vertical_order": {
+          "rising": {
+            "pixel_pairs": 4,
+            "agreement": 0.5
+          },
+          "falling": {
+            "pixel_pairs": 71,
+            "agreement": 0.43661971830985913
+          }
+        }
+      },
+      "height": {
+        "pearson_unadjusted": -0.44204348661991794,
+        "pearson_after_background_subtraction": -0.5192001357751679,
+        "pearson_of_subtracted_ramp": 0.31134241978216803,
+        "horizontal_order": {
+          "rising": {
+            "pixel_pairs": 264,
+            "agreement": 0.2765151515151515
+          },
+          "falling": {
+            "pixel_pairs": 145,
+            "agreement": 0.7172413793103448
+          }
+        },
+        "vertical_order": {
+          "rising": {
+            "pixel_pairs": 4,
+            "agreement": 0.25
+          },
+          "falling": {
+            "pixel_pairs": 71,
+            "agreement": 0.6901408450704225
+          }
+        }
+      }
+    }
+  }
+}

@@ -13,9 +13,13 @@ parser.add_argument("output", type=Path, help="New report path")
 parser.add_argument("--write-rgb", type=Path, help="Save the unwarped RGB crop as an array for infer.py")
 parser.add_argument("--prediction", type=Path, help="Single-input Depth Anything disparity array on the crop")
 parser.add_argument("--weights", type=Path, help="Model checkpoint for report provenance")
+parser.add_argument("--native-prediction", type=Path, help="Intuition Native NPZ from the exact original crop")
+parser.add_argument("--native-weights", type=Path, nargs=2, metavar=("COARSE", "DETAIL"))
 args = parser.parse_args()
 if (args.prediction is None) != (args.weights is None):
     parser.error("--prediction and --weights are required together")
+if (args.native_prediction is None) != (args.native_weights is None):
+    parser.error("--native-prediction and --native-weights are required together")
 d = args.release
 def sha(path):
     with path.open("rb") as stream:
@@ -122,6 +126,74 @@ if args.prediction:
         balanced_signed_accuracy=None if correct_recessed is None else (correct_raised+correct_recessed)/2,
         sign_metric_scope="Broad-height direction only; not metric disparity or an STL accuracy score",
     )
+if args.native_prediction:
+    # Calibrated reference and fixed blank patches are identical to the original baseline.
+    field = np.stack([factor*u,factor*v,np.ones_like(u)],axis=-1)
+    background = np.zeros_like(valid)
+    for a,b,c,e in patches:
+        a,b,c,e = (round(q/s) for q in (a,b,c,e))
+        background[b:e,a:c] = True
+    background &= valid
+
+    def local_pair_directions(a, axis):
+        # Fixed eight original-pixel spacing. Score the order, not metric amplitude.
+        # Require every scan sample between the endpoints to be valid to avoid gaps.
+        step = 8
+        support = usable if axis == 1 else usable.T
+        t = z if axis == 1 else z.T
+        a = a if axis == 1 else a.T
+        ref_delta = t[:,step:] - t[:,:-step]
+        model_delta = a[:,step:] - a[:,:-step]
+        complete = np.lib.stride_tricks.sliding_window_view(support,step+1,axis=1).all(-1)
+        enough = complete & (abs(ref_delta)>=3) & (abs(ref_delta)<=30)
+        data = {}
+        for label,sign in (("rising",1),("falling",-1)):
+            m = enough & (sign*ref_delta>0)
+            data[label] = {"pixel_pairs":int(m.sum()),
+                           "agreement":float(np.mean(sign*model_delta[m]>0)) if m.any() else None}
+        return data
+
+    with np.load(args.native_prediction,allow_pickle=False) as result:
+        rgb=result["rgb"]
+        if rgb.shape!=(*crop.size[::-1],3) and rgb.shape!=(3,*crop.size[::-1]):
+            raise ValueError("Expected RGB at the unchanged input crop resolution")
+        if rgb.shape[0]==3:
+            rgb=rgb.transpose(1,2,0)
+        # Check the channel data are the actual RGB crop, not a rerender or a different source.
+        actual=np.asarray(crop,dtype=np.float32)/255
+        if not np.allclose(rgb,actual,atol=7e-4,rtol=0):
+            raise ValueError("Native predictions do not reference these original crop pixels")
+        coarse,delta,full=[np.asarray(result[k],dtype=np.float32) for k in ("coarse","correction","height")]
+        if any(a.shape!=crop.size[::-1] or not np.isfinite(a).all() for a in (coarse,delta,full)):
+            raise ValueError("Native field shape or finite values do not match the crop")
+        if not np.allclose(coarse+delta,full,atol=1e-6):
+            raise ValueError("Combined prediction must equal coarse plus detail")
+    for axis in (0,1):
+        for control in local_pair_directions(z,axis).values():
+            if control["pixel_pairs"] and control["agreement"] != 1:
+                raise ValueError("Signed pair positive control failed")
+    native_info={
+        "checkpoint_sha256":dict(zip(("coarse","detail"),map(sha,args.native_weights))),
+        "model_scope":"Frozen web-default Intuition Native on one original photograph; no real depths supplied to inference.",
+        "positive_control": "Scanned height compared against its own slopes yielded 1.0 for every nonempty group.",
+        "pair_scope":"Overlapping pixel pairs at fixed 8 original pixels; 3–30 mm scanned endpoint difference.",
+        "branch":{},
+    }
+    for label,p in zip(("coarse","correction","height"),(coarse,delta,full)):
+        resized=np.asarray(Image.fromarray(p).resize((x1-x0,y1-y0),Image.Resampling.BILINEAR))
+        residual=resized-field@np.linalg.lstsq(field[background],resized[background],rcond=None)[0]
+        planar=resized-residual
+        raw_corr=float(np.corrcoef(z[usable],resized[usable])[0,1])
+        tilt_corr=float(np.corrcoef(z[usable],planar[usable])[0,1]) if np.std(planar[usable])>1e-12 else None
+        native_info["branch"][label]={
+          "pearson_unadjusted":raw_corr,
+          "pearson_after_background_subtraction":float(np.corrcoef(z[usable],residual[usable])[0,1]),
+          "pearson_of_subtracted_ramp":tilt_corr,
+          "horizontal_order":local_pair_directions(residual,1),
+          "vertical_order":local_pair_directions(residual,0),
+        }
+    out["frozen_intuition_native"]=native_info
+
 with args.output.open("x") as stream:
     stream.write(json.dumps(out,indent=2)+"\n")
 print(json.dumps(out,indent=2))

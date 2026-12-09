@@ -455,3 +455,9 @@ Frozen combined prediction ranked the measured raised chess piece below both fla
 使用 [Digne 等的原始坐标扫描](https://www.ipol.im/pub/art/2011/dalmm_ps/revisions/2011-09-27/dalmm.html#anubis-bas-relief)（数据 CC BY 3.0，原始文件不入仓）。Python 3.11+ / NumPy：`python scripts/screen_farman_anubis.py scan.tar.gz report.json`。原始 12 道正面扫描按奇偶点拆分取样，0.25 mm 网格；两半是同一套扫描，不是独立测量。以水平两侧等距的扫描样本去除局部倾斜，要求两半均有至少 0.10 mm 的同向起伏，再模拟各个方向在指定半径内的局部平移。像素数不是刻槽数量。
 
 [可复现结果](farman-anubis-registration-sensitivity-v1.json)：在裙褶区用 ±1 mm 肩点时，名义 788 个凹槽采样像素在模拟 1 mm 错位时无一始终保持凹形，577 个在某些偏移下甚至呈凸起。±3 mm 肩点时，同一裙褶窗在 1 mm 偏移下仍有 328 个稳定凹形与 345 个稳定凸形采样像素；头饰同尺度只余 5 个稳定凹形采样像素。疑似平坦区没有过阈值的同向局部起伏，但尚未确认实拍颜色对照。现阶段只考虑将较宽裙褶用于首轮照片验证；细头饰和窄槽必须先改善实拍对准。这里只验证扫描标签是否对位移稳健，不证明照片已经配准或模型更准确，权重不变。
+
+#### 同一张石刻原图：默认模型粗形方向复核
+
+沿用 ETH3D DSC_0436 的原图、独立扫描、裁剪和底面参考。把 `panel-rgb.npy` 按原像素转成无损 PNG；用 `./relief intuition-native INPUT.png OUT.npz checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors`，再给前述评分命令加 `--native-prediction OUT.npz --native-weights checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors`。程序核对预测输入原像素及粗形加细纹等于输出，原命令不变。
+
+[报告](eth3d-relief-native-branches-v1.json)：减去平面区域的估计斜坡后，冻结 Depth Anything 相关系数 +0.443；网页默认 Intuition Native 粗形 −0.520、合成 −0.519（不减斜坡时合成也为负，−0.442）。细纹支路单独 +0.054，未修复粗形。固定间距且不跨缺测的水平像素对中，默认模型对上升／下降方向分别判对约 28%／72%，整体反号不能同时改进两组。竖直方向只有 4 对上升点，不作归纳。单场景不证明其他题材、毫米深度或 STL 精度；不改默认模型。
