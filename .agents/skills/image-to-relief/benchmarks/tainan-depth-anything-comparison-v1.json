@@ -1,0 +1,151 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.22047335",
+  "source_license": "CC-BY-4.0",
+  "geometry_sha256": "62a5edf40627449e2a56418ecf15d3e3400e60678d9de0c5836c2455cf412fcb",
+  "affine_sha256": "c5d113c8de3baabd1aa170a5d9ea14c9086de6f2bb1b16434553508c77f1bce4",
+  "registration_sha256": "f972e2f4ed413dd5e43f5b378e1ed77115416fa9ac8cb5df1a3c2a2581824842",
+  "checkpoint_sha256": {
+    "coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "object_count": 1,
+  "capture_count": 2,
+  "fixed_support_pixels": 101288,
+  "band_gaussian_sigmas_roi_px": [
+    25,
+    80
+  ],
+  "registration_offsets_comparison_px": [
+    [
+      0,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      -7,
+      0
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      -7
+    ]
+  ],
+  "controls_truth_negated_and_flat_signed_cosines": [
+    1,
+    -1,
+    0
+  ],
+  "scope": "Unsigned broad geometry agreement only; scan PCA sign unverified. Fixed offsets are a sensitivity probe, not an error model.",
+  "results": {
+    "DSC04102": {
+      "original_sha256": "c33f68417eaf6f003269c93750525280e7370a4e7ec44242f7df37a1659e3c46",
+      "prediction_sha256": "684d7105ea89dce195468e3f670da27f6c28181ce10b141ae03e9e1c4bbf11b5",
+      "unsigned_cosine_by_offset": {
+        "0,0": {
+          "coarse": 0.016350852868094855,
+          "correction": 0.10088323676794812,
+          "prior": 0.8292143744161047,
+          "height": 0.02383911302427473
+        },
+        "7,0": {
+          "coarse": 0.004342634222711504,
+          "correction": 0.1581133955046698,
+          "prior": 0.8532157410450742,
+          "height": 0.007111325870377797
+        },
+        "-7,0": {
+          "coarse": 0.03777970772486535,
+          "correction": 0.04670135778284666,
+          "prior": 0.7864968285388989,
+          "height": 0.04128533066725739
+        },
+        "0,7": {
+          "coarse": 0.02385496863272916,
+          "correction": 0.18358532682053924,
+          "prior": 0.8608854295965837,
+          "height": 0.03722540828072704
+        },
+        "0,-7": {
+          "coarse": 0.009433007534015955,
+          "correction": 0.009201935295648861,
+          "prior": 0.779965876575494,
+          "height": 0.01015032968018993
+        }
+      },
+      "full_minus_coarse_over_offsets": [
+        0.0007173221461739751,
+        0.013370439647997879
+      ],
+      "prior_prediction_array_sha256": "d80cca3fe92930099db555afb7cf7e2780618a73f0a76fff7cc06cbeb5931399",
+      "prior_minus_native_height_over_offsets": [
+        0.7452114978716415,
+        0.8461044151746965
+      ]
+    },
+    "DSC04147": {
+      "original_sha256": "e1ab0930d27ba0007c43cff9fc74e9d9959b82c188980bd00acb4150b1287fc2",
+      "prediction_sha256": "c9f38acae1189b38063610f6bc95ecb3d6204066a705877566db2c69fa4c8544",
+      "unsigned_cosine_by_offset": {
+        "0,0": {
+          "coarse": 0.01314032004973474,
+          "correction": 0.29641854799821804,
+          "prior": 0.7207570881643363,
+          "height": 0.026422424858423665
+        },
+        "7,0": {
+          "coarse": 0.007204696881047987,
+          "correction": 0.31715892180814587,
+          "prior": 0.7603580842337846,
+          "height": 0.0066566535550109975
+        },
+        "-7,0": {
+          "coarse": 0.03454967868709265,
+          "correction": 0.2689863558379337,
+          "prior": 0.6577203355158232,
+          "height": 0.04692267116183646
+        },
+        "0,7": {
+          "coarse": 0.020412120906918397,
+          "correction": 0.3385365651573449,
+          "prior": 0.7780948984184959,
+          "height": 0.0352626037258527
+        },
+        "0,-7": {
+          "coarse": 0.006587365626070322,
+          "correction": 0.2180055056303573,
+          "prior": 0.6465343309584741,
+          "height": 0.016424637141782637
+        }
+      },
+      "full_minus_coarse_over_offsets": [
+        -0.0005480433260369897,
+        0.014850482818934304
+      ],
+      "prior_prediction_array_sha256": "70f2f0e28e8227ee4dabd0f8ed43ebd189d80437b8a8942d98e5f6b04ce106e9",
+      "prior_minus_native_height_over_offsets": [
+        0.6107976643539867,
+        0.7537014306787736
+      ]
+    }
+  },
+  "nominal_cross_capture_signed_cosine": {
+    "coarse": 0.9994931367828996,
+    "correction": 0.7917227361949397,
+    "prior": 0.9313173635550254,
+    "height": 0.9984324694863725
+  },
+  "frozen_prior": {
+    "source": "https://github.com/DepthAnything/Depth-Anything-V2",
+    "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+    "config_sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+    "resolution": 720,
+    "scope": "Uncalibrated prediction, not a coarse branch swap or an STL result."
+  }
+}

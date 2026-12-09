@@ -484,3 +484,12 @@ done
 ```
 
 [Results and provenance](tainan-native-height-v1.json): nominal unsigned slope cosine is 0.016 / 0.013 for coarse, 0.101 / 0.296 for detail alone, and 0.024 / 0.026 for the sum (DSC04102 / DSC04147, respectively). The combined model still has almost no agreement with measured broad shape even though its two predictions agree with each other at 0.998 (signed cosine). Small gains from the detail branch do not recover the shape; the second capture's gain even changes sign under an alignment offset. Thus cross-capture consistency by itself is a poor acceptance gate on this real object. This is not a new model, a print-fidelity score, or proof that paint caused the error. No default weights or STL behavior changed.
+
+**Frozen general-depth comparison.** To rule out a failure shared by all single-image estimators, rerun the same Tainan masks and offsets with the frozen [Depth Anything V2 Small](https://github.com/DepthAnything/Depth-Anything-V2#license) model scored as an additional candidate. No blending, sign choice, or scale fitting occurs. The prior reads the same EXIF-corrected, verified RGB as the native branch; the inference worker alone downsamples to the requested 720 px maximum edge (rounded to the network patch size).
+
+```sh
+"$G" scripts/benchmark_tainan_native.py "$DATA" "$OUT" "$OUT/with-prior.json" \
+  --prior-model .runtime/model --inference-python "$I" --prior-device mps
+```
+
+[Comparison results](tainan-depth-anything-comparison-v1.json): the prior scores 0.829 / 0.721 at the nominal alignment versus 0.024 / 0.026 for the native sum. Across the fixed offsets, the gain over native is at least 0.745 / 0.611. This shows that substantially better broad geometry is observable from each photo independently on this case. It does not establish concavity or metric depth because the score is unsigned, and this is one carved object. Keep the original app default: the same frozen prior failed the signed Hannover narrow-groove test. Use signed controls to qualify any later coarse-branch integration.
