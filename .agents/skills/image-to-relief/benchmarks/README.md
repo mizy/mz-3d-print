@@ -506,3 +506,16 @@ G="$(cat .runtime/geometry-python)"
 ```
 
 [Results](frozen-prior-bands-v1.json): on the ETH3D stone panel, signed relief-height correlation to the scan is +0.443 for raw disparity, −0.024 for the coarse average, and +0.442 for the complementary band, after each input has the same substrate reference fitted and removed. This panel's thresholded subset contains raised pixels only; the correlation is not a two-class concavity test. On the two Hannover steel objects all three outputs still give 0/105 and 0/425 negative groove-core calls. Width-relative blur can therefore discard the geometry signal on a real carved panel without fixing the sign of true narrow grooves. The cutoff remains a training result, not a deployment rule. No model, STL generation, or default settings changed.
+
+### Hannover: separate controlled cropping from magnification
+
+Using the two previously pinned Hannover specimens and scoring windows, compare the frozen Depth Anything V2 Small full frame at requested 720 and 1024 px, an oracle crop at nearly the same effective input pixel scale as the full 720 frame, and the same crop at 720 px. Take the crop as the bounding rectangle of every original scoring window plus fixed 32 × 24 px margins, clamped to frame bounds, without choosing a crop after inspecting the predictions. This changes the available context and, in the magnified run, the input resolution; patch rounding prevents a perfectly matched resampling scale.
+
+```sh
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_hannover_crop_context.py .runtime/hannover-signed-profiles-v1 \
+  .runtime/model /tmp/hannover-crop-context.json --inference-python "$I"
+```
+
+[Results](hannover-crop-context-v1.json): all four modes remained at **0/105** and **0/425** negative core calls on the two real cuts, including a greater than twofold increase in input pixels per original pixel along each dimension for JC-Rillen versus full 720. Window-based AUC remained 0 except one value of 0.0024 after matched-scale cropping. Therefore crop/scale alone was not a fix in these two specimens. This is not a claim about every crop, other depth networks, or final STL geometry. No weights or defaults changed.

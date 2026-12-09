@@ -1,0 +1,147 @@
+{
+  "source": "https://doi.org/10.25835/pngok8op",
+  "weights_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "fixture_sha256": "37e117e79ebe28ec55a1e1dd2e381df1d28f9567df898e8b4c55d6341f0ea05a",
+  "model_config_sha256": "c56698d3643dde1f83ea2212759e6b31a22b8f827246a36dd007ee8a22b3ff75",
+  "device": "mps",
+  "crop_padding_xy_original_px": [
+    32,
+    24
+  ],
+  "reference_min_cut_mm": 0.01,
+  "scope": "Pre-existing profile windows define an oracle crop. RGB alone enters each inference. Scale/context interventions supplement whole-frame controls; not a production cropper.",
+  "results": {
+    "JC-Kerbe": {
+      "crop_xyxy": [
+        88,
+        146,
+        967,
+        590
+      ],
+      "source_rgb_sha256": "5bd8e56f432023a1d7317737b352ba8cffa27ad2f05c0a67ceee78d1393fea01",
+      "scan_sha256": "0a0c5e195b948655a6beb9c2e6093eb15ad4540fdb7a228644f9c655a44e70c0",
+      "frozen_full_720_prediction_sha256": "c66c375e38964dd354f619238c6a136fe24182192ee912080c8c52bc91be3e21",
+      "scored_profiles": 105,
+      "cases": {
+        "full_720": {
+          "input_resolution_hw": [
+            546,
+            714
+          ],
+          "input_scale_xy": [
+            0.697265625,
+            0.7109375
+          ],
+          "prediction_array_sha256": "edd54d2409ae2182d55cb827aba2f24c9abca2f249717fd4bc6fd8294c3069e5",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "full_1024": {
+          "input_resolution_hw": [
+            770,
+            1022
+          ],
+          "input_scale_xy": [
+            0.998046875,
+            1.0026041666666667
+          ],
+          "prediction_array_sha256": "7c1036bb23553c66b8c48157b2c330b20f4a59a85c7167d93e68acd05bbabe7f",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "crop_matched_scale": {
+          "input_resolution_hw": [
+            308,
+            616
+          ],
+          "input_scale_xy": [
+            0.7007963594994312,
+            0.6936936936936937
+          ],
+          "prediction_array_sha256": "05da125db2ff90e9ebab454a0476165f07aada9bc5eb923a72dfbdddffe87806",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0023411962187472393
+        },
+        "crop_720": {
+          "input_resolution_hw": [
+            364,
+            714
+          ],
+          "input_scale_xy": [
+            0.8122866894197952,
+            0.8198198198198198
+          ],
+          "prediction_array_sha256": "8e5e50524d65dfb84defc40da124900e5520d9c302100c43c140aceac594401c",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        }
+      }
+    },
+    "JC-Rillen": {
+      "crop_xyxy": [
+        290,
+        151,
+        684,
+        624
+      ],
+      "source_rgb_sha256": "53c9dc41c2a1ad3305429b51026a4686b4ab27e01e1c1e94be7e485e60bb47b6",
+      "scan_sha256": "853b99be293ca27c387c1b90bdad32fe207b73a82e2004ba22cb09811ceda70a",
+      "frozen_full_720_prediction_sha256": "ddeb020bde07cdc13c4a520d96f89a8cd89c9ec18845a92d17e8f12681cba0d1",
+      "scored_profiles": 425,
+      "cases": {
+        "full_720": {
+          "input_resolution_hw": [
+            546,
+            714
+          ],
+          "input_scale_xy": [
+            0.697265625,
+            0.7109375
+          ],
+          "prediction_array_sha256": "0bd77629868c65664404b63c110b64db0e354f39ca8115b31f6b40be286ca35d",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "full_1024": {
+          "input_resolution_hw": [
+            770,
+            1022
+          ],
+          "input_scale_xy": [
+            0.998046875,
+            1.0026041666666667
+          ],
+          "prediction_array_sha256": "76473eb6dbffae56079e3b9dedc2cf1774d3f76819b087e656e2e04aff50323e",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "crop_matched_scale": {
+          "input_resolution_hw": [
+            336,
+            280
+          ],
+          "input_scale_xy": [
+            0.7106598984771574,
+            0.7103594080338267
+          ],
+          "prediction_array_sha256": "08ae17c59acc10b1a6d2eeb83a44779b63f4ab1da87ea49e6522f5defe53340d",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "crop_720": {
+          "input_resolution_hw": [
+            714,
+            602
+          ],
+          "input_scale_xy": [
+            1.5279187817258884,
+            1.5095137420718816
+          ],
+          "prediction_array_sha256": "22ca101bec2c0d777c6f79681d019e85bd6f5d843b0bb46b9ebc53de05c69abd",
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        }
+      }
+    }
+  }
+}
