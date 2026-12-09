@@ -1,0 +1,91 @@
+{
+  "checkpoint_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "training_scale_evidence_sha256": "1d83c09c7ed7e197567c884152fe9912327bf8b55dec174d7dfae616daed7c85",
+  "window_fraction_of_image_width": 0.18055555555555555,
+  "retrained": false,
+  "polarity_changed": false,
+  "geometry_scope": "One raised-dominated stone panel plus two distinct steel specimens; no absolute relief calibration or STL promotion.",
+  "sources": [
+    "https://www.eth3d.net/datasets",
+    "https://doi.org/10.25835/pngok8op"
+  ],
+  "hannover": {
+    "JC-Kerbe": {
+      "window_px": 185,
+      "coarse_label_scope": "Relative geometry, no fitted scaling",
+      "scan_npy_sha256": "0a0c5e195b948655a6beb9c2e6093eb15ad4540fdb7a228644f9c655a44e70c0",
+      "prediction_npy_sha256": "c66c375e38964dd354f619238c6a136fe24182192ee912080c8c52bc91be3e21",
+      "results": {
+        "raw": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "coarse": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "detail": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        }
+      },
+      "scored_profiles": 105,
+      "scan_oracle": {
+        "correct_negative_core_count": 105,
+        "mean_within_profile_auc": 0.982693921724534
+      }
+    },
+    "JC-Rillen": {
+      "window_px": 185,
+      "coarse_label_scope": "Relative geometry, no fitted scaling",
+      "scan_npy_sha256": "853b99be293ca27c387c1b90bdad32fe207b73a82e2004ba22cb09811ceda70a",
+      "prediction_npy_sha256": "ddeb020bde07cdc13c4a520d96f89a8cd89c9ec18845a92d17e8f12681cba0d1",
+      "results": {
+        "raw": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "coarse": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 0.0
+        },
+        "detail": {
+          "correct_negative_core_count": 0,
+          "mean_within_profile_auc": 9.411764705882354e-06
+        }
+      },
+      "scored_profiles": 425,
+      "scan_oracle": {
+        "correct_negative_core_count": 425,
+        "mean_within_profile_auc": 1.0
+      }
+    }
+  },
+  "eth3d": {
+    "window_px": 173,
+    "input_prediction_sha256": "931dfd9103880611a971cf16349e0cdffb720fcf634b83bac2c649da54bb8954",
+    "results": {
+      "raw": {
+        "pearson_after_background_subtraction": 0.4433751429354055,
+        "true_raised": 179775,
+        "true_recessed": 0,
+        "raised_recall": 0.836078431372549,
+        "always_raised_agreement": 1.0
+      },
+      "coarse": {
+        "pearson_after_background_subtraction": -0.024060225748312986,
+        "true_raised": 179775,
+        "true_recessed": 0,
+        "raised_recall": 0.6797385620915033,
+        "always_raised_agreement": 1.0
+      },
+      "detail": {
+        "pearson_after_background_subtraction": 0.4420696211386143,
+        "true_raised": 179775,
+        "true_recessed": 0,
+        "raised_recall": 0.6273564177444028,
+        "always_raised_agreement": 1.0
+      }
+    }
+  }
+}

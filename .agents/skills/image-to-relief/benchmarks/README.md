@@ -493,3 +493,16 @@ done
 ```
 
 [Comparison results](tainan-depth-anything-comparison-v1.json): the prior scores 0.829 / 0.721 at the nominal alignment versus 0.024 / 0.026 for the native sum. Across the fixed offsets, the gain over native is at least 0.745 / 0.611. This shows that substantially better broad geometry is observable from each photo independently on this case. It does not establish concavity or metric depth because the score is unsigned, and this is one carved object. Keep the original app default: the same frozen prior failed the signed Hannover narrow-groove test. Use signed controls to qualify any later coarse-branch integration.
+
+### Frozen relative-depth scale transfer: keep coarse and detail separate
+
+Test the box averaging window already selected **on training groups** in [the scale experiment](real-scan-prior-scale-v1.json): nearest odd window at 13/72 of image width, omitting padding from the average. On frozen Depth Anything Small outputs, score raw disparity, the coarse average, and the complementary subtraction separately. No scale sweep, polarity flip, or fit to the three test objects. This isolates the effect of the window; it is not the full learned correction model.
+
+```sh
+G="$(cat .runtime/geometry-python)"
+"$G" scripts/benchmark_frozen_prior_bands.py \
+  .runtime/eth3d-relief-v1 .runtime/hannover-signed-profiles-v1 \
+  .runtime/model/model.safetensors /tmp/frozen-prior-bands.json
+```
+
+[Results](frozen-prior-bands-v1.json): on the ETH3D stone panel, signed relief-height correlation to the scan is +0.443 for raw disparity, −0.024 for the coarse average, and +0.442 for the complementary band, after each input has the same substrate reference fitted and removed. This panel's thresholded subset contains raised pixels only; the correlation is not a two-class concavity test. On the two Hannover steel objects all three outputs still give 0/105 and 0/425 negative groove-core calls. Width-relative blur can therefore discard the geometry signal on a real carved panel without fixing the sign of true narrow grooves. The cutoff remains a training result, not a deployment rule. No model, STL generation, or default settings changed.
