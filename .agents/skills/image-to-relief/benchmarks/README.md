@@ -413,3 +413,16 @@ done
 ```
 
 刻痕和窄槽分别有 105 和 425 行进入剖面筛选（算法与上一节不同，不能直接比较行数）。冻结基线两件都是 0 行方向正确；沿行去倾斜后，模型仍将槽芯排为凸起，AUC 均为 0.0；诊断性反号后均为 1.0。扫描自身 AUC 为 0.983 和 1.0。这两件试件并不证明任意浅槽都会反向，也不支持全局反号：ETH3D 人物凸刻基准的相关系数会由 +0.443 变为 −0.443。下一步需要同尺度真实凸纹和无起伏的涂色对照约束局部修正，不更新推理或 STL 默认行为。
+
+#### 网页默认模型：拆开看粗形和细纹
+
+同一实测窗口直接复测本机网页的 Intuition Native 权重。原始 RGB 无损封装为 PNG，保持 1024 × 768；评分独立读取扫描，以及粗形、细纹修正及两者之和。没有用这些试件调参。
+
+```sh
+D=.runtime/hannover-signed-profiles-v1
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+"$G" scripts/benchmark_hannover_native.py "$D" benchmarks/hannover-native-signed-v1.json --inference-python "$I"
+```
+
+[报告](hannover-native-signed-v1.json)：刻痕及窄槽的粗形都判对 0 行；完整预测分别判对 0/105、11/425 行，局部 AUC 为 0.153、0.227。细纹支路单独评分约 0.49，接近随机，不能独立纠正粗形的方向。下一步应测带几何证据的有符号中尺度修正，同时继续用真实凸起和无起伏的颜色对照约束；不把「统一反号」当修复。不修改模型权重、STL 或原晋级门槛。
