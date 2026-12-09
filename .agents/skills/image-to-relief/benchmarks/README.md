@@ -443,3 +443,9 @@ done
 ```
 
 [报告](middlebury-chess-native-contrast-v1.json)：校准相机三维坐标拟合平面，五处拟合区不包含三个留出区。实测暗格和亮格分别距平面 −0.24、+0.19 mm；真实上凸棋子 +18.97 mm。默认模型在非闪光的实拍把棋子排得比两块棋盘都低，闪光实拍才排对；暗格在两张图中都预测比亮格高，符号与实测微小差异相反。闪光图色差的预测幅度 0.0147，已经略大于棋子超过两格的幅度 0.0138（均为模型相对值，并非 mm）。该单场景可用于大尺度对照，不是纯涂漆、严格亚像素配准或打印精度门槛；两张照片不当成独立场景。未改默认权重。
+
+### Middlebury chess1: five exposures at fixed ambient L0
+
+[Same scene and left camera, official exposure originals](https://vision.middlebury.edu/stereo/data/scenes2021/data/chess1/ambient/L0/), named locally `l0-e0.png` through `l0-e4.png`. Exposure e2 is byte-identical to the original default image. Generate corresponding NPZ files with `./relief intuition-native IMAGE OUTPUT checkpoints/native-coarse.safetensors checkpoints/native-detail.safetensors`, then run `scripts/benchmark_middlebury_chess.py DATA REPORT --exposure-series` with the geometry Python. The original no-flag report is unchanged.
+
+Frozen combined prediction ranked the measured raised chess piece below both flat-tile controls at all five ambient exposures. The three locally unclipped exposures e0–e2 retain the same incorrect sign, while the previously tested flash photo ranks it correctly. Changing exposure alone did not recover the raised feature on this single scene; this does not establish which flash-dependent cue is responsible. The false tile contrast weakens and changes sign at e4, but that exposure clips at least one channel for 38–41% of the tile probe pixels and has up to one pixel of local registration discrepancy. Do not treat this as a corrected geometry result or fit model settings against these held probes. No weights or default settings changed.
