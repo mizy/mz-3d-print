@@ -4,7 +4,9 @@ const status = byId('status'), generate = byId('generate'), source = byId('sourc
 const fallback = byId('placeholder');
 const modes = [...document.querySelectorAll('[data-mode]')];
 const heightLegend = byId('height-legend'), contourLegend = byId('contour-legend'), step = byId('step');
-let viewer, viewerLib, inputUrl, requestInFlight = false;
+let viewer, viewerLib, inputUrl, requestInFlight = false, selection = 0;
+const resultSource = byId('result-source'), resultInput = byId('result-input');
+const resultLinks = ['download', 'height', 'qa'];
 let mode = 'height', modeToken = 0, lightSign = 1;
 const lightControls = byId('light-controls');
 const number = x => Number(x.toFixed(3));
@@ -14,13 +16,32 @@ function update(text, error=false) {
   status.textContent = text;
   status.dataset.error = error ? 'true' : 'false';
 }
-file.addEventListener('change', () => {
-  if (inputUrl) URL.revokeObjectURL(inputUrl);
-  source.hidden = !file.files.length;
-  if (file.files.length) {
-    inputUrl = URL.createObjectURL(file.files[0]);
-    source.src = inputUrl;
+function clearResult() {
+  ++modeToken;
+  for (const key of resultLinks) {
+    byId(key).hidden = true;
+    byId(key).removeAttribute('href');
   }
+  for (const id of ['comparison', 'controls', 'height-legend', 'contour-legend', 'light-controls', 'viewer', 'result-input']) {
+    byId(id).hidden = true;
+  }
+  byId('comparison').open = false;
+  byId('shade').removeAttribute('src');
+  byId('result-original').removeAttribute('src');
+  resultSource.textContent = '';
+  canvas.dataset.meshLoaded = 'false';
+  fallback.hidden = false;
+  fallback.textContent = file.files.length ? '生成后，在这里查看模型。' : '选图后，在这里查看模型。';
+}
+file.addEventListener('change', () => {
+  ++selection;
+  clearResult();
+  if (inputUrl) URL.revokeObjectURL(inputUrl);
+  source.removeAttribute('src');
+  inputUrl = file.files.length ? URL.createObjectURL(file.files[0]) : undefined;
+  source.hidden = !inputUrl;
+  if (inputUrl) source.src = inputUrl;
+  update(requestInFlight ? '上一张仍在处理，完成后可以生成新图片。' : '');
 });
 function setInspectionLabels(range) {
   byId('height-low').textContent = signed(range.lo);
@@ -31,7 +52,7 @@ function setInspectionLabels(range) {
   }
 }
 async function setMode(next) {
-  if (requestInFlight && canvas.dataset.meshLoaded !== 'true') return;
+  if (!viewer || canvas.dataset.meshLoaded !== 'true') return;
   const token = ++modeToken;
   await viewerLib.reliefMode(viewer, next, Number(step.value), lightSign);
   if (token !== modeToken) return;
@@ -60,10 +81,13 @@ byId('fit').onclick = () => viewer?.stage.fitToActive();
 form.addEventListener('submit', async event => {
   event.preventDefault();
   if (generate.disabled || !file.files.length) return;
-  const image = file.files[0];
+  const image = file.files[0], revision = selection, originalUrl = inputUrl;
+  const current = () => revision === selection;
+  clearResult();
   if (image.size > 20 * 1024 * 1024) return update('图片大小应在 20 MB 以内。', true);
   const params = new URLSearchParams();
   for (const [key, val] of new FormData(form)) if (key !== 'file') params.set(key, val);
+  const modelLabel = form.elements.model.selectedOptions[0].textContent.trim();
   requestInFlight = true;
   generate.disabled = true;
   generate.textContent = '正在预测…';
@@ -71,8 +95,12 @@ form.addEventListener('submit', async event => {
   try {
     const res = await fetch('/predict?' + params, {method:'POST', headers:{'X-Relief-Local':'1'}, body:image});
     const result = await res.json();
+    if (!current()) return;
     if (!res.ok) throw Error(result.error ?? '预测失败');
-    for (const key of ['download','height','qa']) {
+    resultSource.textContent = '本次输入：' + image.name + ' · ' + modelLabel;
+    byId('result-original').src = originalUrl;
+    resultInput.hidden = false;
+    for (const key of resultLinks) {
       byId(key).href = result[key === 'download' ? 'stl' : key];
       byId(key).hidden = false;
     }
@@ -85,6 +113,10 @@ form.addEventListener('submit', async event => {
       heightLegend.hidden = true;
       contourLegend.hidden = true;
       lightControls.hidden = true;
+      if (viewer) {
+        viewerLib.releaseReliefInspection(viewer);
+        viewer.clear();
+      }
       canvas.hidden = false;
       fallback.hidden = true;
       if (!viewer) {
@@ -93,12 +125,13 @@ form.addEventListener('submit', async event => {
         viewer.stage.setGridVisible(false);
         viewer.stage.setProjection('orthographic');
       }
+      if (!current()) return;
       const response = await fetch(result.stl);
       if (!response.ok) throw Error('STL unavailable');
       const stl = new File([await response.blob()], 'relief.stl', {type:'model/stl'});
-      viewerLib.releaseReliefInspection(viewer);
-      viewer.clear();
+      if (!current()) return;
       await viewer.load(stl);
+      if (!current()) return;
       let reference = result.reference_z_mm;
       if (!Number.isFinite(reference)) {
         const check = await fetch(result.qa);
@@ -106,17 +139,20 @@ form.addEventListener('submit', async event => {
         const qa = await check.json();
         reference = qa.native_mapping?.nominal_plane_z_mm ?? qa.base_mm;
       }
+      if (!current()) return;
       const range = viewerLib.prepareReliefInspection(viewer,reference);
       setInspectionLabels(range);
       viewer.stage.setStandardView('front',false);
       canvas.dataset.renderer = viewer.backend;
-      requestInFlight = false;
-      await setMode(mode);
       canvas.dataset.meshLoaded = 'true';
+      await setMode(mode);
+      if (!current()) return;
       byId('controls').hidden = false;
       const span = range.hi - range.lo;
       update(line + ' · 表面起伏 ' + number(span) + ' mm');
     } catch (error) {
+      if (!current()) return;
+      canvas.dataset.meshLoaded = 'false';
       console.warn('Relief preview unavailable:', error);
       canvas.hidden = true;
       fallback.hidden = false;
@@ -128,10 +164,11 @@ form.addEventListener('submit', async event => {
       update(line);
     }
   } catch (error) {
-    update(error.message || '生成失败，请重试。',true);
+    if (current()) update(error.message || '生成失败，请重试。',true);
   } finally {
     requestInFlight = false;
     generate.textContent = '生成浮雕';
     generate.disabled = false;
+    if (!current()) update(file.files.length ? '可以生成新选的图片。' : '');
   }
 });

@@ -29,3 +29,5 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #457
 [hidden]{display:none!important}
 @media(max-width:760px){main{padding:20px 12px}.layout{grid-template-columns:1fr}.panel{padding:14px}header h1{margin-top:24px}.viewport{height:340px}}
 .view-note button{padding:3px 8px;background:#edf1e8;color:#254934;border-color:#c3d0bd;border-radius:6px;font-size:12px}
+
+#result-input{margin:12px 0;color:#385144}#result-original{display:block;max-width:100%;max-height:240px;margin-top:6px;border-radius:8px}
