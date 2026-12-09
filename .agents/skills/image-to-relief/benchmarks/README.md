@@ -519,3 +519,21 @@ I="$(cat .runtime/inference-python)"
 ```
 
 [Results](hannover-crop-context-v1.json): all four modes remained at **0/105** and **0/425** negative core calls on the two real cuts, including a greater than twofold increase in input pixels per original pixel along each dimension for JC-Rillen versus full 720. Window-based AUC remained 0 except one value of 0.0024 after matched-scale cropping. Therefore crop/scale alone was not a fix in these two specimens. This is not a claim about every crop, other depth networks, or final STL geometry. No weights or defaults changed.
+
+### Borobudur：同一石刻的局部凸起、凹下分开计分
+
+[RRD 原始研究](https://doi.org/10.1016/j.dib.2021.106853) 提供同一遗址的实拍和由扫描网格配准的灰度深度。用已固定的 ZIP（SHA-256 见[结果](rrd-local-polarity-v1.json)）通过 `prepare_rrd_holdout.py` 重建 10 个留出板面；不提交原图或深度。每个板面在 X、Y 两方向分别取中心相对等距肩点的高差，距离固定为 8/16 个采样像素（图宽 448 px）。只在连续扫描有效、未截幅、且参考高差在中心移动 ±1 px 时仍超过相对范围 4% 的位置计分。先按每板统计，再平均；空间像素不是独立样本，10 块来自同一遗址。这里测局部凹凸，不把石刻的相对灰度深度当毫米，不等同于人工标注细槽，也未证明原始扫描像素级配准精度。
+
+```sh
+D=.runtime/rrd-borobudur
+G="$(cat .runtime/geometry-python)"
+I="$(cat .runtime/inference-python)"
+# 若尚未准备，重建到不存在的目录：
+# "$G" scripts/prepare_rrd_holdout.py "$D/registered-rgb-depth.zip" "$D/holdout"
+RELIEF_IMAGE_PYTHON="$G" "$I" scripts/benchmark_rrd_profile_sign.py \
+  "$D/holdout" .runtime/model .runtime/prior-calibration-v1/repro.json \
+  .runtime/gated-detail-v1/weights.safetensors checkpoints/native-coarse.safetensors \
+  checkpoints/native-detail.safetensors "$D/local-polarity-replay.json"
+```
+
+8 px 时，网页现用模型的凸/凹命中率是 67.7%/69.9%，冻结 Depth Anything 经固定既有拟合后为 79.9%/81.3%；16 px 时分别为 65.7%/63.3% 和 82.8%/84.4%。实验细节修正没有保住冻结先验在两种尺度上的优势。参考回放全部判对、反号与平面均不命中；没有更换默认权重。此结果只支持在下一轮训练中保住中尺度先验，Hannover 真细槽仍另测，不能据此提升权重。

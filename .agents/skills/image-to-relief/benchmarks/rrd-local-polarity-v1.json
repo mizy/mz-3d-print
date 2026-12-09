@@ -1,0 +1,856 @@
+{
+  "protocol": "rrd-local-polarity-v1",
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900221/",
+  "archive_sha256": "cce3cef4d1713f919bd581e5d84155b0e8bdf6106809540a7357e5c21ef29fa0",
+  "holdout_only": true,
+  "radius_px": [
+    8,
+    16
+  ],
+  "min_relative_reference_contrast": 0.04,
+  "reference_stability": "same sign above threshold under all +/-1 px offsets; not absolute registration proof",
+  "note": "Relative center vs shoulders, not millimetre depth or annotated individual grooves. Panels share one site. The oracle uses reference depth, not a model.",
+  "checkpoint_sha256": {
+    "fit": "cab79ec505e31cfad7fee9b8bef7833c82f32484828cd8440d1cf502106ea7b6",
+    "weights": "4c532b77eb42789b9379b38588d9addc357d3cd421eac30c37fbe6f4e63504ec",
+    "native_coarse": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+    "native_detail": "d1e79c1cd45fb7d86e418e5e9be524a4151cedc7985b8ed52f99bcde48891a1e"
+  },
+  "depth_model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "per_panel": {
+    "Boro_1": {
+      "photo_sha256": "faaf697cee0d195040063fa20769428960c6261e742c76534412ef69e4c3fff9",
+      "reference_sha256": "3e8ceb8bae4b16e24ca2f88dd37a54d93d9cc55ef2a78b71b60ad61c488e44cb",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            18686,
+            19751
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              12219,
+              13490
+            ],
+            "fitted_frozen_prior": [
+              14039,
+              15355
+            ],
+            "gated_candidate": [
+              12019,
+              12677
+            ],
+            "oracle": [
+              18686,
+              19751
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            36408,
+            37242
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              22785,
+              22504
+            ],
+            "fitted_frozen_prior": [
+              29052,
+              29857
+            ],
+            "gated_candidate": [
+              23836,
+              23172
+            ],
+            "oracle": [
+              36408,
+              37242
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_4": {
+      "photo_sha256": "b2607c06cba14a92b2880c32c2deb9df0a6bbe311b03bf930ef251287c36f6c2",
+      "reference_sha256": "467320f0abef51e219bf42589e6a66fb806d86aebc4d9aa986e1ef2ee1a0660e",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            22378,
+            22941
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              16210,
+              16277
+            ],
+            "fitted_frozen_prior": [
+              19208,
+              17979
+            ],
+            "gated_candidate": [
+              16148,
+              15674
+            ],
+            "oracle": [
+              22378,
+              22941
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            31420,
+            34956
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              21485,
+              21357
+            ],
+            "fitted_frozen_prior": [
+              26222,
+              29409
+            ],
+            "gated_candidate": [
+              21310,
+              22059
+            ],
+            "oracle": [
+              31420,
+              34956
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_6": {
+      "photo_sha256": "86c63eee29b906d5277eaddb374f9a9a3795bee7c834a746a2fec63462253f90",
+      "reference_sha256": "6f5fd0780f2d573068062d325f385ee9c3174d50437e394628490c10a23ff0bd",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            11914,
+            12368
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              8610,
+              8809
+            ],
+            "fitted_frozen_prior": [
+              9922,
+              10504
+            ],
+            "gated_candidate": [
+              8448,
+              8372
+            ],
+            "oracle": [
+              11914,
+              12368
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            21990,
+            26821
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              14807,
+              15971
+            ],
+            "fitted_frozen_prior": [
+              18994,
+              23780
+            ],
+            "gated_candidate": [
+              15195,
+              17031
+            ],
+            "oracle": [
+              21990,
+              26821
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_8": {
+      "photo_sha256": "9e2aa88553f311a6db038fceffb42d10e7b3fc78ca70af0227557e2662fe1275",
+      "reference_sha256": "e54c33a392691fd434b284b0c13fa43055d577995f7ea86b5899a8a2b30d0064",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            2748,
+            4107
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              1507,
+              2787
+            ],
+            "fitted_frozen_prior": [
+              1799,
+              3435
+            ],
+            "gated_candidate": [
+              1642,
+              2936
+            ],
+            "oracle": [
+              2748,
+              4107
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            7424,
+            10013
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              4722,
+              7478
+            ],
+            "fitted_frozen_prior": [
+              5631,
+              9049
+            ],
+            "gated_candidate": [
+              4871,
+              7120
+            ],
+            "oracle": [
+              7424,
+              10013
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_9": {
+      "photo_sha256": "60866bae157a9a149e6a5d66074e4178e563c8b499a03ef39566cfc6bacadfe1",
+      "reference_sha256": "edf7eb0ce217091271f6f9c94f8e04c9275bc59ff88971d01d05ba580a5d6133",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            8802,
+            11139
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              6413,
+              8979
+            ],
+            "fitted_frozen_prior": [
+              7745,
+              9438
+            ],
+            "gated_candidate": [
+              6357,
+              8540
+            ],
+            "oracle": [
+              8802,
+              11139
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            25372,
+            25173
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              16300,
+              17247
+            ],
+            "fitted_frozen_prior": [
+              22858,
+              22138
+            ],
+            "gated_candidate": [
+              16133,
+              17038
+            ],
+            "oracle": [
+              25372,
+              25173
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_10": {
+      "photo_sha256": "312de62ce6da0cc236b2a5d38c9de993dcc199375a9fb022dd5c1379f3d6bfb2",
+      "reference_sha256": "480220d87995529ff1d23f1d129f81ce6013a30d96e25c601eadee58b2966156",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            15224,
+            14526
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              10712,
+              10325
+            ],
+            "fitted_frozen_prior": [
+              12405,
+              12192
+            ],
+            "gated_candidate": [
+              10659,
+              10041
+            ],
+            "oracle": [
+              15224,
+              14526
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            21920,
+            23434
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              15919,
+              14503
+            ],
+            "fitted_frozen_prior": [
+              17687,
+              19389
+            ],
+            "gated_candidate": [
+              15362,
+              15401
+            ],
+            "oracle": [
+              21920,
+              23434
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_11": {
+      "photo_sha256": "12256c12f9aea593106951e162decc3fd951358e13603889c83b5c569ffc4230",
+      "reference_sha256": "69cec7d9d1ce1673ca832184ed1efe8a4664f1056f9e07996fcdaf23fc7cd010",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            17647,
+            15093
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              11090,
+              8906
+            ],
+            "fitted_frozen_prior": [
+              13470,
+              11888
+            ],
+            "gated_candidate": [
+              11445,
+              8920
+            ],
+            "oracle": [
+              17647,
+              15093
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            26432,
+            22655
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              16694,
+              12396
+            ],
+            "fitted_frozen_prior": [
+              20590,
+              17381
+            ],
+            "gated_candidate": [
+              16264,
+              12571
+            ],
+            "oracle": [
+              26432,
+              22655
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_13": {
+      "photo_sha256": "d8deee7f9a919a6a3e0749850c667997cab7b6a71b3268270c56f7de7327a998",
+      "reference_sha256": "984c8ad3a1898a9655ea8fccee44848dcb512772ad9fa05b07a0f05bfca19675",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            25640,
+            26274
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              15150,
+              16481
+            ],
+            "fitted_frozen_prior": [
+              19723,
+              20776
+            ],
+            "gated_candidate": [
+              15902,
+              16143
+            ],
+            "oracle": [
+              25640,
+              26274
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            36652,
+            40661
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              22151,
+              23705
+            ],
+            "fitted_frozen_prior": [
+              27385,
+              32134
+            ],
+            "gated_candidate": [
+              22130,
+              24069
+            ],
+            "oracle": [
+              36652,
+              40661
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_15": {
+      "photo_sha256": "d9f423889aa10c0470e4808878618a664f71e241b7ef8864b1fec195ad3fc7e6",
+      "reference_sha256": "0d9023f9c0b569efc5b5cf53e169a2dce4b0a870734bc81ede6e15435c9c1125",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            18651,
+            18382
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              13571,
+              13450
+            ],
+            "fitted_frozen_prior": [
+              15182,
+              13631
+            ],
+            "gated_candidate": [
+              11448,
+              10867
+            ],
+            "oracle": [
+              18651,
+              18382
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            50488,
+            43437
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              32965,
+              28740
+            ],
+            "fitted_frozen_prior": [
+              44488,
+              36159
+            ],
+            "gated_candidate": [
+              30826,
+              25157
+            ],
+            "oracle": [
+              50488,
+              43437
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "Boro_16": {
+      "photo_sha256": "8fdd220f95bfaaf660fab0bdc08042edf304f47a4f8125f01df807fc1287e363",
+      "reference_sha256": "8a4d027675e89bbbddede853e76a4fb943f56817ba691f9b26b9ea519cc8d39d",
+      "radii": {
+        "8": {
+          "reference_samples": [
+            8642,
+            11600
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              6439,
+              8643
+            ],
+            "fitted_frozen_prior": [
+              7369,
+              10193
+            ],
+            "gated_candidate": [
+              5831,
+              8175
+            ],
+            "oracle": [
+              8642,
+              11600
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        },
+        "16": {
+          "reference_samples": [
+            27596,
+            27180
+          ],
+          "sign_order": [
+            "raised",
+            "recessed"
+          ],
+          "correct": {
+            "native": [
+              19042,
+              18389
+            ],
+            "fitted_frozen_prior": [
+              25148,
+              24808
+            ],
+            "gated_candidate": [
+              18631,
+              18534
+            ],
+            "oracle": [
+              27596,
+              27180
+            ],
+            "flipped_oracle": [
+              0,
+              0
+            ],
+            "flat": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "panel_macro_rates": {
+    "8": {
+      "native": [
+        0.6773592239276931,
+        0.6994368286422785
+      ],
+      "fitted_frozen_prior": [
+        0.7991090396443209,
+        0.8132057450179675
+      ],
+      "gated_candidate": [
+        0.6651068259679056,
+        0.6676105601327809
+      ],
+      "oracle": [
+        1.0,
+        1.0
+      ],
+      "flipped_oracle": [
+        0.0,
+        0.0
+      ],
+      "flat": [
+        0.0,
+        0.0
+      ]
+    },
+    "16": {
+      "native": [
+        0.6566590965567367,
+        0.6329919972401531
+      ],
+      "fitted_frozen_prior": [
+        0.8281159685916775,
+        0.8442853996251551
+      ],
+      "gated_candidate": [
+        0.6521509248652269,
+        0.6341248848583821
+      ],
+      "oracle": [
+        1.0,
+        1.0
+      ],
+      "flipped_oracle": [
+        0.0,
+        0.0
+      ],
+      "flat": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+}
