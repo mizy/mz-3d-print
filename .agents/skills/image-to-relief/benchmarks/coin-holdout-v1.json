@@ -1,0 +1,48 @@
+{
+  "case_kind": "scan_aligned_photo_texture_render_not_raw_photo",
+  "used_for": "external_diagnostic_held_out_by_coin_no_training",
+  "height_units": "relative within face; truth clipped at scan P01 and P99; not mm",
+  "depth_anything_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+  "groups": {
+    "26078": {
+      "source": "https://doi.org/10.1371/journal.pone.0332151.s008",
+      "archive_sha256": "a9a07051d6a88a7b75c4f2d23ba47c51b8eed27c012ba518fd2cd1396b4d79c2",
+      "faces": {
+        "A": {
+          "render_sha256": "65d164c3a6c186c4062d066d260611c8412c53ce8cf05ec3d95869d799f8713a",
+          "surface_pixels": 70706,
+          "depth_anything_correlation": 0.742364,
+          "depth_anything_relative_mae": 0.319625,
+          "oracle_constant_median_relative_mae": 0.146062
+        },
+        "B": {
+          "render_sha256": "e05fdb96ca01f1497322e0ea0c33efc012714b4bc20620529aebd1c32ba54a79",
+          "surface_pixels": 70706,
+          "depth_anything_correlation": 0.273878,
+          "depth_anything_relative_mae": 0.30744,
+          "oracle_constant_median_relative_mae": 0.139981
+        }
+      }
+    },
+    "26269": {
+      "source": "https://doi.org/10.1371/journal.pone.0332151.s009",
+      "archive_sha256": "51fa344da8c2edb2ac15050540d9bc48f9faf6997c05477b3bba55eb564bd710",
+      "faces": {
+        "A": {
+          "render_sha256": "0378008bd8991d76bb46a9cef04f02166c1a49739b4d112f82bf6d54e6726815",
+          "surface_pixels": 68550,
+          "depth_anything_correlation": 0.774726,
+          "depth_anything_relative_mae": 0.107756,
+          "oracle_constant_median_relative_mae": 0.122534
+        },
+        "B": {
+          "render_sha256": "136d5cb3b24a2108fd0b2a448ab4837036234ebee63c93673cf1b8a851970c4a",
+          "surface_pixels": 68550,
+          "depth_anything_correlation": 0.736611,
+          "depth_anything_relative_mae": 0.105602,
+          "oracle_constant_median_relative_mae": 0.125827
+        }
+      }
+    }
+  }
+}
