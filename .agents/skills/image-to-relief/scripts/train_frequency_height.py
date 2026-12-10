@@ -43,7 +43,7 @@ def geometry_loss(maps,truth):
     return (fine*torch.tensor([1.,1.5,2.],device=fine.device)).sum()
 
 
-def controlled_examples(rng):
+def controlled_examples(rng, identifiable=False):
     # Random open ribbons, not the fixed circular benchmark. Paired frames
     # share geometry and camera; only the lighting or glow changes.
     y,x=np.meshgrid(np.linspace(-1,1,SIZE),np.linspace(-1,1,SIZE),indexing='ij')
@@ -54,12 +54,20 @@ def controlled_examples(rng):
     edge*=np.clip((np.cos(phi+rng.uniform(-3,3))+.52)*3,0,1)
     gain=rng.uniform(.17,.31);angle=rng.uniform(-3,3)
     tint=rng.uniform(.55,.78,3)
+    if identifiable:
+        angle=.30+rng.uniform(-.34,.34)
     for amplitude, glow, azimuth in ((0,0,angle),(0,gain,angle),
                                      (gain,0,angle),(gain,0,angle+np.pi),
                                      (-gain,0,angle),(-gain,0,angle+np.pi)):
         z=amplitude*edge
         gy,gx=np.gradient(z,5/(SIZE-1))
-        cosine=(.68-.74*np.cos(azimuth)*gx-.74*np.sin(azimuth)*gy)/np.sqrt(1+gx*gx+gy*gy)
+        if identifiable:
+            # Use two elevations, not an opposite azimuth. Keep lighting in
+            # the same band of directions for both signed geometries.
+            elevation=.63 if azimuth==angle else .88
+            cosine=(np.sin(elevation)-np.cos(elevation)*(np.cos(angle)*gx+np.sin(angle)*gy))/np.sqrt(1+gx*gx+gy*gy)
+        else:
+            cosine=(.68-.74*np.cos(azimuth)*gx-.74*np.sin(azimuth)*gy)/np.sqrt(1+gx*gx+gy*gy)
         rgb=tint[None,None,:]*(.26+.74*np.maximum(cosine[...,None],0))+glow*edge[...,None]
         yield np.float32(rgb.clip(0,1).transpose(2,0,1)),calibrated(z)
 
