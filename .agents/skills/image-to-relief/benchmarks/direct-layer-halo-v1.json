@@ -1,0 +1,439 @@
+{
+  "frozen_architecture": "direct-height-layers-v1",
+  "weights_sha256": "c0e76bbfa2e4f705986de2e2781b64fea1f34e8b386ce30d456387569f7b11db",
+  "kind": "script-generated controls only; not human portrait or real depth validation",
+  "image_count": 24,
+  "fixed_pair": "light azimuth only; separate fixed-light glow",
+  "tolerance_bands": 0.5,
+  "results": {
+    "mode": {
+      "halo": [
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.7223307291666666,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.7223307291666666,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.6524522569444444,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.6524522569444444,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.7009548611111112,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.7009548611111112,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "ridge": [
+        {
+          "ridge": -0.01469308653694057,
+          "groove": -0.4779470729751405,
+          "contrast": 0.23162699321909974,
+          "correct": false,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ridge": 0.596919000158203,
+          "groove": -0.9823576583801126,
+          "contrast": 0.7896383292691578,
+          "correct": true,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ridge": -0.07027551887364991,
+          "groove": -0.31107558616166564,
+          "contrast": 0.12040003364400764,
+          "correct": false,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ridge": 1.0166889185580774,
+          "groove": -1.408122046833311,
+          "contrast": 1.2124054826956945,
+          "correct": true,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ridge": -0.06039844575947706,
+          "groove": -0.5942228555874016,
+          "contrast": 0.2669122049139623,
+          "correct": false,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ridge": 0.6801861793417823,
+          "groove": -1.468896610250909,
+          "contrast": 1.0745413947963458,
+          "correct": true,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "groove": [
+        {
+          "ridge": 0.596919000158203,
+          "groove": -0.9823576583801126,
+          "contrast": 0.7896383292691578,
+          "correct": false,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ridge": -0.01469308653694057,
+          "groove": -0.4779470729751405,
+          "contrast": 0.23162699321909974,
+          "correct": false,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ridge": 1.0166889185580774,
+          "groove": -1.408122046833311,
+          "contrast": 1.2124054826956945,
+          "correct": false,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ridge": -0.07027551887364991,
+          "groove": -0.31107558616166564,
+          "contrast": 0.12040003364400764,
+          "correct": false,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ridge": 0.6801861793417823,
+          "groove": -1.468896610250909,
+          "contrast": 1.0745413947963458,
+          "correct": false,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ridge": -0.06039844575947706,
+          "groove": -0.5942228555874016,
+          "contrast": 0.2669122049139623,
+          "correct": false,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "same_geometry_drift": [
+        {
+          "name": "ridge",
+          "case": 0,
+          "changed_fraction": 0.4242621527777778,
+          "band_mae": 0.7999131944444444
+        },
+        {
+          "name": "groove",
+          "case": 0,
+          "changed_fraction": 0.4242621527777778,
+          "band_mae": 0.7999131944444444
+        },
+        {
+          "name": "ridge",
+          "case": 1,
+          "changed_fraction": 0.3697916666666667,
+          "band_mae": 0.7222222222222222
+        },
+        {
+          "name": "groove",
+          "case": 1,
+          "changed_fraction": 0.3697916666666667,
+          "band_mae": 0.7222222222222222
+        },
+        {
+          "name": "ridge",
+          "case": 2,
+          "changed_fraction": 0.4302300347222222,
+          "band_mae": 0.830078125
+        },
+        {
+          "name": "groove",
+          "case": 2,
+          "changed_fraction": 0.4302300347222222,
+          "band_mae": 0.830078125
+        }
+      ]
+    },
+    "median": {
+      "halo": [
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.12174479166666667,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.12174479166666667,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.1125217013888889,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.1125217013888889,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.1220703125,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ring_changed_fraction": 1.0,
+          "all_changed_fraction": 0.1220703125,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "ridge": [
+        {
+          "ridge": -0.17748378421135902,
+          "groove": 0.12737236033146182,
+          "contrast": -0.15242807227141064,
+          "correct": false,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ridge": 0.19180113906027563,
+          "groove": -0.23088746324512188,
+          "contrast": 0.21134430115269875,
+          "correct": false,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ridge": -0.18797790994052654,
+          "groove": 0.1253782289197929,
+          "contrast": -0.15667806943015972,
+          "correct": false,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ridge": 0.2161670105595337,
+          "groove": -0.24293848469942914,
+          "contrast": 0.2295527476294814,
+          "correct": false,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ridge": -0.20141968613128647,
+          "groove": 0.13285190463228336,
+          "contrast": -0.1671357953817849,
+          "correct": false,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ridge": 0.1946690831536988,
+          "groove": -0.22084340757583032,
+          "contrast": 0.20775624536476478,
+          "correct": false,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "groove": [
+        {
+          "ridge": 0.19180113906027563,
+          "groove": -0.23088746324512188,
+          "contrast": 0.21134430115269875,
+          "correct": false,
+          "case": [
+            0,
+            0
+          ]
+        },
+        {
+          "ridge": -0.17748378421135902,
+          "groove": 0.12737236033146182,
+          "contrast": -0.15242807227141064,
+          "correct": false,
+          "case": [
+            0,
+            1
+          ]
+        },
+        {
+          "ridge": 0.2161670105595337,
+          "groove": -0.24293848469942914,
+          "contrast": 0.2295527476294814,
+          "correct": false,
+          "case": [
+            1,
+            0
+          ]
+        },
+        {
+          "ridge": -0.18797790994052654,
+          "groove": 0.1253782289197929,
+          "contrast": -0.15667806943015972,
+          "correct": false,
+          "case": [
+            1,
+            1
+          ]
+        },
+        {
+          "ridge": 0.1946690831536988,
+          "groove": -0.22084340757583032,
+          "contrast": 0.20775624536476478,
+          "correct": false,
+          "case": [
+            2,
+            0
+          ]
+        },
+        {
+          "ridge": -0.20141968613128647,
+          "groove": 0.13285190463228336,
+          "contrast": -0.1671357953817849,
+          "correct": false,
+          "case": [
+            2,
+            1
+          ]
+        }
+      ],
+      "same_geometry_drift": [
+        {
+          "name": "ridge",
+          "case": 0,
+          "changed_fraction": 0.146484375,
+          "band_mae": 0.146484375
+        },
+        {
+          "name": "groove",
+          "case": 0,
+          "changed_fraction": 0.146484375,
+          "band_mae": 0.146484375
+        },
+        {
+          "name": "ridge",
+          "case": 1,
+          "changed_fraction": 0.1343315972222222,
+          "band_mae": 0.1343315972222222
+        },
+        {
+          "name": "groove",
+          "case": 1,
+          "changed_fraction": 0.1343315972222222,
+          "band_mae": 0.1343315972222222
+        },
+        {
+          "name": "ridge",
+          "case": 2,
+          "changed_fraction": 0.1494140625,
+          "band_mae": 0.1494140625
+        },
+        {
+          "name": "groove",
+          "case": 2,
+          "changed_fraction": 0.1494140625,
+          "band_mae": 0.1494140625
+        }
+      ]
+    }
+  },
+  "promotion": "none"
+}
