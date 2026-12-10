@@ -20,8 +20,9 @@ TTL = 1800
 STATIC_TYPES = {'.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
                 '.css': 'text/css; charset=utf-8'}
 ARTIFACTS = {'relief.stl': 'model/stl', 'relief.preview.png': 'image/png',
-             'relief.height.png': 'image/png', 'relief.json': 'application/json'}
-FILE_ROUTE = re.compile(r'/result/([a-f0-9]{32})/(relief\.(?:stl|preview\.png|height\.png|json))')
+             'relief.height.png': 'image/png', 'relief.json': 'application/json',
+             'relief.layers.bin': 'application/octet-stream'}
+FILE_ROUTE = re.compile(r'/result/([a-f0-9]{32})/(relief\.(?:stl|preview\.png|height\.png|layers\.bin|json))')
 
 
 class LocalServer(ThreadingHTTPServer):
@@ -91,11 +92,70 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_bytes(payload, ARTIFACTS[name], name=name if name.endswith('.stl') else None)
         if path == '/':
             path = '/index.html'
-        if path in ('/index.html', '/app.css', '/app.js', '/viewer.js') or re.fullmatch(r'/assets/[\w.-]+\.js', path):
+        if path in ('/index.html', '/app.css', '/app.js', '/viewer.js', '/layer-editor.js') or re.fullmatch(r'/assets/[\w.-]+\.js', path):
             f = WEB / path[1:]
             if f.is_file():
                 return self.send_bytes(f.read_bytes(), STATIC_TYPES[f.suffix])
         self.json_response({'error': '找不到该资源'}, 404)
+
+    def publish(self, key, report):
+        with self.server.lock:
+            self.server.results[key] = time.monotonic() + TTL
+            self.server.prune()
+        root = f'/result/{key}/relief'
+        self.json_response({'stl': root+'.stl','preview': root+'.preview.png',
+                            'height': root+'.height.png','qa': root+'.json',
+                            'layers': root+'.layers.bin','edit': f'/edit/{key}',
+                            'grid_xy': report['grid_xy'],'bounds_mm': report['bounds_mm'],
+                            'reference_z_mm': report['height_levels']['reference_z_mm'],
+                            'base_mm': report['base_mm'], 'height_levels': report['height_levels'],
+                            'triangles': report['triangles'], 'sha256': report['sha256']}, 201)
+
+    def update_layers(self, key):
+        import numpy as np
+        from PIL import Image
+        from relief import preview, write_stl
+        source=self.server.output_dir/key
+        with self.server.lock:
+            self.server.prune()
+            if key not in self.server.results:
+                return self.json_response({'error':'此结果已过期，请重新生成'},404)
+            qa=json.loads((source/'relief.json').read_text())
+            before=(source/'relief.layers.bin').read_bytes()
+        try: size=int(self.headers.get('Content-Length','0'))
+        except ValueError: size=-1
+        if size!=len(before) or size>1024**2:
+            return self.json_response({'error':'层图尺寸不匹配'},400)
+        self.connection.settimeout(15)
+        data=self.rfile.read(size)
+        if len(data)!=size or max(data,default=8)>7:
+            return self.json_response({'error':'层图只接受 0 到 7 档'},400)
+        if not self.server.slot.acquire(blocking=False):
+            return self.json_response({'error':'正在处理另一份浮雕，请稍后重试'},429)
+        token=secrets.token_hex(16)
+        work=self.server.output_dir/token
+        try:
+            work.mkdir()
+            w,h=qa['grid_xy']
+            x,y=qa['bounds_mm'][:2]
+            bins=np.frombuffer(data,dtype=np.uint8).reshape(h,w)
+            steps=np.array(qa['height_levels']['heights_mm'])
+            z=steps[bins[::-1]]
+            result=write_stl(work/'relief.stl',z,x,y)
+            original=qa.get('editing',{}).get('original_sha256',qa['sha256'])
+            qa.update(result)
+            qa['editing']={'original_sha256':original,'edited_samples_this_save':sum(a!=b for a,b in zip(before,data))}
+            qa['height_levels']['samples_per_level']=np.bincount(bins.ravel(),minlength=8).tolist()
+            (work/'relief.json').write_text(json.dumps(qa,indent=2)+'\n')
+            (work/'relief.layers.bin').write_bytes(data)
+            Image.fromarray(np.uint16(np.rint(bins/7*65535))).save(work/'relief.height.png')
+            preview(z,x,y,work/'relief.preview.png')
+        except (ValueError,OSError):
+            shutil.rmtree(work,ignore_errors=True)
+            return self.json_response({'error':'无法生成修订版，原 STL 保持不变'},422)
+        finally:
+            self.server.slot.release()
+        self.publish(token,qa)
 
     def do_POST(self):
         url = urlsplit(self.path)
@@ -103,6 +163,9 @@ class Handler(BaseHTTPRequestHandler):
                 self.headers.get('Origin') != f'http://{self.server.authority}' or
                 self.headers.get('X-Relief-Local') != '1'):
             return self.json_response({'error': '只接受此本机页面发出的请求'}, 403)
+        edit=re.fullmatch(r'/edit/([a-f0-9]{32})',url.path)
+        if edit:
+            return self.update_layers(edit[1])
         if url.path != '/predict':
             return self.json_response({'error': '找不到该资源'}, 404)
         try:
@@ -176,17 +239,12 @@ class Handler(BaseHTTPRequestHandler):
             if proc.returncode != 0:
                 return self.json_response({'error': '本机推理未成功。请用运行说明确认 Python 环境，或换一张图重试。'}, 422)
             report = json.loads((work / 'relief.json').read_text())
+            import numpy as np
+            with Image.open(work/'relief.height.png') as im:
+                bins=np.uint8(np.rint(np.asarray(im,dtype=np.float64)*7/65535))
+            (work/'relief.layers.bin').write_bytes(bins.tobytes())
             keep = True
-            with self.server.lock:
-                self.server.results[key] = time.monotonic() + TTL
-                self.server.prune()
-            self.json_response({'stl': f'/result/{key}/relief.stl',
-                                'preview': f'/result/{key}/relief.preview.png',
-                                'height': f'/result/{key}/relief.height.png',
-                                'qa': f'/result/{key}/relief.json', 'bounds_mm': report['bounds_mm'],
-                                'reference_z_mm': report['height_levels']['reference_z_mm'],
-                                'base_mm': report['base_mm'], 'height_levels': report['height_levels'],
-                                'triangles': report['triangles'], 'sha256': report['sha256']}, 201)
+            self.publish(key,report)
         except (OSError, TimeoutError):
             self.close_connection = True
         finally:

@@ -1,3 +1,4 @@
+import {bindLayerEditor} from '/layer-editor.js';
 const byId = id => document.getElementById(id);
 const form = byId('form'), file = byId('file'), canvas = byId('viewer');
 const status = byId('status'), generate = byId('generate'), source = byId('source');
@@ -18,6 +19,7 @@ function update(text, error=false) {
 }
 function clearResult() {
   ++modeToken;
+  editor.clear();
   for (const key of resultLinks) {
     byId(key).hidden = true;
     byId(key).removeAttribute('href');
@@ -106,28 +108,7 @@ byId('front').onclick = () => viewer?.stage.setStandardView('front');
 byId('tilt').onclick = () => viewer?.stage.setViewDirection([.45,-.65,1.7]);
 byId('fit').onclick = () => viewer?.stage.fitToActive();
 
-form.addEventListener('submit', async event => {
-  event.preventDefault();
-  if (generate.disabled || !file.files.length) return;
-  const image = file.files[0], revision = selection, originalUrl = inputUrl;
-  const current = () => revision === selection;
-  clearResult();
-  if (image.size > 20 * 1024 * 1024) return update('图片大小应在 20 MB 以内。', true);
-  const params = new URLSearchParams();
-  for (const [key, val] of new FormData(form)) if (key !== 'file') params.set(key, val);
-  const modelLabel = form.elements.model.selectedOptions[0].textContent.trim();
-  requestInFlight = true;
-  generate.disabled = true;
-  generate.textContent = '正在预测…';
-  update('正在本机预测高度和生成浮雕网格。');
-  try {
-    const res = await fetch('/predict?' + params, {method:'POST', headers:{'X-Relief-Local':'1'}, body:image});
-    const result = await res.json();
-    if (!current()) return;
-    if (!res.ok) throw Error(result.error ?? '预测失败');
-    resultSource.textContent = '本次输入：' + image.name + ' · ' + modelLabel;
-    byId('result-original').src = originalUrl;
-    resultInput.hidden = false;
+async function renderResult(result,current) {
     for (const key of resultLinks) {
       byId(key).href = result[key === 'download' ? 'stl' : key];
       byId(key).hidden = false;
@@ -171,6 +152,7 @@ form.addEventListener('submit', async event => {
       if (!current()) return;
       const range = viewerLib.prepareReliefInspection(viewer,reference,result.base_mm,result.height_levels?.step_mm);
       setInspectionLabels(range);
+      zoom.value = canvas.dataset.heightScale = '1';
       viewer.stage.setStandardView('front',false);
       canvas.dataset.renderer = viewer.backend;
       canvas.dataset.meshLoaded = 'true';
@@ -193,6 +175,46 @@ form.addEventListener('submit', async event => {
       lightControls.hidden = true;
       update(line);
     }
+}
+
+const editor=bindLayerEditor(byId('layer-editor'), async result=>{
+  const revision=selection;
+  const current=()=>revision===selection;
+  generate.disabled=true;
+  requestInFlight=true;
+  try {
+    await renderResult(result,current);
+  } finally {
+    requestInFlight=false;
+    generate.disabled=false;
+  }
+});
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (generate.disabled || !file.files.length) return;
+  const image = file.files[0], revision = ++selection, originalUrl = inputUrl;
+  const current = () => revision === selection;
+  clearResult();
+  if (image.size > 20 * 1024 * 1024) return update('图片大小应在 20 MB 以内。', true);
+  const params = new URLSearchParams();
+  for (const [key, val] of new FormData(form)) if (key !== 'file') params.set(key, val);
+  const modelLabel = form.elements.model.selectedOptions[0].textContent.trim();
+  requestInFlight = true;
+  generate.disabled = true;
+  generate.textContent = '正在预测…';
+  update('正在本机预测高度和生成浮雕网格。');
+  try {
+    const res = await fetch('/predict?' + params, {method:'POST', headers:{'X-Relief-Local':'1'}, body:image});
+    const result = await res.json();
+    if (!current()) return;
+    if (!res.ok) throw Error(result.error ?? '预测失败');
+    resultSource.textContent = '本次输入：' + image.name + ' · ' + modelLabel;
+    byId('result-original').src = originalUrl;
+    resultInput.hidden = false;
+    await renderResult(result,current);
+    if (current()) await editor.load(result,current).catch(() =>
+      update('STL 可下载，但未能载入分层编辑图。',true));
   } catch (error) {
     if (current()) update(error.message || '生成失败，请重试。',true);
   } finally {

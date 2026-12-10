@@ -66,6 +66,21 @@
   <ol id="level-ticks" aria-label="各档距平底的高度（mm）"></ol>
 </div>
 <p id="status" role="status" aria-live="polite"></p>
+<details id="layer-editor" class="layer-editor" hidden>
+  <summary>逐层查看与调整</summary>
+  <div class="layer-controls">
+    <label>查看哪一档<select id="layer-source"></select></label>
+    <label>改到哪一档<select id="layer-dest"></select></label>
+    <label>编辑范围<select id="layer-tool"><option value="region">相连区域</option><option value="brush">小笔刷</option></select></label>
+  </div>
+  <canvas id="layer-map" aria-label="八档浮雕高度图"></canvas>
+  <p id="layer-message" role="status" aria-live="polite"></p>
+  <div class="layer-actions">
+    <button type="button" id="layer-undo">撤销</button>
+    <button type="button" id="layer-reset">恢复原始分层</button>
+    <button type="button" id="layer-save">应用到 3D 和 STL</button>
+  </div>
+</details>
 <details id="comparison" hidden><summary>原图、正反打光与高度图</summary><figure id="result-input" hidden><figcaption id="result-source"></figcaption><img id="result-original" alt="本次生成使用的原图"></figure><img id="shade" alt="同一浮雕从两方向打光"><a id="height" download="relief.height.png">下载 16 位高度图</a> · <a id="qa" download="relief.json">几何校核</a></details>
 </section>
 </div>

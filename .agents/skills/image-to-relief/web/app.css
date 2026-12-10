@@ -37,3 +37,14 @@ button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid #457
 .level-scale{margin:12px 0 0;color:#334e42;font-size:12px}.level-scale>div{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
 .level-scale ol{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));list-style:none;padding:0;margin:5px 0 0;gap:3px;text-align:center;font-variant-numeric:tabular-nums}
 .level-scale li{border-top:4px solid hsl(var(--level-hue) 49% 48%);padding:2px 0;white-space:nowrap}.level-scale li[data-empty=true]{border-color:#dadcd1;color:#667064}
+
+.layer-editor{margin:12px 0;padding:12px;border:1px solid #d6ded2;background:#f2f5ed;border-radius:10px}
+.layer-editor summary{cursor:pointer;font-weight:600;color:#254934}
+.layer-controls{display:flex;flex-wrap:wrap;gap:4px 10px;margin-top:10px}
+.layer-controls label{min-width:0;flex:1 1 130px}
+.layer-controls select{display:block;padding:5px 7px;margin-bottom:0}
+#layer-map{display:block;max-width:100%;max-height:60vh;object-fit:contain;margin:10px auto 0;cursor:crosshair;touch-action:none}
+#layer-message{color:#385144;margin:8px 0}
+.layer-actions{display:flex;flex-wrap:wrap;gap:6px}
+.layer-actions button{font-size:12px}
+.layer-actions button:disabled{cursor:default}
