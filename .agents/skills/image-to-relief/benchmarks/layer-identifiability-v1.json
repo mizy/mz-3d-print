@@ -1,0 +1,208 @@
+{
+  "previous_mirrored_fixture": {
+    "identical_rgb_groups_with_opposite_height": 6,
+    "signed_count": 12,
+    "upper_bound_on_deterministic_signed_passes": 6
+  },
+  "training_probe": {
+    "examples": 120,
+    "identical_rgb_groups_with_opposite_height": 40
+  },
+  "fixed_light": {
+    "images": 24,
+    "contradictory_rgb_groups": 0,
+    "description": "Synthetic fixed near-upper-left light, two elevations, same appearance for opposite geometries."
+  },
+  "frozen_results": {
+    "paired": {
+      "sha256": "4bdbd8d783b2fbdb77541d6f1033f96102df45cd5a33fc05e411910c21da6134",
+      "fixed_light": {
+        "mode": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 2,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              -0.3755680299385191,
+              0.5395111532985295,
+              -0.4218277213850259,
+              -0.5544612380569096,
+              -0.16320272845179584,
+              1.1702433420747917
+            ],
+            "groove": [
+              0.09343853820598014,
+              -0.7416466185511901,
+              -0.08993809928389407,
+              -0.8154093815677679,
+              0.07877381589847099,
+              -1.3075005737648047
+            ]
+          }
+        },
+        "median": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 0,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              0.0,
+              0.04081632653061229,
+              0.0,
+              0.016233766233766378,
+              0.0019267822736028783,
+              0.03325415676959631
+            ],
+            "groove": [
+              0.0,
+              -0.12787356321839072,
+              0.0,
+              -0.17862838915470514,
+              0.0,
+              -0.12465373961218829
+            ]
+          }
+        }
+      }
+    },
+    "control": {
+      "sha256": "df9aa2fbb1dc5c4b374d9f127cfc7c976a64fb39fa057c0cba99b00f8bc1be79",
+      "fixed_light": {
+        "mode": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 0,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              -0.11584469393210384,
+              0.2595910457206134,
+              -0.21240069161859632,
+              0.28304405874499405,
+              0.2184789628467274,
+              0.4180705632520052
+            ],
+            "groove": [
+              -0.03599114064230369,
+              -1.0239574979951884,
+              -0.10310717320063079,
+              -0.47158625109928654,
+              -0.008595005011464707,
+              -1.0707331913599027
+            ]
+          }
+        },
+        "median": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 0,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              0.12790697674418583,
+              -0.1428769182091445,
+              0.009345794392523477,
+              -0.11651899502366803,
+              0.4401496592103933,
+              -0.014251781472683689
+            ],
+            "groove": [
+              -0.008068343616516316,
+              -0.2178561881849772,
+              0.033195776186430326,
+              -0.1279568930823234,
+              0.0664900068192531,
+              -0.30936864522120633
+            ]
+          }
+        }
+      }
+    },
+    "frequency": {
+      "sha256": "8e6daba3497885c63003386bf17ed05a1cc9095cef229197588a0a5e4e41c987",
+      "fixed_light": {
+        "mode": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 0,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              0.1679718398987502,
+              -0.14050387596899228,
+              0.16676781162762477,
+              -0.10665736133025883,
+              0.1111538267909693,
+              -0.15147437745710501
+            ],
+            "groove": [
+              -0.3163258487035554,
+              -0.011794974605720654,
+              -0.44879190329264107,
+              -0.07958830806838701,
+              -0.4269183759520492,
+              -0.336594452361509
+            ]
+          }
+        },
+        "median": {
+          "halo_changed_core_fraction": 0.0,
+          "signed_case_counts": {
+            "ridge": 6,
+            "groove": 6
+          },
+          "signed_pass_counts": {
+            "ridge": 0,
+            "groove": 0
+          },
+          "signed_profile_bands": {
+            "ridge": [
+              0.05744739756367645,
+              0.2590768865685811,
+              0.15396285957033617,
+              0.2751547517902657,
+              -0.06093391731769948,
+              0.1368930750255153
+            ],
+            "groove": [
+              -0.27843491045175073,
+              -0.5178094092488639,
+              -0.4784912578813221,
+              -0.5123380882111821,
+              -0.5078112073612693,
+              -0.6735758623818446
+            ]
+          }
+        }
+      }
+    }
+  },
+  "promotion": "none"
+}
