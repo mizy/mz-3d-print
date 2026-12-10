@@ -59,3 +59,9 @@ description: 在本机离线把照片、国风纹样或已知深度图转换为�
 ## 首次部署或换机器
 
 这台 Mac 已接入本地模型。新机器可在此目录用 Python 3.12–3.14 新建 `.venv`，安装 `requirements.txt`（安装时需要联网，或使用本地包缓存）。用 `.venv/bin/python scripts/setup_model.py` 校验并复制已有权重；没有缓存时，可显式加 `--download` 下载固定版本，或以 `--from-dir` 导入校验一致的本地副本。权重放在不入 Git 的 `.runtime/model/`。需要分别指定现有环境时用 `RELIEF_PYTHON` 和 `RELIEF_INFERENCE_PYTHON`，前者需要 NumPy/Pillow，后者需要 NumPy/PyTorch/Transformers。引擎默认自动选 MPS，否则 CPU，不需要 NVIDIA。
+
+## 实验：网络直接预测八层
+
+这是与网页默认预测不同的实验：共享多尺度特征，8 路输出直接学习高度档，
+用嵌套占据图合成平背 STL。训练、独立对照和逐层读出见 [直接八层](references/direct-eight-layers.md)。
+未过照片对扫描几何及正负形状的门槛，不更新网页默认模型。

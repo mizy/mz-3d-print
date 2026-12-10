@@ -1,0 +1,703 @@
+{
+  "outcome": "do not promote either prototype; engineering harness only",
+  "units": "relative target bands, not measured millimetres",
+  "real_reference": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7900221/",
+  "real_group_count": 1,
+  "unweighted": {
+    "seed": 64021,
+    "steps": 240,
+    "architecture": "direct-height-layers-v1",
+    "holdout_not_used_to_tune": true,
+    "train_meshes": [
+      "doubao",
+      "kaka",
+      "kuromi",
+      "lotus",
+      "raised_mark",
+      "swallows"
+    ],
+    "results": {
+      "relit_whole_object_holdout": {
+        "pattern": {
+          "frames": 16,
+          "objects": [
+            "kui"
+          ],
+          "direct": {
+            "mae_bands": 1.9677854938271604,
+            "exact": 0.11222029320987655,
+            "within_one": 0.3661024305555556,
+            "nested_mean_iou": 0.22584945436507936
+          },
+          "continuous": {
+            "mae_bands": 1.9677854938271604,
+            "exact": 0.11222029320987655,
+            "within_one": 0.3661024305555556,
+            "nested_mean_iou": 0.22584945436507936
+          }
+        },
+        "character": {
+          "frames": 16,
+          "objects": [
+            "melody"
+          ],
+          "direct": {
+            "mae_bands": 1.894434799382716,
+            "exact": 0.22393422067901234,
+            "within_one": 0.41702835648148145,
+            "nested_mean_iou": 0.38570601851851855
+          },
+          "continuous": {
+            "mae_bands": 1.894434799382716,
+            "exact": 0.22393422067901234,
+            "within_one": 0.41702835648148145,
+            "nested_mean_iou": 0.38570601851851855
+          }
+        }
+      },
+      "synthetic_controls": {
+        "columns": [
+          "direct",
+          "continuous"
+        ],
+        "n": 24,
+        "groove_correct": [
+          0,
+          0
+        ],
+        "ridge_correct": [
+          0,
+          0
+        ],
+        "paint_only_changed_fraction": {
+          "direct": 0.0,
+          "continuous": 0.0
+        }
+      },
+      "real_scan_photos_same_site": {
+        "Boro_1": {
+          "direct": {
+            "mae_bands": 1.4688234665526823,
+            "exact": 0.19122675785424237,
+            "within_one": 0.5548461209660184,
+            "nested_mean_iou": 0.3444226483070253
+          },
+          "continuous": {
+            "mae_bands": 1.4688234665526823,
+            "exact": 0.19122675785424237,
+            "within_one": 0.5548461209660184,
+            "nested_mean_iou": 0.3444226483070253
+          }
+        },
+        "Boro_10": {
+          "direct": {
+            "mae_bands": 1.3933719172779888,
+            "exact": 0.20389280053083644,
+            "within_one": 0.5760312603678991,
+            "nested_mean_iou": 0.3016815086708551
+          },
+          "continuous": {
+            "mae_bands": 1.3933719172779888,
+            "exact": 0.20389280053083644,
+            "within_one": 0.5760312603678991,
+            "nested_mean_iou": 0.3016815086708551
+          }
+        },
+        "Boro_11": {
+          "direct": {
+            "mae_bands": 1.8442415193916877,
+            "exact": 0.145238012569008,
+            "within_one": 0.4331446824763029,
+            "nested_mean_iou": 0.3645458739031879
+          },
+          "continuous": {
+            "mae_bands": 1.8442415193916877,
+            "exact": 0.145238012569008,
+            "within_one": 0.4331446824763029,
+            "nested_mean_iou": 0.3645458739031879
+          }
+        },
+        "Boro_13": {
+          "direct": {
+            "mae_bands": 1.3037817730936143,
+            "exact": 0.2528370036928219,
+            "within_one": 0.6522008679479231,
+            "nested_mean_iou": 0.2988528762808393
+          },
+          "continuous": {
+            "mae_bands": 1.3037817730936143,
+            "exact": 0.2528370036928219,
+            "within_one": 0.6522008679479231,
+            "nested_mean_iou": 0.2988528762808393
+          }
+        },
+        "Boro_15": {
+          "direct": {
+            "mae_bands": 1.5336150085034013,
+            "exact": 0.167703018707483,
+            "within_one": 0.5138711734693877,
+            "nested_mean_iou": 0.33146562196307094
+          },
+          "continuous": {
+            "mae_bands": 1.5336150085034013,
+            "exact": 0.167703018707483,
+            "within_one": 0.5138711734693877,
+            "nested_mean_iou": 0.33146562196307094
+          }
+        },
+        "Boro_16": {
+          "direct": {
+            "mae_bands": 1.5762589736062556,
+            "exact": 0.15609404606228816,
+            "within_one": 0.5498118545008139,
+            "nested_mean_iou": 0.25434526510024896
+          },
+          "continuous": {
+            "mae_bands": 1.5762589736062556,
+            "exact": 0.15609404606228816,
+            "within_one": 0.5498118545008139,
+            "nested_mean_iou": 0.25434526510024896
+          }
+        },
+        "Boro_4": {
+          "direct": {
+            "mae_bands": 1.313599635084061,
+            "exact": 0.24234328163690863,
+            "within_one": 0.647139319692428,
+            "nested_mean_iou": 0.2863333395393867
+          },
+          "continuous": {
+            "mae_bands": 1.313599635084061,
+            "exact": 0.24234328163690863,
+            "within_one": 0.647139319692428,
+            "nested_mean_iou": 0.2863333395393867
+          }
+        },
+        "Boro_6": {
+          "direct": {
+            "mae_bands": 1.5221932986250166,
+            "exact": 0.15992524362568417,
+            "within_one": 0.5136163396075291,
+            "nested_mean_iou": 0.2518593741060701
+          },
+          "continuous": {
+            "mae_bands": 1.5221932986250166,
+            "exact": 0.15992524362568417,
+            "within_one": 0.5136163396075291,
+            "nested_mean_iou": 0.2518593741060701
+          }
+        },
+        "Boro_8": {
+          "direct": {
+            "mae_bands": 2.834285866184641,
+            "exact": 0.0009569632366623248,
+            "within_one": 0.006672160344506765,
+            "nested_mean_iou": 0.39979417695465436
+          },
+          "continuous": {
+            "mae_bands": 2.834285866184641,
+            "exact": 0.0009569632366623248,
+            "within_one": 0.006672160344506765,
+            "nested_mean_iou": 0.39979417695465436
+          }
+        },
+        "Boro_9": {
+          "direct": {
+            "mae_bands": 1.7686304567466815,
+            "exact": 0.03222659652301153,
+            "within_one": 0.5009232484409295,
+            "nested_mean_iou": 0.2553789797980301
+          },
+          "continuous": {
+            "mae_bands": 1.7686304567466815,
+            "exact": 0.03222659652301153,
+            "within_one": 0.5009232484409295,
+            "nested_mean_iou": 0.2553789797980301
+          }
+        }
+      }
+    },
+    "promotion": "none: experimental head; compare independently to established production baselines"
+  },
+  "weighted": {
+    "seed": 64021,
+    "steps": 360,
+    "architecture": "direct-height-layers-v1",
+    "balanced": true,
+    "holdout_not_used_to_tune": true,
+    "train_meshes": [
+      "doubao",
+      "kaka",
+      "kuromi",
+      "lotus",
+      "raised_mark",
+      "swallows"
+    ],
+    "results": {
+      "relit_whole_object_holdout": {
+        "pattern": {
+          "frames": 16,
+          "objects": [
+            "kui"
+          ],
+          "direct": {
+            "mae_bands": 2.1293885030864197,
+            "exact": 0.13915412808641975,
+            "predicted_band_histogram": [
+              12302,
+              1060,
+              1693,
+              54212,
+              9921,
+              2896,
+              860,
+              0
+            ],
+            "within_one": 0.3668258101851852,
+            "nested_mean_iou": 0.22446645896023765
+          },
+          "continuous": {
+            "mae_bands": 2.0910252700617282,
+            "exact": 0.12009307484567901,
+            "predicted_band_histogram": [
+              0,
+              13,
+              627,
+              60003,
+              22301,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.3540943287037037,
+            "nested_mean_iou": 0.2467352378705741
+          }
+        },
+        "character": {
+          "frames": 16,
+          "objects": [
+            "melody"
+          ],
+          "direct": {
+            "mae_bands": 2.052071277006173,
+            "exact": 0.2019434799382716,
+            "predicted_band_histogram": [
+              7439,
+              1312,
+              1305,
+              59752,
+              9315,
+              2535,
+              1286,
+              0
+            ],
+            "within_one": 0.4164496527777778,
+            "nested_mean_iou": 0.3863348337427778
+          },
+          "continuous": {
+            "mae_bands": 1.8139347029320987,
+            "exact": 0.19029706790123457,
+            "predicted_band_histogram": [
+              0,
+              36,
+              1307,
+              59115,
+              22486,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.42896412037037035,
+            "nested_mean_iou": 0.41938086183514633
+          }
+        }
+      },
+      "synthetic_controls": {
+        "columns": [
+          "direct",
+          "continuous"
+        ],
+        "n": 24,
+        "groove_correct": [
+          0,
+          11
+        ],
+        "ridge_correct": [
+          4,
+          1
+        ],
+        "paint_only_changed_fraction": {
+          "direct": 0.1547148276748971,
+          "continuous": 0.12550636574074073
+        }
+      },
+      "real_scan_photos_same_site": {
+        "Boro_1": {
+          "direct": {
+            "mae_bands": 2.0250320581320795,
+            "exact": 0.14650566360333406,
+            "predicted_band_histogram": [
+              10085,
+              2073,
+              0,
+              14258,
+              8718,
+              1731,
+              567,
+              0
+            ],
+            "within_one": 0.4437914084206027,
+            "nested_mean_iou": 0.300516410939284
+          },
+          "continuous": {
+            "mae_bands": 1.527730284248771,
+            "exact": 0.19771852960034195,
+            "predicted_band_histogram": [
+              0,
+              99,
+              2485,
+              20312,
+              14536,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.5320047018593717,
+            "nested_mean_iou": 0.37844748140397044
+          }
+        },
+        "Boro_10": {
+          "direct": {
+            "mae_bands": 1.8163084749511558,
+            "exact": 0.17392266008036275,
+            "predicted_band_histogram": [
+              7123,
+              2264,
+              0,
+              8576,
+              7907,
+              1064,
+              193,
+              0
+            ],
+            "within_one": 0.46691488185202934,
+            "nested_mean_iou": 0.272816997345299
+          },
+          "continuous": {
+            "mae_bands": 1.6031629004313046,
+            "exact": 0.17783020606775538,
+            "predicted_band_histogram": [
+              0,
+              5,
+              2411,
+              15378,
+              9330,
+              3,
+              0,
+              0
+            ],
+            "within_one": 0.5300991631953405,
+            "nested_mean_iou": 0.3151675689043151
+          }
+        },
+        "Boro_11": {
+          "direct": {
+            "mae_bands": 2.452553730773237,
+            "exact": 0.10207978889621888,
+            "predicted_band_histogram": [
+              5713,
+              2401,
+              0,
+              12764,
+              6202,
+              1224,
+              497,
+              0
+            ],
+            "within_one": 0.3439463907503212,
+            "nested_mean_iou": 0.31014567646133473
+          },
+          "continuous": {
+            "mae_bands": 1.879448630255894,
+            "exact": 0.1201347175445297,
+            "predicted_band_histogram": [
+              0,
+              0,
+              1340,
+              17889,
+              9572,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.4251241276344571,
+            "nested_mean_iou": 0.39044109899437107
+          }
+        },
+        "Boro_13": {
+          "direct": {
+            "mae_bands": 2.1009191622415697,
+            "exact": 0.10331814873716273,
+            "predicted_band_histogram": [
+              8665,
+              1408,
+              0,
+              12836,
+              12152,
+              1460,
+              578,
+              0
+            ],
+            "within_one": 0.39917517992398716,
+            "nested_mean_iou": 0.23364870800870227
+          },
+          "continuous": {
+            "mae_bands": 1.6816895334106041,
+            "exact": 0.18588102105178037,
+            "predicted_band_histogram": [
+              0,
+              43,
+              1659,
+              22050,
+              13347,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.4664276665139222,
+            "nested_mean_iou": 0.29500377067568584
+          }
+        },
+        "Boro_15": {
+          "direct": {
+            "mae_bands": 1.9487935799319729,
+            "exact": 0.15316751700680273,
+            "predicted_band_histogram": [
+              7842,
+              5769,
+              0,
+              13743,
+              8348,
+              1380,
+              550,
+              0
+            ],
+            "within_one": 0.47066326530612246,
+            "nested_mean_iou": 0.2966965240893435
+          },
+          "continuous": {
+            "mae_bands": 1.5557238520408163,
+            "exact": 0.19068877551020408,
+            "predicted_band_histogram": [
+              0,
+              0,
+              3273,
+              21500,
+              12859,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.5278220663265306,
+            "nested_mean_iou": 0.3644792365556631
+          }
+        },
+        "Boro_16": {
+          "direct": {
+            "mae_bands": 2.0216700915374557,
+            "exact": 0.10856395612607082,
+            "predicted_band_histogram": [
+              19220,
+              554,
+              0,
+              10727,
+              4860,
+              1634,
+              476,
+              0
+            ],
+            "within_one": 0.37426276320354407,
+            "nested_mean_iou": 0.16853842791452517
+          },
+          "continuous": {
+            "mae_bands": 1.7871687438285608,
+            "exact": 0.10293293480291425,
+            "predicted_band_histogram": [
+              0,
+              0,
+              15,
+              24294,
+              13162,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.4229137199434229,
+            "nested_mean_iou": 0.28074176559057895
+          }
+        },
+        "Boro_4": {
+          "direct": {
+            "mae_bands": 1.9149289717190148,
+            "exact": 0.16385377297015508,
+            "predicted_band_histogram": [
+              5500,
+              2214,
+              0,
+              15208,
+              6119,
+              1074,
+              577,
+              0
+            ],
+            "within_one": 0.48598983448455624,
+            "nested_mean_iou": 0.23128848754676506
+          },
+          "continuous": {
+            "mae_bands": 1.6912550501759416,
+            "exact": 0.14410921412745992,
+            "predicted_band_histogram": [
+              0,
+              14,
+              1470,
+              17752,
+              11441,
+              15,
+              0,
+              0
+            ],
+            "within_one": 0.5078847908249706,
+            "nested_mean_iou": 0.28418014752380627
+          }
+        },
+        "Boro_6": {
+          "direct": {
+            "mae_bands": 1.8732478974769724,
+            "exact": 0.13075690828994793,
+            "predicted_band_histogram": [
+              5784,
+              94,
+              0,
+              15021,
+              8847,
+              218,
+              0,
+              0
+            ],
+            "within_one": 0.3901682018422106,
+            "nested_mean_iou": 0.22613160453601228
+          },
+          "continuous": {
+            "mae_bands": 1.7281738085702842,
+            "exact": 0.15695501268188494,
+            "predicted_band_histogram": [
+              0,
+              0,
+              1155,
+              20422,
+              8387,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.43088372713923373,
+            "nested_mean_iou": 0.263330529818754
+          }
+        },
+        "Boro_8": {
+          "direct": {
+            "mae_bands": 2.7849225125601427,
+            "exact": 0.0518355086525426,
+            "predicted_band_histogram": [
+              7425,
+              283,
+              0,
+              18164,
+              9958,
+              1011,
+              778,
+              0
+            ],
+            "within_one": 0.2276775033892448,
+            "nested_mean_iou": 0.4101812481254932
+          },
+          "continuous": {
+            "mae_bands": 2.563890587203275,
+            "exact": 0.0041202583800738985,
+            "predicted_band_histogram": [
+              0,
+              55,
+              1201,
+              25768,
+              10595,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.11738749036391186,
+            "nested_mean_iou": 0.44226097187504604
+          }
+        },
+        "Boro_9": {
+          "direct": {
+            "mae_bands": 2.3855694526704525,
+            "exact": 0.043793331707487025,
+            "predicted_band_histogram": [
+              7099,
+              0,
+              0,
+              3910,
+              17603,
+              91,
+              0,
+              0
+            ],
+            "within_one": 0.14646552625161133,
+            "nested_mean_iou": 0.222750173499139
+          },
+          "continuous": {
+            "mae_bands": 1.75643660941365,
+            "exact": 0.03438664947914852,
+            "predicted_band_histogram": [
+              0,
+              0,
+              518,
+              26423,
+              1762,
+              0,
+              0,
+              0
+            ],
+            "within_one": 0.4886597219802808,
+            "nested_mean_iou": 0.27598268908104523
+          }
+        }
+      }
+    },
+    "promotion": "none: experimental head; compare independently to established production baselines"
+  },
+  "stl_readback": {
+    "bounds_mm": [
+      85.0,
+      63.75,
+      2.8
+    ],
+    "triangles": 76822,
+    "closed_oriented_mesh": true,
+    "samples_per_layer": [
+      10254,
+      2086,
+      0,
+      14344,
+      8644,
+      1736,
+      568,
+      0
+    ],
+    "sha256": "c050e82011a3f3458dbd7330baa8053ae8d26c284eaff772d699cd0dec4b25c0"
+  },
+  "weighted_real_macro_mae_bands": {
+    "direct": 2.1323945931994053,
+    "continuous": 1.7774679999579102
+  }
+}
