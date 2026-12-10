@@ -1,0 +1,163 @@
+{
+  "kind": "true_known_height_export_no_rgb_no_inference_no_slicing",
+  "uniform_z_step_mm": 0.19999999999999998,
+  "nominal_base_mm": 1.6,
+  "results": {
+    "continuous_mm": {
+      "file_sha256": "3c226c8c01910412b053d864c8ec3d8cd8a3d158c29ab12127b6c32998096ab3",
+      "truth_sha256": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+      "triangles": 117110,
+      "dimension_xyz_mm": [
+        40.0,
+        40.0,
+        1.8599967956542969
+      ],
+      "flat_back": true,
+      "closed_single_solid": true,
+      "min_plate_thickness_mm": 1.600000023841858,
+      "signed_profiles_mm": {
+        "blank": {
+          "truth": 0.0,
+          "stl": 1.1920928955078125e-07
+        },
+        "paint": {
+          "truth": 0.0,
+          "stl": 1.1920928955078125e-07
+        },
+        "groove": {
+          "truth": -0.21936620771884918,
+          "stl": -0.21936607360839844
+        },
+        "painted_groove": {
+          "truth": -0.21936620771884918,
+          "stl": -0.21936607360839844
+        }
+      },
+      "groove_below_minus_0_03_mm": true,
+      "paint_abs_below_0_02_mm": true,
+      "placement": {
+        "reference_z_mm": 1.859996771812439
+      },
+      "groove_absolute_error_mm": {
+        "groove": 1.341104507446289e-07,
+        "painted_groove": 1.341104507446289e-07
+      }
+    },
+    "eight_fixed_mm": {
+      "file_sha256": "f28969aabab747c8efd8afbbde57637e1bda723e9fb13de7ef00cca95eead1a0",
+      "truth_sha256": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+      "triangles": 117110,
+      "dimension_xyz_mm": [
+        40.0,
+        40.0,
+        2.0
+      ],
+      "flat_back": true,
+      "closed_single_solid": true,
+      "min_plate_thickness_mm": 1.7999999523162842,
+      "signed_profiles_mm": {
+        "blank": {
+          "truth": 0.0,
+          "stl": 0.0
+        },
+        "paint": {
+          "truth": 0.0,
+          "stl": 0.0
+        },
+        "groove": {
+          "truth": -0.21936620771884918,
+          "stl": -0.19709300994873047
+        },
+        "painted_groove": {
+          "truth": -0.21936620771884918,
+          "stl": -0.19709300994873047
+        }
+      },
+      "groove_below_minus_0_03_mm": true,
+      "paint_abs_below_0_02_mm": true,
+      "placement": {
+        "reference_z_mm": 2.0,
+        "samples_per_level": [
+          0,
+          920,
+          56680,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "groove_absolute_error_mm": {
+        "groove": 0.022273197770118713,
+        "painted_groove": 0.022273197770118713
+      }
+    },
+    "eight_percentile_contrast": {
+      "file_sha256": "c3aae14ea46c9cc05ec12f4b5684d4b247cb41fa0ddb9cf8d2282db3d82a2809",
+      "truth_sha256": "0db303da989ae5ee383b9e625e4047d460ae5b1a55a59e878e15c1b65922e279",
+      "triangles": 117110,
+      "dimension_xyz_mm": [
+        40.0,
+        40.0,
+        3.0
+      ],
+      "flat_back": true,
+      "closed_single_solid": true,
+      "min_plate_thickness_mm": 1.600000023841858,
+      "signed_profiles_mm": {
+        "blank": {
+          "truth": 0.0,
+          "stl": 0.0
+        },
+        "paint": {
+          "truth": 0.0,
+          "stl": 0.0
+        },
+        "groove": {
+          "truth": -0.21936620771884918,
+          "stl": -1.3514535427093506
+        },
+        "painted_groove": {
+          "truth": -0.21936620771884918,
+          "stl": -1.3514533042907715
+        }
+      },
+      "groove_below_minus_0_03_mm": true,
+      "paint_abs_below_0_02_mm": true,
+      "placement": {
+        "levels": 8,
+        "step_mm": 0.19999999999999998,
+        "heights_mm": [
+          1.6,
+          1.8,
+          2.0,
+          2.2,
+          2.4,
+          2.6,
+          2.8,
+          3.0
+        ],
+        "samples_per_level": [
+          1168,
+          56,
+          32,
+          64,
+          48,
+          92,
+          100,
+          56040
+        ],
+        "input_window_mm": [
+          1.8067531238496306,
+          1.859996771812439
+        ],
+        "reference_z_mm": 3.0
+      },
+      "groove_absolute_error_mm": {
+        "groove": 1.1320873349905014,
+        "painted_groove": 1.1320870965719223
+      }
+    }
+  }
+}
