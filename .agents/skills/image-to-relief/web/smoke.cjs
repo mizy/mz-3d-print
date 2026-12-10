@@ -31,6 +31,18 @@ async function main() {
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),result.sha256);
     assert.equal(bytes.length,84+50*bytes.readUInt32LE(80));
     assert.equal(bytes.readUInt32LE(80),result.triangles);
+    assert.equal(result.height_levels.levels,8);
+    assert.equal(await page.locator('#level-ticks li').count(),8);
+    const allowable = [0, ...result.height_levels.heights_mm];
+    for(let i=0;i<result.triangles;i++) {
+      for(let v=0;v<3;v++) {
+        const z=bytes.readFloatLE(84 + i*50 + 20 + 12*v);
+        assert(allowable.some(level=> Math.abs(level-z) < 1e-5),
+               'off-level STL vertex: '+z);
+      }
+    }
+    assert.equal(await page.locator('#height-zoom').inputValue(),'1');
+
     const rejected=await page.request.post(origin+'/predict',{headers:{Origin:'https://example.invalid','X-Relief-Local':'1'},data:'test'});
     assert.equal(rejected.status(),403);
     assert.equal(await page.locator('#viewer').getAttribute('data-display-mode'),'height');
@@ -63,6 +75,23 @@ async function main() {
     await capture('wireframe');
     assert.equal(new Set(captures.values()).size,4,'modes must render differently');
     await page.getByRole('button',{name:'斜视',exact:true}).click();
+    await page.getByRole('button',{name:'实体',exact:true}).click();
+    await capture('solid');
+    const trueScale = captures.get('solid');
+    await page.locator('#height-zoom').selectOption('8');
+    await page.waitForFunction(()=>document.querySelector('#viewer').dataset.heightScale==='8');
+    await capture('solid');
+    assert.notEqual(captures.get('solid'),trueScale,'8× must change the rendered surface');
+    await page.getByRole('button',{name:'线框',exact:true}).click();
+    await capture('wireframe');
+    const expandedWireframe = captures.get('wireframe');
+    await page.locator('#height-zoom').selectOption('1');
+    await page.waitForFunction(()=>document.querySelector('#viewer').dataset.heightScale==='1');
+    await capture('wireframe');
+    assert.notEqual(captures.get('wireframe'),expandedWireframe,'1× must restore wireframe geometry');
+    await page.locator('#height-zoom').selectOption('4');
+    await page.waitForFunction(()=>document.querySelector('#viewer').dataset.heightScale==='4');
+
     await page.getByRole('button',{name:'正视',exact:true}).click();
     assert.equal(await page.locator('#download').getAttribute('href'),stlPath);
     const after=await page.request.get(origin+stlPath);

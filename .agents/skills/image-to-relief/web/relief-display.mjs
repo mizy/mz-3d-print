@@ -1,4 +1,4 @@
-/* These inspection materials run inside the pinned mz-3d-viewer. They never alter vertices or the STL. */
+/* Inspection uses an in-memory mesh; the downloadable STL is never modified. */
 import {BufferAttribute, BufferGeometry, DoubleSide, LineBasicMaterial, LineLoop, MeshBasicNodeMaterial} from 'three/webgpu';
 import {color, float, mix, normalLocal, positionLocal, uniform, smoothstep, vec3} from 'three/tsl';
 
@@ -29,7 +29,7 @@ function niceStep(span) {
   return ([1, 2, 5, 10].find(x => x * factor >= raw) ?? 10) * factor;
 }
 
-export function prepareReliefInspection(viewer, referenceMm) {
+export function prepareReliefInspection(viewer, referenceMm, baseMm, pitchMm) {
   const handle = viewer.stage.active;
   if (!handle || handle.appearance.surfaces.length !== 1) throw Error('预期一个浮雕 STL 实体');
   const surface = handle.appearance.surfaces[0];
@@ -47,17 +47,20 @@ export function prepareReliefInspection(viewer, referenceMm) {
   }
   const lo = zMin-referenceMm, hi = zMax-referenceMm;
   const span = zMax-zMin;
-  const step = uniform(niceStep(span));
-  const height = positionLocal.z.sub(referenceMm);
+  const step = uniform(pitchMm > 0 ? pitchMm : niceStep(span));
+  const exaggeration = uniform(1);
+  const anchor = Number.isFinite(baseMm) ? baseMm : zMin;
+  const height = positionLocal.z.sub(anchor).div(exaggeration).add(anchor-referenceMm);
   const x = height.sub(lo).div(Math.max(.000001,span)).clamp(0,1);
   const t = span <= .000001 ? float(.5) : x;
   const ramp = mix(mix(color(0x173a69),color(0x4ba9a0),t.mul(2).clamp(0,1)),
                    color(0xffcf6c),t.mul(2).sub(1).clamp(0,1));
-  const top = normalLocal.z.greaterThan(.01);
+  const top = normalLocal.z.greaterThan(.000001);
   const sides = color(0x8c918c);
   const depth = new MeshBasicNodeMaterial({side: DoubleSide, toneMapped:false});
   depth.colorNode = top.select(ramp,sides);
-  const h = height.div(step);
+  // For the eight-level field, trace the boundary between neighboring plateaus.
+  const h = height.sub(pitchMm > 0 ? anchor-referenceMm : 0).div(step).sub(pitchMm > 0 ? .5 : 0);
   const band = h.fract();
   const distance = band.min(float(1).sub(band));
   const pixel = h.fwidth();
@@ -74,9 +77,37 @@ export function prepareReliefInspection(viewer, referenceMm) {
   const outline = makeFootprintOutline(surface.mesh.geometry);
   outline.visible = false;
   surface.mesh.add(outline);
-  const state = {handle,surface,original:surface.material,depth,contour,lit,outline,lightSign,step,lo,hi,referenceMm};
+  const state = {handle,surface,original:surface.material,depth,contour,lit,outline,lightSign,step,lo,hi,referenceMm,exaggeration,anchor};
   attached.set(viewer,state);
   return {lo,hi,step:step.value,referenceMm};
+}
+
+export function setReliefHeightScale(viewer, factor) {
+  const s = attached.get(viewer);
+  if (!s || viewer.stage.active !== s.handle || ![1,2,4,8].includes(factor)) return;
+  if (s.exaggeration.value === factor) return;
+  const g = s.surface.mesh.geometry;
+  const p = g.getAttribute('position'), n = g.getAttribute('normal');
+  const rim = s.outline.geometry.getAttribute('position');
+  // Restore from the immutable imported values each time, not from the prior preview.
+  s.originalZ ??= Float32Array.from({length:p.count}, (_,i) => p.getZ(i));
+  s.originalNormals ??= n.array.slice();
+  s.originalRim ??= Float32Array.from({length:rim.count}, (_,i) => rim.getZ(i));
+  const z = h => h <= s.anchor + .000001 ? h : s.anchor + (h - s.anchor)*factor;
+  for (let i=0; i<p.count; i++) {
+    p.setZ(i,z(s.originalZ[i]));
+    const x=s.originalNormals[3*i], y=s.originalNormals[3*i+1], rawZ=s.originalNormals[3*i+2];
+    const nz=rawZ > 0 ? rawZ/factor : rawZ;
+    const k=factor === 1 ? 1 : Math.hypot(x,y,nz) || 1;
+    n.setXYZ(i,x/k,y/k,nz/k);
+  }
+  for (let i=0; i<rim.count; i++) rim.setZ(i,z(s.originalRim[i]-.002)+.002);
+  p.needsUpdate = n.needsUpdate = rim.needsUpdate = true;
+  g.computeBoundingBox();
+  g.computeBoundingSphere();
+  s.outline.geometry.computeBoundingSphere();
+  s.handle.box.setFromObject(s.handle.root);
+  s.exaggeration.value = factor;
 }
 
 export async function reliefMode(viewer, mode, stepMm, lightSign=1) {

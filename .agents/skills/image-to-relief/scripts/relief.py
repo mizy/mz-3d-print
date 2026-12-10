@@ -51,6 +51,30 @@ def signed_height_field(a, shape, invert, base, limit):
                "nominal_plane_z_mm": base-lo*strength,
                "prediction_range_mm": [float(a.min()), float(a.max())]}
 
+def quantize_height_field(z, base_mm, range_mm, levels, reference_mm):
+    """Map predicted geometry (not RGB) onto a fixed set of printable Z samples."""
+    z = np.asarray(z, dtype=np.float64)
+    lo, hi = np.percentile(z, (2, 98)).tolist()
+    # A sparse engraving can occupy fewer than 2% of the samples.
+    if hi - lo <= 1e-6:
+        lo, hi = float(z.min()), float(z.max())
+    nominal = np.linspace(base_mm, base_mm + range_mm, levels)
+    if hi - lo <= 1e-6:
+        bins = np.zeros(z.shape, dtype=np.intp)
+        reference = base_mm
+    else:
+        def level_fraction(a):
+            return np.clip((a - lo) / (hi - lo), 0., 1.)
+        bins = np.floor(level_fraction(z) * (levels - 1) + .5).astype(np.intp)
+        reference = float(base_mm + range_mm * level_fraction(reference_mm))
+    return nominal[bins], {
+        "levels": levels, "step_mm": range_mm / (levels - 1),
+        "heights_mm": nominal.tolist(),
+        "samples_per_level": np.bincount(bins.ravel(), minlength=levels).tolist(),
+        "input_window_mm": [lo, hi], "reference_z_mm": reference,
+    }
+
+
 def mesh(z, w, d):
     ny, nx = z.shape
     x, y = np.meshgrid(np.linspace(0, w, nx), np.linspace(0, d, ny))
@@ -123,6 +147,7 @@ def main():
     parser.add_argument("--depth-mm", type=float, help="Y dimension. Default: retain cropped image aspect ratio.")
     parser.add_argument("--base-mm", type=float, default=1.6)
     parser.add_argument("--relief-mm", type=float, default=1.2)
+    parser.add_argument("--height-levels", type=int, choices=[8], help="Normalize the height field to eight fixed Z levels")
     parser.add_argument("--crop", type=int, nargs=4, metavar=("L", "T", "R", "B"))
     parser.add_argument("--invert", action="store_true")
     parser.add_argument("--gamma", type=float, default=1)
@@ -252,6 +277,11 @@ def main():
             updated = np.clip(z + signed_residual, args.base_mm, args.base_mm + args.relief_mm)
         detail_delta_range = [round(float(np.min(updated-z)), 5), round(float(np.max(updated-z)), 5)]
         z = np.ascontiguousarray(updated)
+    height_levels = None
+    if args.height_levels:
+        reference = native_report["nominal_plane_z_mm"] if native_report else args.base_mm
+        z, height_levels = quantize_height_field(
+            z, args.base_mm, args.relief_mm, args.height_levels, reference)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(prefix=".relief-", dir=args.output.parent) as temp:
         temp = Path(temp)
@@ -263,6 +293,8 @@ def main():
                   detail_backend="trained-cnn" if args.detail_weights else "moge-2-onnx" if args.moge_weights else None,
                   detail_checkpoint_sha256=sha(detail_path) if detail_path else None,
                   detail_strength=args.detail_strength if detail_path else None, detail_delta_range_mm=detail_delta_range)
+        if height_levels is not None:
+            qa["height_levels"] = height_levels
         if normal_fit is not None:
             qa["normal_fit"] = normal_fit
         if native_report is not None:

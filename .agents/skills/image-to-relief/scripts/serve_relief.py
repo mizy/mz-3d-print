@@ -168,7 +168,7 @@ class Handler(BaseHTTPRequestHandler):
             image.write_bytes(data)
             try:
                 proc = subprocess.run([str(ROOT / 'relief'), str(image), str(work / 'relief.stl'),
-                                       *dimensions, *args], capture_output=True, timeout=150, check=False)
+                                       *dimensions, '--height-levels', '8', *args], capture_output=True, timeout=150, check=False)
             except subprocess.TimeoutExpired:
                 return self.json_response({'error': '推理超时，可换较小的图片再试'}, 504)
             finally:
@@ -184,7 +184,8 @@ class Handler(BaseHTTPRequestHandler):
                                 'preview': f'/result/{key}/relief.preview.png',
                                 'height': f'/result/{key}/relief.height.png',
                                 'qa': f'/result/{key}/relief.json', 'bounds_mm': report['bounds_mm'],
-                                'reference_z_mm': report.get('native_mapping', {}).get('nominal_plane_z_mm', report['base_mm']),
+                                'reference_z_mm': report['height_levels']['reference_z_mm'],
+                                'base_mm': report['base_mm'], 'height_levels': report['height_levels'],
                                 'triangles': report['triangles'], 'sha256': report['sha256']}, 201)
         except (OSError, TimeoutError):
             self.close_connection = True

@@ -8,7 +8,7 @@ let viewer, viewerLib, inputUrl, requestInFlight = false, selection = 0;
 const resultSource = byId('result-source'), resultInput = byId('result-input');
 const resultLinks = ['download', 'height', 'qa'];
 let mode = 'height', modeToken = 0, lightSign = 1;
-const lightControls = byId('light-controls');
+const lightControls = byId('light-controls'), zoom = byId('height-zoom');
 const number = x => Number(x.toFixed(3));
 const signed = x => (number(x) > 0 ? '+' : '') + number(x) + ' mm';
 
@@ -22,7 +22,7 @@ function clearResult() {
     byId(key).hidden = true;
     byId(key).removeAttribute('href');
   }
-  for (const id of ['comparison', 'controls', 'height-legend', 'contour-legend', 'light-controls', 'viewer', 'result-input']) {
+  for (const id of ['comparison', 'controls', 'height-legend', 'contour-legend', 'light-controls', 'viewer', 'result-input', 'level-scale', 'height-zoom-controls']) {
     byId(id).hidden = true;
   }
   byId('comparison').open = false;
@@ -30,6 +30,7 @@ function clearResult() {
   byId('result-original').removeAttribute('src');
   resultSource.textContent = '';
   canvas.dataset.meshLoaded = 'false';
+  zoom.value = canvas.dataset.heightScale = '1';
   fallback.hidden = false;
   fallback.textContent = file.files.length ? '生成后，在这里查看模型。' : '选图后，在这里查看模型。';
 }
@@ -50,6 +51,19 @@ function setInspectionLabels(range) {
   for (const interval of [range.step / 2, range.step, range.step * 2, range.step * 5]) {
     step.add(new Option(number(interval) + ' mm', interval, interval === range.step, interval === range.step));
   }
+}
+function setLevelScale(data) {
+  if (!data) return;
+  byId('level-gap').textContent = '每档 ' + number(data.step_mm) + ' mm · 浅灰为未使用档';
+  byId('level-ticks').replaceChildren(...data.heights_mm.map((height,i) => {
+    const item = document.createElement('li');
+    item.style.setProperty('--level-hue', String(214 - 170*i/7));
+    item.dataset.empty = String(data.samples_per_level[i] === 0);
+    item.textContent = number(height);
+    item.title = '第 ' + (i+1) + ' 档 · 距平底 ' + number(height) + ' mm';
+    return item;
+  }));
+  byId('level-scale').hidden = false;
 }
 async function setMode(next) {
   if (!viewer || canvas.dataset.meshLoaded !== 'true') return;
@@ -72,6 +86,20 @@ byId('relight').onclick = async () => {
     byId('relight').setAttribute('aria-pressed',String(lightSign < 0));
   } catch {
     update('无法更新光向。',true);
+  }
+};
+zoom.onchange = async () => {
+  if (!viewer || canvas.dataset.meshLoaded !== 'true') return;
+  const factor = Number(zoom.value);
+  try {
+    const first = canvas.dataset.heightScale === '1' && factor > 1;
+    viewerLib.setReliefHeightScale(viewer,factor);
+    if (first) viewer.stage.setViewDirection([.45,-.65,1.7]);
+    viewer.stage.fitToActive();
+    await setMode(mode);
+    canvas.dataset.heightScale = String(factor);
+  } catch {
+    update('无法放大预览，STL 不受影响。',true);
   }
 };
 byId('front').onclick = () => viewer?.stage.setStandardView('front');
@@ -106,6 +134,7 @@ form.addEventListener('submit', async event => {
     }
     byId('comparison').hidden = false;
     byId('shade').src = result.preview;
+    setLevelScale(result.height_levels);
     const line = result.bounds_mm.map(n => Number(n.toFixed(2))).join(' × ') + ' mm · 封闭网格';
     try {
       canvas.dataset.meshLoaded = 'false';
@@ -140,7 +169,7 @@ form.addEventListener('submit', async event => {
         reference = qa.native_mapping?.nominal_plane_z_mm ?? qa.base_mm;
       }
       if (!current()) return;
-      const range = viewerLib.prepareReliefInspection(viewer,reference);
+      const range = viewerLib.prepareReliefInspection(viewer,reference,result.base_mm,result.height_levels?.step_mm);
       setInspectionLabels(range);
       viewer.stage.setStandardView('front',false);
       canvas.dataset.renderer = viewer.backend;
@@ -148,6 +177,7 @@ form.addEventListener('submit', async event => {
       await setMode(mode);
       if (!current()) return;
       byId('controls').hidden = false;
+      byId('height-zoom-controls').hidden = false;
       const span = range.hi - range.lo;
       update(line + ' · 表面起伏 ' + number(span) + ' mm');
     } catch (error) {

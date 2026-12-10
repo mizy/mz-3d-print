@@ -20,10 +20,10 @@
 <div class="numbers">
 <label>宽（mm）<input name="width" type="number" value="85" min="10" max="250" required></label>
 <label>底厚（mm）<input name="base" type="number" value="1.6" min=".6" max="8" step=".1" required></label>
-<label>浮雕高度上限（mm）<input name="relief" type="number" value="1.2" min=".15" max="6" step=".05" required></label>
+<label>浮雕总高度差（mm）<input name="relief" type="number" value="1.2" min=".15" max="6" step=".05" required></label>
 </div>
 <button id="generate" type="submit">生成浮雕</button>
-<p class="note">默认保持原图比例。单张图只能估计凹凸，深度不是实测值。</p>
+<p class="note">按原图比例生成平底浮雕。模型预测的深度会归到 8 档，不是实测深度。</p>
 </form>
 </section>
 <section class="panel result" aria-labelledby="result-title">
@@ -42,6 +42,11 @@
     <button type="button" id="fit">适配</button>
   </div>
 </div>
+<div id="height-zoom-controls" class="zoom-row" hidden>
+  <label for="height-zoom">预览高度差</label>
+  <select id="height-zoom"><option value="1">1× 实际</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select>
+  <span>只放大浮雕起伏，不改 STL</span>
+</div>
 <div class="viewport">
 <canvas id="viewer" aria-label="浮雕三维模型" hidden></canvas>
 <div id="placeholder">选图后，在这里查看模型。</div>
@@ -50,11 +55,15 @@
   <button type="button" id="relight" aria-pressed="false">换光向</button><span>斜光照亮表面，不改变几何。</span>
 </div>
 <div id="height-legend" class="view-note" hidden>
-  <span>相对底板表面</span>
+  <span>相对参考面</span>
   <span id="height-low"></span><span class="height-ramp" aria-hidden="true"></span><span id="height-high"></span>
 </div>
 <div id="contour-legend" class="view-note" hidden>
   <label for="step">等高线间距</label><select id="step"></select><span>显示外轮廓及相同高度的线条，不是网格三角线。</span>
+</div>
+<div id="level-scale" class="level-scale" hidden>
+  <div><strong>8 档实际高度</strong><span id="level-gap"></span></div>
+  <ol id="level-ticks" aria-label="各档距平底的高度（mm）"></ol>
 </div>
 <p id="status" role="status" aria-live="polite"></p>
 <details id="comparison" hidden><summary>原图、正反打光与高度图</summary><figure id="result-input" hidden><figcaption id="result-source"></figcaption><img id="result-original" alt="本次生成使用的原图"></figure><img id="shade" alt="同一浮雕从两方向打光"><a id="height" download="relief.height.png">下载 16 位高度图</a> · <a id="qa" download="relief.json">几何校核</a></details>
