@@ -30,7 +30,7 @@ def main():
         not all(np.isfinite(v) and v>0 for v in (a.width_mm,a.base_mm,a.relief_mm))):
         p.error('Expected a new STL and positive finite dimensions')
     with np.load(a.prediction,allow_pickle=False) as f:
-        if str(f['architecture'])!='direct-height-layers-v1':
+        if str(f['architecture']) not in ('direct-height-layers-v1','frequency-to-eight-height-v1'):
             p.error('Expected a direct layer prediction')
         z,counts=compose(f['support_masks'],a.base_mm,a.relief_mm)
         if not np.array_equal(f['support_masks'].sum(axis=0)-1,f['band']):

@@ -1,0 +1,1791 @@
+{
+  "geometry": "relative band errors, not metric depth; real panels are one scene family",
+  "replay": "Pinned split fixtures and real Borobudur ref in direct-height-layers-v1.json",
+  "runs": {
+    "r288": {
+      "architecture": "frequency-to-eight-height-v1",
+      "seed": 91362,
+      "steps": 288,
+      "comparison_key": {
+        "direct": "frequency bands",
+        "continuous": "raw RGB control with the same height-map branches and eight-band head (not a continuous output)"
+      },
+      "results": {
+        "relit_whole_object_holdout": {
+          "pattern": {
+            "frames": 16,
+            "objects": [
+              "kui"
+            ],
+            "direct": {
+              "mae_bands": 1.9677854938271604,
+              "exact": 0.11222029320987655,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                82944,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.3661024305555556,
+              "nested_mean_iou": 0.22584945436507936
+            },
+            "continuous": {
+              "mae_bands": 1.9677854938271604,
+              "exact": 0.11222029320987655,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                82944,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.3661024305555556,
+              "nested_mean_iou": 0.22584945436507936
+            }
+          },
+          "character": {
+            "frames": 16,
+            "objects": [
+              "melody"
+            ],
+            "direct": {
+              "mae_bands": 1.894434799382716,
+              "exact": 0.22393422067901234,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                82944,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.41702835648148145,
+              "nested_mean_iou": 0.38570601851851855
+            },
+            "continuous": {
+              "mae_bands": 1.894434799382716,
+              "exact": 0.22393422067901234,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                82944,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.41702835648148145,
+              "nested_mean_iou": 0.38570601851851855
+            }
+          }
+        },
+        "synthetic_controls": {
+          "columns": [
+            "direct",
+            "continuous"
+          ],
+          "n": 24,
+          "groove_correct": [
+            0,
+            0
+          ],
+          "ridge_correct": [
+            0,
+            0
+          ],
+          "paint_only_changed_fraction": {
+            "direct": 0.0,
+            "continuous": 0.0
+          }
+        },
+        "real_scan_photos_same_site": {
+          "Boro_1": {
+            "direct": {
+              "mae_bands": 1.4688234665526823,
+              "exact": 0.19122675785424237,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37432,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5548461209660184,
+              "nested_mean_iou": 0.3444226483070253
+            },
+            "continuous": {
+              "mae_bands": 1.4688234665526823,
+              "exact": 0.19122675785424237,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37432,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5548461209660184,
+              "nested_mean_iou": 0.3444226483070253
+            }
+          },
+          "Boro_10": {
+            "direct": {
+              "mae_bands": 1.3933719172779888,
+              "exact": 0.20389280053083644,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                27127,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5760312603678991,
+              "nested_mean_iou": 0.3016815086708551
+            },
+            "continuous": {
+              "mae_bands": 1.3933719172779888,
+              "exact": 0.20389280053083644,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                27127,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5760312603678991,
+              "nested_mean_iou": 0.3016815086708551
+            }
+          },
+          "Boro_11": {
+            "direct": {
+              "mae_bands": 1.8442415193916877,
+              "exact": 0.145238012569008,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                28801,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.4331446824763029,
+              "nested_mean_iou": 0.3645458739031879
+            },
+            "continuous": {
+              "mae_bands": 1.8442415193916877,
+              "exact": 0.145238012569008,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                28801,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.4331446824763029,
+              "nested_mean_iou": 0.3645458739031879
+            }
+          },
+          "Boro_13": {
+            "direct": {
+              "mae_bands": 1.3037817730936143,
+              "exact": 0.2528370036928219,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37099,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.6522008679479231,
+              "nested_mean_iou": 0.2988528762808393
+            },
+            "continuous": {
+              "mae_bands": 1.3037817730936143,
+              "exact": 0.2528370036928219,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37099,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.6522008679479231,
+              "nested_mean_iou": 0.2988528762808393
+            }
+          },
+          "Boro_15": {
+            "direct": {
+              "mae_bands": 1.5336150085034013,
+              "exact": 0.167703018707483,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37632,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5138711734693877,
+              "nested_mean_iou": 0.33146562196307094
+            },
+            "continuous": {
+              "mae_bands": 1.5336150085034013,
+              "exact": 0.167703018707483,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37632,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5138711734693877,
+              "nested_mean_iou": 0.33146562196307094
+            }
+          },
+          "Boro_16": {
+            "direct": {
+              "mae_bands": 1.5762589736062556,
+              "exact": 0.15609404606228816,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37471,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5498118545008139,
+              "nested_mean_iou": 0.25434526510024896
+            },
+            "continuous": {
+              "mae_bands": 1.5762589736062556,
+              "exact": 0.15609404606228816,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37471,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5498118545008139,
+              "nested_mean_iou": 0.25434526510024896
+            }
+          },
+          "Boro_4": {
+            "direct": {
+              "mae_bands": 1.313599635084061,
+              "exact": 0.24234328163690863,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                30692,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.647139319692428,
+              "nested_mean_iou": 0.2863333395393867
+            },
+            "continuous": {
+              "mae_bands": 1.313599635084061,
+              "exact": 0.24234328163690863,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                30692,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.647139319692428,
+              "nested_mean_iou": 0.2863333395393867
+            }
+          },
+          "Boro_6": {
+            "direct": {
+              "mae_bands": 1.5221932986250166,
+              "exact": 0.15992524362568417,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                29964,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5136163396075291,
+              "nested_mean_iou": 0.2518593741060701
+            },
+            "continuous": {
+              "mae_bands": 1.5221932986250166,
+              "exact": 0.15992524362568417,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                29964,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5136163396075291,
+              "nested_mean_iou": 0.2518593741060701
+            }
+          },
+          "Boro_8": {
+            "direct": {
+              "mae_bands": 2.834285866184641,
+              "exact": 0.0009569632366623248,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37619,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.006672160344506765,
+              "nested_mean_iou": 0.39979417695465436
+            },
+            "continuous": {
+              "mae_bands": 2.834285866184641,
+              "exact": 0.0009569632366623248,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                37619,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.006672160344506765,
+              "nested_mean_iou": 0.39979417695465436
+            }
+          },
+          "Boro_9": {
+            "direct": {
+              "mae_bands": 1.7686304567466815,
+              "exact": 0.03222659652301153,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                28703,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5009232484409295,
+              "nested_mean_iou": 0.2553789797980301
+            },
+            "continuous": {
+              "mae_bands": 1.7686304567466815,
+              "exact": 0.03222659652301153,
+              "predicted_band_histogram": [
+                0,
+                0,
+                0,
+                28703,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5009232484409295,
+              "nested_mean_iou": 0.2553789797980301
+            }
+          }
+        }
+      },
+      "isolated_halo": {
+        "frequency": {
+          "halo": [
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ridge": [
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "groove": [
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "same_geometry_drift": [
+            {
+              "name": "ridge",
+              "case": 0,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 0,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "ridge",
+              "case": 1,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 1,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "ridge",
+              "case": 2,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 2,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            }
+          ]
+        },
+        "raw_rgb": {
+          "halo": [
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.0,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ridge": [
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "groove": [
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0,
+              "groove": 0.0,
+              "contrast": 0.0,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "same_geometry_drift": [
+            {
+              "name": "ridge",
+              "case": 0,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 0,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "ridge",
+              "case": 1,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 1,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "ridge",
+              "case": 2,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            },
+            {
+              "name": "groove",
+              "case": 2,
+              "changed_fraction": 0.0,
+              "band_mae": 0.0
+            }
+          ]
+        }
+      },
+      "promotion": "none"
+    },
+    "controlled384": {
+      "architecture": "frequency-to-eight-height-v1",
+      "controlled_and_reweighted": true,
+      "seed": 91362,
+      "steps": 384,
+      "comparison_key": {
+        "direct": "frequency bands",
+        "continuous": "raw RGB control with the same height-map branches and eight-band head (not a continuous output)"
+      },
+      "results": {
+        "relit_whole_object_holdout": {
+          "pattern": {
+            "frames": 16,
+            "objects": [
+              "kui"
+            ],
+            "direct": {
+              "mae_bands": 1.9792510609567902,
+              "exact": 0.11300395447530864,
+              "predicted_band_histogram": [
+                0,
+                9,
+                270,
+                80570,
+                2095,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.3646556712962963,
+              "nested_mean_iou": 0.22889692960121993
+            },
+            "continuous": {
+              "mae_bands": 2.3130787037037037,
+              "exact": 0.17564863040123457,
+              "predicted_band_histogram": [
+                25087,
+                0,
+                180,
+                32871,
+                5951,
+                16861,
+                1994,
+                0
+              ],
+              "within_one": 0.3751929012345679,
+              "nested_mean_iou": 0.22587206768969287
+            }
+          },
+          "character": {
+            "frames": 16,
+            "objects": [
+              "melody"
+            ],
+            "direct": {
+              "mae_bands": 1.8881172839506173,
+              "exact": 0.21825569058641975,
+              "predicted_band_histogram": [
+                0,
+                25,
+                986,
+                78056,
+                3858,
+                19,
+                0,
+                0
+              ],
+              "within_one": 0.4171006944444444,
+              "nested_mean_iou": 0.39122703380966567
+            },
+            "continuous": {
+              "mae_bands": 2.509958526234568,
+              "exact": 0.16179591049382716,
+              "predicted_band_histogram": [
+                20073,
+                0,
+                1340,
+                44454,
+                6879,
+                9408,
+                782,
+                8
+              ],
+              "within_one": 0.31460985725308643,
+              "nested_mean_iou": 0.33139378115805734
+            }
+          }
+        },
+        "synthetic_controls": {
+          "columns": [
+            "direct",
+            "continuous"
+          ],
+          "n": 24,
+          "groove_correct": [
+            0,
+            0
+          ],
+          "ridge_correct": [
+            1,
+            10
+          ],
+          "paint_only_changed_fraction": {
+            "direct": 0.1205713091563786,
+            "continuous": 0.35386927726337447
+          }
+        },
+        "real_scan_photos_same_site": {
+          "Boro_1": {
+            "direct": {
+              "mae_bands": 1.5530294934815132,
+              "exact": 0.16411092113699507,
+              "predicted_band_histogram": [
+                0,
+                0,
+                6311,
+                29036,
+                2085,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5311765334473179,
+              "nested_mean_iou": 0.33828837990723176
+            },
+            "continuous": {
+              "mae_bands": 1.5416755717033555,
+              "exact": 0.17923167343449456,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4770,
+                32559,
+                103,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5197691814490276,
+              "nested_mean_iou": 0.3326354127667113
+            }
+          },
+          "Boro_10": {
+            "direct": {
+              "mae_bands": 1.4283923765989603,
+              "exact": 0.20042761824012975,
+              "predicted_band_histogram": [
+                0,
+                0,
+                8397,
+                16891,
+                1839,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5792383971688724,
+              "nested_mean_iou": 0.2950063402148101
+            },
+            "continuous": {
+              "mae_bands": 1.3776311424042467,
+              "exact": 0.19272311718951599,
+              "predicted_band_histogram": [
+                0,
+                0,
+                2859,
+                24172,
+                96,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5874589891989531,
+              "nested_mean_iou": 0.2998268035464127
+            }
+          },
+          "Boro_11": {
+            "direct": {
+              "mae_bands": 1.9435783479740287,
+              "exact": 0.12343321412450957,
+              "predicted_band_histogram": [
+                0,
+                0,
+                3529,
+                24172,
+                1100,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.3995347383771397,
+              "nested_mean_iou": 0.3542939569259991
+            },
+            "continuous": {
+              "mae_bands": 1.9221902017291066,
+              "exact": 0.13603694316169576,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4368,
+                24236,
+                197,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.4241172181521475,
+              "nested_mean_iou": 0.3523881095992468
+            }
+          },
+          "Boro_13": {
+            "direct": {
+              "mae_bands": 1.4656190193805763,
+              "exact": 0.20515377772985796,
+              "predicted_band_histogram": [
+                0,
+                0,
+                7450,
+                27751,
+                1898,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.6184263726785089,
+              "nested_mean_iou": 0.2792098472472618
+            },
+            "continuous": {
+              "mae_bands": 1.2171217553033775,
+              "exact": 0.3094692579314806,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4817,
+                32206,
+                76,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.6735761071727001,
+              "nested_mean_iou": 0.3025620523350395
+            }
+          },
+          "Boro_15": {
+            "direct": {
+              "mae_bands": 1.6203497023809523,
+              "exact": 0.1367718962585034,
+              "predicted_band_histogram": [
+                0,
+                0,
+                9064,
+                26660,
+                1908,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.4908854166666667,
+              "nested_mean_iou": 0.32026480438350813
+            },
+            "continuous": {
+              "mae_bands": 1.5499043367346939,
+              "exact": 0.17442602040816327,
+              "predicted_band_histogram": [
+                0,
+                0,
+                5031,
+                32525,
+                76,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5066964285714286,
+              "nested_mean_iou": 0.3259578458251932
+            }
+          },
+          "Boro_16": {
+            "direct": {
+              "mae_bands": 1.386058551946839,
+              "exact": 0.24763150169464385,
+              "predicted_band_histogram": [
+                0,
+                0,
+                14066,
+                22380,
+                1025,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.628966400683195,
+              "nested_mean_iou": 0.25385686750503145
+            },
+            "continuous": {
+              "mae_bands": 1.5929919137466306,
+              "exact": 0.15131701849430226,
+              "predicted_band_histogram": [
+                0,
+                0,
+                6450,
+                30978,
+                43,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5759921005577646,
+              "nested_mean_iou": 0.24331660653889328
+            }
+          },
+          "Boro_4": {
+            "direct": {
+              "mae_bands": 1.4149941352795516,
+              "exact": 0.20542812459272775,
+              "predicted_band_histogram": [
+                0,
+                0,
+                5348,
+                24165,
+                1178,
+                1,
+                0,
+                0
+              ],
+              "within_one": 0.6419913984100091,
+              "nested_mean_iou": 0.27252195265666235
+            },
+            "continuous": {
+              "mae_bands": 1.242571354098788,
+              "exact": 0.26840870585168775,
+              "predicted_band_histogram": [
+                0,
+                0,
+                3949,
+                26624,
+                119,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.6561644728267952,
+              "nested_mean_iou": 0.28806534170272396
+            }
+          },
+          "Boro_6": {
+            "direct": {
+              "mae_bands": 1.4914564143639033,
+              "exact": 0.16626618608997465,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4542,
+                23867,
+                1555,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5174209050861033,
+              "nested_mean_iou": 0.25317397162688476
+            },
+            "continuous": {
+              "mae_bands": 1.4941930316379655,
+              "exact": 0.1775797623815245,
+              "predicted_band_histogram": [
+                0,
+                0,
+                2155,
+                27789,
+                20,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5182886130022694,
+              "nested_mean_iou": 0.250869119541203
+            }
+          },
+          "Boro_8": {
+            "direct": {
+              "mae_bands": 2.8226959780961747,
+              "exact": 0.0027645604614689387,
+              "predicted_band_histogram": [
+                0,
+                0,
+                6067,
+                29479,
+                2073,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.047821579520986736,
+              "nested_mean_iou": 0.40103816273315723
+            },
+            "continuous": {
+              "mae_bands": 2.947579680480608,
+              "exact": 0.0009569632366623248,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4274,
+                33333,
+                12,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.006672160344506765,
+              "nested_mean_iou": 0.3836131711686929
+            }
+          },
+          "Boro_9": {
+            "direct": {
+              "mae_bands": 1.6358220395080654,
+              "exact": 0.13894018046894052,
+              "predicted_band_histogram": [
+                0,
+                0,
+                4427,
+                23551,
+                725,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5202243667909278,
+              "nested_mean_iou": 0.2673559315692481
+            },
+            "continuous": {
+              "mae_bands": 1.7707208305752011,
+              "exact": 0.032296275650628856,
+              "predicted_band_histogram": [
+                0,
+                0,
+                96,
+                28607,
+                0,
+                0,
+                0,
+                0
+              ],
+              "within_one": 0.5009232484409295,
+              "nested_mean_iou": 0.2550094876541323
+            }
+          }
+        }
+      },
+      "isolated_halo": {
+        "frequency": {
+          "halo": [
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.09114583333333333,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.09114583333333333,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.12022569444444445,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.12022569444444445,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.14192708333333334,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 0.0,
+              "all_changed_fraction": 0.14192708333333334,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ridge": [
+            {
+              "ridge": 0.14327242524916928,
+              "groove": -0.2052592889601712,
+              "contrast": 0.17426585710467046,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.016809049201075954,
+              "groove": -0.2761627906976747,
+              "contrast": 0.1464859199493751,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.17960310717320072,
+              "groove": -0.26720848425226196,
+              "contrast": 0.22340579571273134,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.07564631630052165,
+              "groove": -0.4223084261205261,
+              "contrast": 0.24897737121052366,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.0722520469201231,
+              "groove": -0.1643128966316003,
+              "contrast": 0.11828247177586171,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.002187653032736936,
+              "groove": -0.41999316819581667,
+              "contrast": 0.2110904106142768,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "groove": [
+            {
+              "ridge": 0.016809049201075954,
+              "groove": -0.2761627906976747,
+              "contrast": 0.1464859199493751,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": 0.14327242524916928,
+              "groove": -0.2052592889601712,
+              "contrast": 0.17426585710467046,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": 0.07564631630052165,
+              "groove": -0.4223084261205261,
+              "contrast": 0.24897737121052366,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": 0.17960310717320072,
+              "groove": -0.26720848425226196,
+              "contrast": 0.22340579571273134,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": 0.002187653032736936,
+              "groove": -0.41999316819581667,
+              "contrast": 0.2110904106142768,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": 0.0722520469201231,
+              "groove": -0.1643128966316003,
+              "contrast": 0.11828247177586171,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "same_geometry_drift": [
+            {
+              "name": "ridge",
+              "case": 0,
+              "changed_fraction": 0.314453125,
+              "band_mae": 0.314453125
+            },
+            {
+              "name": "groove",
+              "case": 0,
+              "changed_fraction": 0.314453125,
+              "band_mae": 0.314453125
+            },
+            {
+              "name": "ridge",
+              "case": 1,
+              "changed_fraction": 0.2927517361111111,
+              "band_mae": 0.2927517361111111
+            },
+            {
+              "name": "groove",
+              "case": 1,
+              "changed_fraction": 0.2927517361111111,
+              "band_mae": 0.2927517361111111
+            },
+            {
+              "name": "ridge",
+              "case": 2,
+              "changed_fraction": 0.3190104166666667,
+              "band_mae": 0.3190104166666667
+            },
+            {
+              "name": "groove",
+              "case": 2,
+              "changed_fraction": 0.3190104166666667,
+              "band_mae": 0.3190104166666667
+            }
+          ]
+        },
+        "raw_rgb": {
+          "halo": [
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1960720486111111,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1960720486111111,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1804470486111111,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1804470486111111,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1996527777777778,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ring_changed_fraction": 1.0,
+              "all_changed_fraction": 0.1996527777777778,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "ridge": [
+            {
+              "ridge": -0.2529465274481888,
+              "groove": 0.2522721197540765,
+              "contrast": -0.25260932360113264,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": -0.2959435979684577,
+              "groove": 0.2428413225755417,
+              "contrast": -0.2693924602719999,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": -0.31104950140857657,
+              "groove": 0.2994295424201967,
+              "contrast": -0.30523952191438664,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": -0.2839772540953063,
+              "groove": 0.19295424201966238,
+              "contrast": -0.23846574805748455,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": -0.251711954056117,
+              "groove": 0.25060984260797525,
+              "contrast": -0.25116089833204613,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": -0.2780277435298011,
+              "groove": 0.2553604364322033,
+              "contrast": -0.2666940899810024,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "groove": [
+            {
+              "ridge": -0.2959435979684577,
+              "groove": 0.2428413225755417,
+              "contrast": -0.2693924602719999,
+              "correct": false,
+              "case": [
+                0,
+                0
+              ]
+            },
+            {
+              "ridge": -0.2529465274481888,
+              "groove": 0.2522721197540765,
+              "contrast": -0.25260932360113264,
+              "correct": false,
+              "case": [
+                0,
+                1
+              ]
+            },
+            {
+              "ridge": -0.2839772540953063,
+              "groove": 0.19295424201966238,
+              "contrast": -0.23846574805748455,
+              "correct": false,
+              "case": [
+                1,
+                0
+              ]
+            },
+            {
+              "ridge": -0.31104950140857657,
+              "groove": 0.2994295424201967,
+              "contrast": -0.30523952191438664,
+              "correct": false,
+              "case": [
+                1,
+                1
+              ]
+            },
+            {
+              "ridge": -0.2780277435298011,
+              "groove": 0.2553604364322033,
+              "contrast": -0.2666940899810024,
+              "correct": false,
+              "case": [
+                2,
+                0
+              ]
+            },
+            {
+              "ridge": -0.251711954056117,
+              "groove": 0.25060984260797525,
+              "contrast": -0.25116089833204613,
+              "correct": false,
+              "case": [
+                2,
+                1
+              ]
+            }
+          ],
+          "same_geometry_drift": [
+            {
+              "name": "ridge",
+              "case": 0,
+              "changed_fraction": 0.1218532986111111,
+              "band_mae": 0.14453125
+            },
+            {
+              "name": "groove",
+              "case": 0,
+              "changed_fraction": 0.1218532986111111,
+              "band_mae": 0.14453125
+            },
+            {
+              "name": "ridge",
+              "case": 1,
+              "changed_fraction": 0.0935329861111111,
+              "band_mae": 0.10991753472222222
+            },
+            {
+              "name": "groove",
+              "case": 1,
+              "changed_fraction": 0.0935329861111111,
+              "band_mae": 0.10991753472222222
+            },
+            {
+              "name": "ridge",
+              "case": 2,
+              "changed_fraction": 0.1381293402777778,
+              "band_mae": 0.15809461805555555
+            },
+            {
+              "name": "groove",
+              "case": 2,
+              "changed_fraction": 0.1381293402777778,
+              "band_mae": 0.15809461805555555
+            }
+          ]
+        }
+      },
+      "promotion": "none"
+    }
+  },
+  "closed_stl_readback": {
+    "triangles": 76822,
+    "bounds_mm": [
+      85.0,
+      63.75,
+      2.4
+    ],
+    "signed_volume_mm3": 11796.31969,
+    "closed_oriented_mesh": true,
+    "sha256": "ed0b55677691f40d52ead8ed578efa47641a86065ddfd0e441124afaec2cd33f",
+    "samples_per_layer": [
+      0,
+      0,
+      6380,
+      29165,
+      2087,
+      0,
+      0,
+      0
+    ]
+  },
+  "conclusion": "frequency features suppress false glow/paint and reduce error on relit held-out character and pattern in the controlled matched run, but reject both true synthetic rings; no model promotion"
+}
