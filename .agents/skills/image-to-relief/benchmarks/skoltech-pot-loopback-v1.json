@@ -1,0 +1,1530 @@
+{
+  "0000": {
+    "scan_sha256": "69ecf3a125d8ce0d1118eb069357b27b064b02f2657c42eaecf93ac79d05b8b3",
+    "stl": {
+      "0000-ambient@best-depth": {
+        "sha256": "8c87c20c8e2d4051862a9d0cb1859bcd3c38b06b15a0cda6da9f2751e37be5b4",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.9729747048424916,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.2150381216587322,
+          "ties": 0.7532077378779796,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 3692,
+              "reverse": 73,
+              "ties": 12043
+            },
+            {
+              "total": 18033,
+              "right": 2838,
+              "reverse": 261,
+              "ties": 14934
+            },
+            {
+              "total": 19344,
+              "right": 2450,
+              "reverse": 2082,
+              "ties": 14812
+            },
+            {
+              "total": 18049,
+              "right": 6183,
+              "reverse": 1,
+              "ties": 11865
+            }
+          ],
+          "pearson": 0.26225191912155305
+        },
+        "detrended": {
+          "balanced_direction": 0.6188748228035552,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 11134,
+              "reverse": 4674,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 9311,
+              "reverse": 8722,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 13987,
+              "reverse": 5357,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 9598,
+              "reverse": 8451,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.3944653856760079
+        },
+        "input_sha256": "371be519e5f7fa444772a845f910380d6724af1ad69f9d2f0a478407bde46e62",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "d0aad3231b4f6352e996220b7cb579e43be5d4672ca898eb815dce243053033f",
+        "frozen_array_sha256": "c2b2a8719a41d09c6046c2f882c3360d1502796e44998970eb704e42bd255091",
+        "frozen_detrended": {
+          "balanced_direction": 0.9046617079584921,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 14671,
+              "reverse": 1137,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16556,
+              "reverse": 1477,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 16768,
+              "reverse": 2576,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16346,
+              "reverse": 1703,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.5877665654236668
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.7853168991906672,
+          "ties": 0.014796305135188252,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 14373,
+              "reverse": 1280,
+              "ties": 155
+            },
+            {
+              "total": 18033,
+              "right": 14454,
+              "reverse": 3242,
+              "ties": 337
+            },
+            {
+              "total": 19344,
+              "right": 9510,
+              "reverse": 9823,
+              "ties": 11
+            },
+            {
+              "total": 18049,
+              "right": 16946,
+              "reverse": 552,
+              "ties": 551
+            }
+          ],
+          "pearson": 0.2614318874575462
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.8978032827503035,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 14469,
+              "reverse": 1339,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16424,
+              "reverse": 1609,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 16759,
+              "reverse": 2585,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16222,
+              "reverse": 1827,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.5784519402401875
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0000-ambient@best-native": {
+        "sha256": "e5e3d2e5811fa08bd67d36569bd534f73caae8d75614a145042d509d85786459",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.867512780502868,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3320051207942326,
+          "ties": 0.3387708116910464,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 5783,
+              "reverse": 6271,
+              "ties": 3754
+            },
+            {
+              "total": 18033,
+              "right": 5051,
+              "reverse": 5013,
+              "ties": 7969
+            },
+            {
+              "total": 19344,
+              "right": 6421,
+              "reverse": 7015,
+              "ties": 5908
+            },
+            {
+              "total": 18049,
+              "right": 6320,
+              "reverse": 5228,
+              "ties": 6501
+            }
+          ],
+          "pearson": 0.06867674500413533
+        },
+        "detrended": {
+          "balanced_direction": 0.5001945671565372,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 7981,
+              "reverse": 7827,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 7698,
+              "reverse": 10335,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 10743,
+              "reverse": 8601,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 9271,
+              "reverse": 8778,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.28930453844400095
+        },
+        "input_sha256": "371be519e5f7fa444772a845f910380d6724af1ad69f9d2f0a478407bde46e62",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "d0aad3231b4f6352e996220b7cb579e43be5d4672ca898eb815dce243053033f"
+      },
+      "0000-soft_left@best-depth": {
+        "sha256": "22b4ed078294b30c5535c73973a523e4dc56213402fa7d8b136b1a68d6b1aeb8",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.9730031259954339,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.1883538289682366,
+          "ties": 0.7741949069264678,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 4252,
+              "reverse": 14,
+              "ties": 11542
+            },
+            {
+              "total": 18033,
+              "right": 674,
+              "reverse": 844,
+              "ties": 16515
+            },
+            {
+              "total": 19344,
+              "right": 3764,
+              "reverse": 1963,
+              "ties": 13617
+            },
+            {
+              "total": 18049,
+              "right": 4557,
+              "reverse": 17,
+              "ties": 13475
+            }
+          ],
+          "pearson": 0.22613742017221747
+        },
+        "detrended": {
+          "balanced_direction": 0.6354672048896919,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 4153,
+              "reverse": 11655,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 17237,
+              "reverse": 796,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 12590,
+              "reverse": 6754,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 12137,
+              "reverse": 5912,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.52009017312842
+        },
+        "input_sha256": "6d0b5f3283425175e35e5f88b8525a9b2d3cdc9672a10f7ab701c02fb1cde893",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "fac1a8b888a5dbc3484b3cef37fa6535d0f281c6c4022c6cda082efa17363801",
+        "frozen_array_sha256": "d3296d22299e3f0cb5f9a5c45d3058aa6b510f6cf386d0dbe1aaac735ea10af8",
+        "frozen_detrended": {
+          "balanced_direction": 0.8766051491409884,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 13598,
+              "reverse": 2210,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16114,
+              "reverse": 1919,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 15813,
+              "reverse": 3531,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16879,
+              "reverse": 1170,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.7382651364477982
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.7333261238228139,
+          "ties": 0.0006036443271471489,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 15476,
+              "reverse": 332,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 7744,
+              "reverse": 10289,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 12153,
+              "reverse": 7161,
+              "ties": 30
+            },
+            {
+              "total": 18049,
+              "right": 16183,
+              "reverse": 1853,
+              "ties": 13
+            }
+          ],
+          "pearson": 0.22660666021115447
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.8753119936785271,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 13548,
+              "reverse": 2260,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16104,
+              "reverse": 1929,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 15802,
+              "reverse": 3542,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16863,
+              "reverse": 1186,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.7367442173068344
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0000-soft_left@best-native": {
+        "sha256": "4ec79cf0d56dd0d3a796bc73283a73ca59d091c732dc511b42641b028a6433d6",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.8752173576163542,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3126027001058529,
+          "ties": 0.39697335542016454,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 4775,
+              "reverse": 4735,
+              "ties": 6298
+            },
+            {
+              "total": 18033,
+              "right": 4984,
+              "reverse": 4646,
+              "ties": 8403
+            },
+            {
+              "total": 19344,
+              "right": 5776,
+              "reverse": 6208,
+              "ties": 7360
+            },
+            {
+              "total": 18049,
+              "right": 6739,
+              "reverse": 5093,
+              "ties": 6217
+            }
+          ],
+          "pearson": 0.08001255434815348
+        },
+        "detrended": {
+          "balanced_direction": 0.48422613301008577,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 8401,
+              "reverse": 7407,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 7721,
+              "reverse": 10312,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 9853,
+              "reverse": 9491,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 8446,
+              "reverse": 9603,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.26014853475112515
+        },
+        "input_sha256": "6d0b5f3283425175e35e5f88b8525a9b2d3cdc9672a10f7ab701c02fb1cde893",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "fac1a8b888a5dbc3484b3cef37fa6535d0f281c6c4022c6cda082efa17363801"
+      },
+      "0000-soft_right@best-depth": {
+        "sha256": "ad36b85578d208ed761898d4b3c405585c91d4e1cd2be65b95da9b8d02a6c88a",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.9765663955010638,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.1570445804673787,
+          "ties": 0.813136985147542,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 3461,
+              "reverse": 34,
+              "ties": 12313
+            },
+            {
+              "total": 18033,
+              "right": 622,
+              "reverse": 618,
+              "ties": 16793
+            },
+            {
+              "total": 19344,
+              "right": 1691,
+              "reverse": 1191,
+              "ties": 16462
+            },
+            {
+              "total": 18049,
+              "right": 5186,
+              "reverse": 508,
+              "ties": 12355
+            }
+          ],
+          "pearson": 0.20728480260265764
+        },
+        "detrended": {
+          "balanced_direction": 0.6084347857302815,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 3402,
+              "reverse": 12406,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 17444,
+              "reverse": 589,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 13611,
+              "reverse": 5733,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 9883,
+              "reverse": 8166,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.4866010272689569
+        },
+        "input_sha256": "b3d2418dbaf60e4a72093c71a265818c7c161e0481c299df8ee9c1a010c5e09e",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "6a69d164f483fabc236dc342d8d8f780b0775bcf92eac6a549aabf34175cf1c7",
+        "frozen_array_sha256": "4fa3ad3404826d3fc743090034506045a17123ca4435e33b2f0ed70e765cbe62",
+        "frozen_detrended": {
+          "balanced_direction": 0.9000082313335819,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 14280,
+              "reverse": 1528,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16295,
+              "reverse": 1738,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 16653,
+              "reverse": 2691,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16825,
+              "reverse": 1224,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.7396370219459967
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.7280754552722545,
+          "ties": 0.0010809444927983827,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 15303,
+              "reverse": 475,
+              "ties": 30
+            },
+            {
+              "total": 18033,
+              "right": 8805,
+              "reverse": 9183,
+              "ties": 45
+            },
+            {
+              "total": 19344,
+              "right": 11294,
+              "reverse": 8048,
+              "ties": 2
+            },
+            {
+              "total": 18049,
+              "right": 15741,
+              "reverse": 2308,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.21718020630576715
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.898539339955569,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 14232,
+              "reverse": 1576,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 16247,
+              "reverse": 1786,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 16656,
+              "reverse": 2688,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 16819,
+              "reverse": 1230,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.7371548930969609
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0000-soft_right@best-native": {
+        "sha256": "bcb543198567c5f3d825fcd7f1dde1a91e1b51ceafd01e4ae82f2bb6e6c65a85",
+        "bounds_mm": [
+          85.0,
+          68.65384674072266,
+          3.0
+        ],
+        "grid": [
+          512,
+          414
+        ],
+        "flat_xy_top_fraction": 0.8822017332726019,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3652729369691388,
+          "ties": 0.35849453912457535,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 5784,
+              "reverse": 4583,
+              "ties": 5441
+            },
+            {
+              "total": 18033,
+              "right": 5363,
+              "reverse": 4179,
+              "ties": 8491
+            },
+            {
+              "total": 19344,
+              "right": 7670,
+              "reverse": 5018,
+              "ties": 6656
+            },
+            {
+              "total": 18049,
+              "right": 7243,
+              "reverse": 5857,
+              "ties": 4949
+            }
+          ],
+          "pearson": 0.08810919115535906
+        },
+        "detrended": {
+          "balanced_direction": 0.5485971525944119,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 15808,
+              "right": 9127,
+              "reverse": 6681,
+              "ties": 0
+            },
+            {
+              "total": 18033,
+              "right": 8367,
+              "reverse": 9666,
+              "ties": 0
+            },
+            {
+              "total": 19344,
+              "right": 11155,
+              "reverse": 8189,
+              "ties": 0
+            },
+            {
+              "total": 18049,
+              "right": 10403,
+              "reverse": 7646,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.2598669530346774
+        },
+        "input_sha256": "b3d2418dbaf60e4a72093c71a265818c7c161e0481c299df8ee9c1a010c5e09e",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "6a69d164f483fabc236dc342d8d8f780b0775bcf92eac6a549aabf34175cf1c7"
+      }
+    }
+  },
+  "0033": {
+    "scan_sha256": "bf97e1ab871218761b02dfb783bc35874d0186700afe9b8911ffd0c099607a70",
+    "stl": {
+      "0033-ambient@best-depth": {
+        "sha256": "4918af42fc546661cab32a23f5ba823c887eb747a5d1c9656fb60bf9a5e08826",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.964599090714188,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.34756254266892556,
+          "ties": 0.6328992043784524,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 6476,
+              "reverse": 164,
+              "ties": 6873
+            },
+            {
+              "total": 13554,
+              "right": 3172,
+              "reverse": 602,
+              "ties": 9780
+            },
+            {
+              "total": 14740,
+              "right": 5953,
+              "reverse": 200,
+              "ties": 8587
+            },
+            {
+              "total": 17392,
+              "right": 4750,
+              "reverse": 415,
+              "ties": 12227
+            }
+          ],
+          "pearson": 0.31545486636146086
+        },
+        "detrended": {
+          "balanced_direction": 0.7331544548328828,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 10637,
+              "reverse": 2876,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 9130,
+              "reverse": 4424,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 11046,
+              "reverse": 3694,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 12565,
+              "reverse": 4827,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.509824674624929
+        },
+        "input_sha256": "2f1397c70bff7f9e47e34a69eba8094363b7e8cd8d32e1e0cb620e280bba3d5b",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "c7d29b2dcc9af7737e4719364bcd930063f6610d30de68ebbcde24b2517637f1",
+        "frozen_array_sha256": "9e858025420e08020eae0980c0848521d154ffa9f92020cf242c652ad115c44a",
+        "frozen_detrended": {
+          "balanced_direction": 0.8944559633020813,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12305,
+              "reverse": 1208,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 12149,
+              "reverse": 1405,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 13240,
+              "reverse": 1500,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 15177,
+              "reverse": 2215,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.5585925398489485
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.8202256407861096,
+          "ties": 0.003935877295224582,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12077,
+              "reverse": 1435,
+              "ties": 1
+            },
+            {
+              "total": 13554,
+              "right": 9576,
+              "reverse": 3846,
+              "ties": 132
+            },
+            {
+              "total": 14740,
+              "right": 12823,
+              "reverse": 1913,
+              "ties": 4
+            },
+            {
+              "total": 17392,
+              "right": 14100,
+              "reverse": 3196,
+              "ties": 96
+            }
+          ],
+          "pearson": 0.33135435489071674
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.8902761198260305,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12303,
+              "reverse": 1210,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 12007,
+              "reverse": 1547,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 13240,
+              "reverse": 1500,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 15071,
+              "reverse": 2321,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.5576778872876679
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0033-ambient@best-native": {
+        "sha256": "bfaf8cc566baaf16cc68e76ca281ee5f472aa6cd32f55e701842cb43d81d31a1",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.8777403907158133,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3886018224378282,
+          "ties": 0.3226574773222521,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 5474,
+              "reverse": 4783,
+              "ties": 3256
+            },
+            {
+              "total": 13554,
+              "right": 4797,
+              "reverse": 3465,
+              "ties": 5292
+            },
+            {
+              "total": 14740,
+              "right": 6067,
+              "reverse": 4011,
+              "ties": 4662
+            },
+            {
+              "total": 17392,
+              "right": 6675,
+              "reverse": 4826,
+              "ties": 5891
+            }
+          ],
+          "pearson": -0.07954914473052543
+        },
+        "detrended": {
+          "balanced_direction": 0.5330936479044874,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 7202,
+              "reverse": 6311,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 6383,
+              "reverse": 7171,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 8334,
+              "reverse": 6406,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 9793,
+              "reverse": 7599,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.1934469712123612
+        },
+        "input_sha256": "2f1397c70bff7f9e47e34a69eba8094363b7e8cd8d32e1e0cb620e280bba3d5b",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "c7d29b2dcc9af7737e4719364bcd930063f6610d30de68ebbcde24b2517637f1"
+      },
+      "0033-soft_left@best-depth": {
+        "sha256": "7f22bb3cccba998b0031b4ca02c209ec9b941b2d605c5427377a41411e20d2de",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.9803200558172481,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.14045497022504744,
+          "ties": 0.8145745705163938,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 3290,
+              "reverse": 0,
+              "ties": 10223
+            },
+            {
+              "total": 13554,
+              "right": 238,
+              "reverse": 1707,
+              "ties": 11609
+            },
+            {
+              "total": 14740,
+              "right": 2442,
+              "reverse": 437,
+              "ties": 11861
+            },
+            {
+              "total": 17392,
+              "right": 2350,
+              "reverse": 513,
+              "ties": 14529
+            }
+          ],
+          "pearson": 0.11929482746690614
+        },
+        "detrended": {
+          "balanced_direction": 0.5765114509533807,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 3188,
+              "reverse": 10325,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 11928,
+              "reverse": 1626,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 8165,
+              "reverse": 6575,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 11064,
+              "reverse": 6328,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.39664659852440076
+        },
+        "input_sha256": "2bf68b518e33409a856c5094183ef4f37daa7923bce53471aa8207a3aaa38ef5",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "fd27517060746cda23d1b8b57131edc5c3d95e4cad1842e1de2b9c913ce3d70f",
+        "frozen_array_sha256": "2135f915cd9417ef15bd41cd2adf65a4dff5102a11f795eb2a7e8972be58179a",
+        "frozen_detrended": {
+          "balanced_direction": 0.843364025063804,
+          "ties": 1.6892177232723526e-05,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 10393,
+              "reverse": 3120,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 11377,
+              "reverse": 2176,
+              "ties": 1
+            },
+            {
+              "total": 14740,
+              "right": 12857,
+              "reverse": 1883,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 15526,
+              "reverse": 1866,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.6506912193238831
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.6334047639607735,
+          "ties": 0.0014358350647814997,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 13513,
+              "reverse": 0,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 1509,
+              "reverse": 12045,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 10457,
+              "reverse": 4264,
+              "ties": 19
+            },
+            {
+              "total": 17392,
+              "right": 12398,
+              "reverse": 4928,
+              "ties": 66
+            }
+          ],
+          "pearson": 0.12083174404500413
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.8421049689271972,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 10357,
+              "reverse": 3156,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 11359,
+              "reverse": 2195,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 12845,
+              "reverse": 1895,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 15522,
+              "reverse": 1870,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.6496301539212802
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0033-soft_left@best-native": {
+        "sha256": "34b48a2dd9dc233755810957483ccc76c8475d63f1f54b470d83c2b941be637b",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.8967530090539146,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3691916260554803,
+          "ties": 0.3728948124123718,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 4632,
+              "reverse": 3400,
+              "ties": 5481
+            },
+            {
+              "total": 13554,
+              "right": 4895,
+              "reverse": 3036,
+              "ties": 5623
+            },
+            {
+              "total": 14740,
+              "right": 6026,
+              "reverse": 4731,
+              "ties": 3983
+            },
+            {
+              "total": 17392,
+              "right": 6331,
+              "reverse": 4073,
+              "ties": 6988
+            }
+          ],
+          "pearson": -0.07100376953425898
+        },
+        "detrended": {
+          "balanced_direction": 0.5569280373710349,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 7602,
+              "reverse": 5911,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 7242,
+              "reverse": 6312,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 8451,
+              "reverse": 6289,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 9696,
+              "reverse": 7696,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.19232961980606458
+        },
+        "input_sha256": "2bf68b518e33409a856c5094183ef4f37daa7923bce53471aa8207a3aaa38ef5",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "fd27517060746cda23d1b8b57131edc5c3d95e4cad1842e1de2b9c913ce3d70f"
+      },
+      "0033-soft_right@best-depth": {
+        "sha256": "ca1febf33d13dcf9791c64c0a6cf2515aba2bb047cabfbc01bf1413fef726884",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.9694959677724474,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.28840797211459407,
+          "ties": 0.6735417828003851,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 4946,
+              "reverse": 107,
+              "ties": 8460
+            },
+            {
+              "total": 13554,
+              "right": 1884,
+              "reverse": 1229,
+              "ties": 10441
+            },
+            {
+              "total": 14740,
+              "right": 5134,
+              "reverse": 100,
+              "ties": 9506
+            },
+            {
+              "total": 17392,
+              "right": 5223,
+              "reverse": 703,
+              "ties": 11466
+            }
+          ],
+          "pearson": 0.27978656374332933
+        },
+        "detrended": {
+          "balanced_direction": 0.6668399468661029,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 5309,
+              "reverse": 8204,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 11666,
+              "reverse": 1888,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 11924,
+              "reverse": 2816,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 10519,
+              "reverse": 6873,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.6385549078093352
+        },
+        "input_sha256": "c8012ac7a43a3753e2ca36910caf2732c1786506f876c56af487aa2240e74d04",
+        "model_sha256": "3152477ce0d8d6978d76b995120de97cb5b928701fd0f817769f59e249a16b70",
+        "source_photo_sha256": "cd6272cad8a7e5e690ae5b59c4b094a90cf57d591fe1917c3edf3c364ee9329f",
+        "frozen_array_sha256": "b4645a754bc942e8f6c75feff90dc4dde65d0bc6c2f1b94b23c4ea06e4db14d4",
+        "frozen_detrended": {
+          "balanced_direction": 0.9303054967126203,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12133,
+              "reverse": 1380,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 12531,
+              "reverse": 1023,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 13908,
+              "reverse": 832,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 16614,
+              "reverse": 778,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.8161426126182783
+        },
+        "continuous_raw": {
+          "balanced_direction": 0.810025131680834,
+          "ties": 0.0073143127417692865,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12940,
+              "reverse": 573,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 7501,
+              "reverse": 5875,
+              "ties": 178
+            },
+            {
+              "total": 14740,
+              "right": 13002,
+              "reverse": 1737,
+              "ties": 1
+            },
+            {
+              "total": 17392,
+              "right": 14731,
+              "reverse": 2407,
+              "ties": 254
+            }
+          ],
+          "pearson": 0.2771772453023313
+        },
+        "continuous_detrended": {
+          "balanced_direction": 0.9294843553754052,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 12137,
+              "reverse": 1376,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 12458,
+              "reverse": 1096,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 13938,
+              "reverse": 802,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 16610,
+              "reverse": 782,
+              "ties": 0
+            }
+          ],
+          "pearson": 0.8148038165334558
+        },
+        "exact_export_tier_reproduction": true
+      },
+      "0033-soft_right@best-native": {
+        "sha256": "703907a63baeb2152a69baeee00fd92682fa9ee96e63c034b6ab9a23ecfeefc4",
+        "bounds_mm": [
+          85.0,
+          72.27706909179688,
+          3.0
+        ],
+        "grid": [
+          512,
+          435
+        ],
+        "flat_xy_top_fraction": 0.8771632286293232,
+        "max_triangle_z_span_mm": 0.20000004768371582,
+        "raw": {
+          "balanced_direction": 0.3947335176056788,
+          "ties": 0.31596817513809355,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 4551,
+              "reverse": 4312,
+              "ties": 4650
+            },
+            {
+              "total": 13554,
+              "right": 5027,
+              "reverse": 3453,
+              "ties": 5074
+            },
+            {
+              "total": 14740,
+              "right": 7103,
+              "reverse": 3621,
+              "ties": 4016
+            },
+            {
+              "total": 17392,
+              "right": 6772,
+              "reverse": 5655,
+              "ties": 4965
+            }
+          ],
+          "pearson": -0.07071569846994828
+        },
+        "detrended": {
+          "balanced_direction": 0.5397837507834853,
+          "ties": 0.0,
+          "counts": [
+            {
+              "total": 13513,
+              "right": 6987,
+              "reverse": 6526,
+              "ties": 0
+            },
+            {
+              "total": 13554,
+              "right": 6837,
+              "reverse": 6717,
+              "ties": 0
+            },
+            {
+              "total": 14740,
+              "right": 8604,
+              "reverse": 6136,
+              "ties": 0
+            },
+            {
+              "total": 17392,
+              "right": 9634,
+              "reverse": 7758,
+              "ties": 0
+            }
+          ],
+          "pearson": -0.15435204749481726
+        },
+        "input_sha256": "c8012ac7a43a3753e2ca36910caf2732c1786506f876c56af487aa2240e74d04",
+        "model_sha256": "0b50c77fff83d469e2d4fc59983aa9eed9093afc0ceb200939c708bb7a683340",
+        "source_photo_sha256": "cd6272cad8a7e5e690ae5b59c4b094a90cf57d591fe1917c3edf3c364ee9329f"
+      }
+    }
+  }
+}

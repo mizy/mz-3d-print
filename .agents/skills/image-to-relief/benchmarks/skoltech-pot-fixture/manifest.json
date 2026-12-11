@@ -1,0 +1,60 @@
+{
+  "source": [
+    "https://storage.yandexcloud.net/skoltech3d/dataset.brown_relief_pot.tis_left.rgb.undistorted.zip",
+    "https://storage.yandexcloud.net/skoltech3d/addons.all.proj_depth.stl.clean_rec@tis_left.undist.zip"
+  ],
+  "views": [
+    "0000",
+    "0033"
+  ],
+  "files": [
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/ambient@best/0000.png",
+      "output": "0000-ambient@best.png",
+      "sha256": "d0aad3231b4f6352e996220b7cb579e43be5d4672ca898eb815dce243053033f",
+      "bytes": 4896276
+    },
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/soft_left@best/0000.png",
+      "output": "0000-soft_left@best.png",
+      "sha256": "fac1a8b888a5dbc3484b3cef37fa6535d0f281c6c4022c6cda082efa17363801",
+      "bytes": 5789014
+    },
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/soft_right@best/0000.png",
+      "output": "0000-soft_right@best.png",
+      "sha256": "6a69d164f483fabc236dc342d8d8f780b0775bcf92eac6a549aabf34175cf1c7",
+      "bytes": 5616325
+    },
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/ambient@best/0033.png",
+      "output": "0033-ambient@best.png",
+      "sha256": "c7d29b2dcc9af7737e4719364bcd930063f6610d30de68ebbcde24b2517637f1",
+      "bytes": 4734846
+    },
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/soft_left@best/0033.png",
+      "output": "0033-soft_left@best.png",
+      "sha256": "fd27517060746cda23d1b8b57131edc5c3d95e4cad1842e1de2b9c913ce3d70f",
+      "bytes": 5447079
+    },
+    {
+      "member": "dataset/brown_relief_pot/tis_left/rgb/undistorted/soft_right@best/0033.png",
+      "output": "0033-soft_right@best.png",
+      "sha256": "cd6272cad8a7e5e690ae5b59c4b094a90cf57d591fe1917c3edf3c364ee9329f",
+      "bytes": 5674980
+    },
+    {
+      "member": "addons/brown_relief_pot/proj_depth/stl.clean_rec@tis_left.undist/0000.png",
+      "output": "0000-depth.png",
+      "sha256": "69ecf3a125d8ce0d1118eb069357b27b064b02f2657c42eaecf93ac79d05b8b3",
+      "bytes": 393159
+    },
+    {
+      "member": "addons/brown_relief_pot/proj_depth/stl.clean_rec@tis_left.undist/0033.png",
+      "output": "0033-depth.png",
+      "sha256": "bf97e1ab871218761b02dfb783bc35874d0186700afe9b8911ffd0c099607a70",
+      "bytes": 412326
+    }
+  ]
+}
