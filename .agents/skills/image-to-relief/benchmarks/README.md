@@ -541,3 +541,11 @@ RELIEF_IMAGE_PYTHON="$G" "$I" scripts/benchmark_rrd_profile_sign.py \
 ### Skoltech3D 彩陶罐：同一预测进网页八档前后
 
 [完整步骤与结果](skoltech-pot-loopback-v1.md)。独立实拍＋配准扫描：通用深度连续场的局部方向正确率 84–93%，编成网页真实下载的八档 STL 后降至 58–73%。逐点重放与下载顶面一致；未改变网页默认、未标定绝对深度，不把方向分数当作可打印细槽验收。
+
+### Hannover：量化前后直接回读 STL
+
+复跑两个有独立显微扫描的实拍样本，沿用上面的固定剖面与扫描门槛。用同一份冻结预测分别输出连续 STL 及 2026-12-11 网页使用的八档映射（P2–P98、512 长边采样、40 mm 画幅、1.6 mm 底厚和 1.4 mm 起伏预算）；从交付 STL 的实际三角面按图像像素中心读高，双肩去倾斜。用 ±0.001 mm 作为 STL 数值死区，只比凹凸方向，不拿成品毫米和原试件的显微深度直接比较。
+
+`python scripts/benchmark_hannover_stl_stages.py .runtime /tmp/hannover-stl-stages.json` 读取前文的已取得 RGB/扫描/冻结深度缓存和 Native 缓存（分别在 `hannover-signed-profiles-v1` 和 `hannover-native-default-20261209` 子目录）。未缓存的 Native 结果可按上一节同权重调用 `scripts/intuition_native.py` 生成同名 NPZ，仅在本机评测；不分发原始资产或模型。见[精确回读报告](hannover-stl-stages-v1.json)。
+
+在 JC-Kerbe 刻痕上，Native 的 105 条实测凹形剖面全部仍是凸形；连续 STL 凸起中位量约 0.018 mm，八档扩大至 0.164 mm。JC-Rillen 上，八档的凹形计数表面上由 7/425 变成 45/425，但剖面凸起中位量由 0.007 mm 增至 0.058 mm。冻结通用深度在两件的连续和八档 STL 中均未命中有效凹形。故不能只按少数符号翻转评估量化改进；这不是跨物件成功率，也不更换默认权重或网页设置。

@@ -1,0 +1,128 @@
+{
+  "scope": "two scanned steel specimens; not print-scale metric truth; original frozen masks; direct STL readback only; compare sign, use +/-0.001 mm numerical deadband for STL",
+  "fixtures_sha256": "37e117e79ebe28ec55a1e1dd2e381df1d28f9567df898e8b4c55d6341f0ea05a",
+  "results": {
+    "JC-Kerbe": {
+      "profiles": 105,
+      "median_scan_mm": -0.010849008106140562,
+      "scan_sha256": "0a0c5e195b948655a6beb9c2e6093eb15ad4540fdb7a228644f9c655a44e70c0",
+      "branches": {
+        "native": {
+          "raw": {
+            "below_negative_gate": 0,
+            "above_positive_gate": 105,
+            "within_gate": 0,
+            "median": 0.018152747479730474
+          },
+          "prediction_sha256": "50f9f4292353776c37fdd76bc7e1965dc1480b25d31835d879272d3fa60babb7",
+          "continuous": {
+            "stl_sha256": "748e3b3b0c8f56e805b8c9ed2a61fb5eba926de7679e6a199a68b93260a51291",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 105,
+              "within_gate": 0,
+              "median": 0.018055498520363145
+            }
+          },
+          "eight": {
+            "stl_sha256": "4e25d626dd44a97312a6c369b564be8cfad6ba4f119f3bae25bbc7d8f66c43be",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 105,
+              "within_gate": 0,
+              "median": 0.1638620953107952
+            }
+          }
+        },
+        "frozen": {
+          "raw": {
+            "below_negative_gate": 0,
+            "above_positive_gate": 105,
+            "within_gate": 0,
+            "median": 0.3138903122473402
+          },
+          "prediction_sha256": "c66c375e38964dd354f619238c6a136fe24182192ee912080c8c52bc91be3e21",
+          "continuous": {
+            "stl_sha256": "2d6ba3f057eb81ffb54dab42c8f7b252c14a85f7c152b141fa4c1d175afba2a6",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 105,
+              "within_gate": 0,
+              "median": 0.13115848337506986
+            }
+          },
+          "eight": {
+            "stl_sha256": "2d4c1ab83b552fcba563fc957b55d5356ef9b5a56ab32a65afa0e92bb0f8be60",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 105,
+              "within_gate": 0,
+              "median": 0.09999990463256658
+            }
+          }
+        }
+      }
+    },
+    "JC-Rillen": {
+      "profiles": 425,
+      "median_scan_mm": -0.02924643908851718,
+      "scan_sha256": "853b99be293ca27c387c1b90bdad32fe207b73a82e2004ba22cb09811ceda70a",
+      "branches": {
+        "native": {
+          "raw": {
+            "below_negative_gate": 11,
+            "above_positive_gate": 414,
+            "within_gate": 0,
+            "median": 0.006659882961245284
+          },
+          "prediction_sha256": "e83f87757004267c2cbfe64ed5e29763859c24061418c603c0f12576e0a47684",
+          "continuous": {
+            "stl_sha256": "9f3d38547f849811a7a91bad1ff46ab95152bc1bf4dcb53c78ca308789b5df8e",
+            "scores": {
+              "below_negative_gate": 7,
+              "above_positive_gate": 407,
+              "within_gate": 11,
+              "median": 0.006648652015240009
+            }
+          },
+          "eight": {
+            "stl_sha256": "3375a247fe559fdba71a8f589b2634d194e5bccf08bf15d3d14a39935c8cfe27",
+            "scores": {
+              "below_negative_gate": 45,
+              "above_positive_gate": 355,
+              "within_gate": 25,
+              "median": 0.058024349548938314
+            }
+          }
+        },
+        "frozen": {
+          "raw": {
+            "below_negative_gate": 0,
+            "above_positive_gate": 425,
+            "within_gate": 0,
+            "median": 0.06117416313341417
+          },
+          "prediction_sha256": "ddeb020bde07cdc13c4a520d96f89a8cd89c9ec18845a92d17e8f12681cba0d1",
+          "continuous": {
+            "stl_sha256": "a06f4aa45b9ee4c1cf577d15ce46265e17e0ccb265bd9dc8957fffdfc6958a66",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 425,
+              "within_gate": 0,
+              "median": 0.06107821096898558
+            }
+          },
+          "eight": {
+            "stl_sha256": "a65257e8bbd6d19200f59c10813cb5e0795e7613462013b2f92ca365ee94924a",
+            "scores": {
+              "below_negative_gate": 0,
+              "above_positive_gate": 425,
+              "within_gate": 0,
+              "median": 0.16737416796853166
+            }
+          }
+        }
+      }
+    }
+  }
+}
