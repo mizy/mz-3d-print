@@ -549,3 +549,14 @@ RELIEF_IMAGE_PYTHON="$G" "$I" scripts/benchmark_rrd_profile_sign.py \
 `python scripts/benchmark_hannover_stl_stages.py .runtime /tmp/hannover-stl-stages.json` 读取前文的已取得 RGB/扫描/冻结深度缓存和 Native 缓存（分别在 `hannover-signed-profiles-v1` 和 `hannover-native-default-20261209` 子目录）。未缓存的 Native 结果可按上一节同权重调用 `scripts/intuition_native.py` 生成同名 NPZ，仅在本机评测；不分发原始资产或模型。见[精确回读报告](hannover-stl-stages-v1.json)。
 
 在 JC-Kerbe 刻痕上，Native 的 105 条实测凹形剖面全部仍是凸形；连续 STL 凸起中位量约 0.018 mm，八档扩大至 0.164 mm。JC-Rillen 上，八档的凹形计数表面上由 7/425 变成 45/425，但剖面凸起中位量由 0.007 mm 增至 0.058 mm。冻结通用深度在两件的连续和八档 STL 中均未命中有效凹形。故不能只按少数符号翻转评估量化改进；这不是跨物件成功率，也不更换默认权重或网页设置。
+
+### Hannover 真凹槽：分别检查粗形与细节修正
+
+```bash
+PYTHONPATH=scripts "$(cat .runtime/geometry-python)" \
+  scripts/benchmark_hannover_native_branches.py .runtime /tmp/hannover-native-branches.json
+```
+
+沿用已有 Hannover 真槽测线与 Native 粗形／修正缓存，不重跑模型、不调整标注。每条测线从左右肩部扣除线性坡度；只移动预测采样位置，扫描真值不动。比较原配准与半径 2 像素内 13 种整数偏移。用 SHA-256 固定两件实物各自的缓存与扫描，报告不包含原始数据。
+
+[结果](hannover-native-branch-attribution-v1.json)：在 105 条缺口和 425 条沟槽测线里，粗形在全部偏移下均把中心预测得更高。原配准处，细节修正在其中 43 + 206 条测线上有向下信号；合成结果最终只有 0 + 11 条判对。对这两块实物，错误已出现在粗形，不只是后处理或 STL 量化的问题。测线并非独立样本；也不能据此扩大细节修正或翻转符号，仍须同时过真实凸纹、平面漆线和真槽验收。

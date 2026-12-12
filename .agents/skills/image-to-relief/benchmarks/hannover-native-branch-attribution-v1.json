@@ -1,0 +1,72 @@
+{
+  "scope": "Cached native model branch diagnosis at registered scan sections, no parameter fit, no change to model, no print-scale interpretation. Range across 13 offsets inside two pixels. Rows are not independent specimens.",
+  "groups": {
+    "JC-Kerbe": {
+      "profiles": 105,
+      "prediction_sha256": "50f9f4292353776c37fdd76bc7e1965dc1480b25d31835d879272d3fa60babb7",
+      "scan_sha256": "0a0c5e195b948655a6beb9c2e6093eb15ad4540fdb7a228644f9c655a44e70c0",
+      "coarse_positive_correction_negative": 43,
+      "coarse_negative_height_positive": 0,
+      "branches": {
+        "coarse": {
+          "zero_offset_negative": 0,
+          "zero_offset_positive": 105,
+          "always_positive": 105,
+          "always_negative": 0,
+          "max_negative_over_offsets": 0,
+          "zero_offset_median_model_height": 0.01761204104072278
+        },
+        "correction": {
+          "zero_offset_negative": 43,
+          "zero_offset_positive": 62,
+          "always_positive": 34,
+          "always_negative": 11,
+          "max_negative_over_offsets": 45,
+          "zero_offset_median_model_height": 0.0006898264459002126
+        },
+        "height": {
+          "zero_offset_negative": 0,
+          "zero_offset_positive": 105,
+          "always_positive": 105,
+          "always_negative": 0,
+          "max_negative_over_offsets": 0,
+          "zero_offset_median_model_height": 0.018152747479730474
+        }
+      }
+    },
+    "JC-Rillen": {
+      "profiles": 425,
+      "prediction_sha256": "e83f87757004267c2cbfe64ed5e29763859c24061418c603c0f12576e0a47684",
+      "scan_sha256": "853b99be293ca27c387c1b90bdad32fe207b73a82e2004ba22cb09811ceda70a",
+      "coarse_positive_correction_negative": 206,
+      "coarse_negative_height_positive": 0,
+      "branches": {
+        "coarse": {
+          "zero_offset_negative": 0,
+          "zero_offset_positive": 425,
+          "always_positive": 425,
+          "always_negative": 0,
+          "max_negative_over_offsets": 0,
+          "zero_offset_median_model_height": 0.006599019618293109
+        },
+        "correction": {
+          "zero_offset_negative": 206,
+          "zero_offset_positive": 219,
+          "always_positive": 121,
+          "always_negative": 113,
+          "max_negative_over_offsets": 223,
+          "zero_offset_median_model_height": 9.61508333461791e-05
+        },
+        "height": {
+          "zero_offset_negative": 11,
+          "zero_offset_positive": 414,
+          "always_positive": 399,
+          "always_negative": 0,
+          "max_negative_over_offsets": 12,
+          "zero_offset_median_model_height": 0.0066598829612452976
+        }
+      }
+    }
+  },
+  "fixtures_sha256": "37e117e79ebe28ec55a1e1dd2e381df1d28f9567df898e8b4c55d6341f0ea05a"
+}
