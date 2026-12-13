@@ -1,0 +1,79 @@
+{
+  "source": "Frieren 70 mm approved format; analytic shell reconstructed from reference section",
+  "step_sha256": "8aee9b624e724cbe95f34ff6d39ebbf1d83296481e44d17df38c76aacf4d9379",
+  "solid_count": 1,
+  "bounds_xyz_mm": [
+    -51.303321698579175,
+    50.0,
+    -8.881784197001e-16,
+    250.0,
+    0.0,
+    70.0000001
+  ],
+  "substrate_volume_mm3": 121217.97118492464,
+  "volume_mm3": 131236.39042136996,
+  "prior_volume_mm3": 125148.75201775743,
+  "mouth_width_mm": 49,
+  "mouth_drop_mm": 24,
+  "floor_mm": 2.8,
+  "nominal_straight_wall_mm": 0.96,
+  "max_portrait_projection_mm": 2.1033,
+  "body_footprint_mm": [
+    250,
+    100,
+    70
+  ],
+  "actual_max_width_mm": 101.3033,
+  "vents": [
+    [
+      33,
+      57
+    ],
+    [
+      42,
+      57
+    ],
+    [
+      51,
+      57
+    ],
+    [
+      217,
+      57
+    ],
+    [
+      208,
+      57
+    ],
+    [
+      199,
+      57
+    ],
+    [
+      37.5,
+      47
+    ],
+    [
+      46.5,
+      47
+    ],
+    [
+      212.5,
+      47
+    ],
+    [
+      203.5,
+      47
+    ]
+  ],
+  "vent_width_mm": 6.4,
+  "vent_roof_angle_deg_from_horizontal": 45,
+  "vent_min_nominal_vertical_web_mm": 0.8,
+  "vent_roof_clearance_to_rim_mm": 7.9,
+  "slicing_performed": false,
+  "physical_test": false,
+  "vent_center_sweep_samples": 50,
+  "floor_samples": 12,
+  "notch_samples": 9,
+  "actual_shape_recheck": "single closed valid STEP; collar and local walls sampled, no load/slicer test"
+}

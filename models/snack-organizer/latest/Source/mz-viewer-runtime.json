@@ -1,0 +1,15 @@
+{
+  "library": "@mizy/mz-3d-viewer",
+  "version": "1.6.0",
+  "revision": "6a6f6ed4578a9ce0a8446ad77f51b54e9e4a298f",
+  "integrity": "sha512-X9eh6vS81UyTMmDV7H35LCctuvgkJGAuML8bQsVD1T0qPbtKdhhHRtWTLmyGawsQmcDgLspSYutKLOuRmo8VBg==",
+  "registry": "https://npm.pkg.github.com",
+  "renderer": "WebGPU",
+  "three": "0.187.0",
+  "esbuild": "0.27.3",
+  "byteLength": 1341672,
+  "sha256": "63fe7074c787d04a24b8a98e9b106d7088247682e3fb38697c59e9912761ca9e",
+  "offline": true,
+  "uiSources": "NavCube, context menu and canvas selection from the package revision",
+  "meshSource": "Verified 3MF mesh for Nanally; published STEP meshes for other baskets"
+}

@@ -1,0 +1,24 @@
+{
+  "source_sha256": "c407f53ff186fd663cb91efb78e9c5f8d46c1652165f8f95f6c87de5c8f982cb",
+  "input_crop_xyxy": [
+    62,
+    655,
+    732,
+    842
+  ],
+  "normal_model": "prs-eth/marigold-normals-v1-1 local",
+  "no_manual_art_paths": true,
+  "light_least_squares": [
+    0.06011461648290281,
+    0.23943023569532842,
+    0.24409665624876434
+  ],
+  "only_artwork_inputs": [
+    "approved orthographic design image",
+    "official badge crop from character reference"
+  ],
+  "artwork_mesh_front_sources": "The approved concept paw directly converted from crop.",
+  "reverse_stores": "Reused left and right source-image storefront patches; badge derived via pink-border segmentation in official illustration.",
+  "main_wall_isotropic_mm_per_pixel": 0.34010695187165774,
+  "badge_source_sha256": "57f75dcc7976a7e5b3bca028ce44b7e2a6d93fcc228a631878ace965e8d7e319"
+}

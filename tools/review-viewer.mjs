@@ -35,7 +35,7 @@ function makeMesh(model) {
     geometry.computeVertexNormals();
     const part = new Mesh(geometry,new MeshStandardMaterial({
       color:mesh.rgb?0xffffff:colors[mesh.kind]??colors.hardware,vertexColors:!!mesh.rgb,
-      roughness:.79,metalness:0,flatShading:true,side:DoubleSide
+      roughness:.79,metalness:0,flatShading:!model.presentation?.smoothSurface,side:DoubleSide
     }));
     part.name = (kinds[mesh.kind]??'部件')+' '+(root.children.length+1);
     if (mesh.faces) {
@@ -133,7 +133,23 @@ async function start() {
     displayPick();
   };
 
-  function view(name){ stage.setStandardView(name,false); canvas.dataset.view=name; }
+  let activeReview;
+  function view(name) {
+    const p=activeReview?.presentation;
+    const resolved=p?.viewAliases?.[name]??(name==='side'?'right':name);
+    const frame=p?.views?.[resolved];
+    if(frame?.direction) stage.setViewDirection(frame.direction,false);
+    else stage.setStandardView(resolved,false);
+    const scale=frame?.zoom;
+    if(scale) zoom(scale[canvas.clientWidth>650?0:1]);
+    canvas.dataset.view=frame?.id??resolved;
+  }
+  function refreshCameraButtons(){
+    const primary=byId('primary-side'), opposite=byId('opposite-side');
+    const alternate=activeReview?.presentation?.viewAliases?.side==='left';
+    if(primary)primary.textContent=alternate?'人物侧':'侧面';
+    if(opposite)opposite.hidden=!alternate;
+  }
   function projection(mode){
     stage.setProjection(mode);
     byId('mz-ortho').setAttribute('aria-pressed',String(mode==='orthographic'));
@@ -163,7 +179,7 @@ async function start() {
     clearHover();
     viewer.clear();
     const root=makeMesh(model);
-    stage.addModel({root,sourceUnit:{label:'毫米',mmPerUnit:1},format:'step',warnings:[]},model.name);
+    stage.addModel({root,sourceUnit:{label:'毫米',mmPerUnit:1},format:model.previewSource??'step',warnings:[]},model.name);
     stage.setActiveMaterial('original');
     if(stage.style==='edges') style('edges');
     canvas.dataset.draws=String(root.children.length);
@@ -172,6 +188,8 @@ async function start() {
     href.href=model.href;
     href.textContent=model.name;
     byId('view-file').replaceChildren(href);
+    activeReview=model;
+    refreshCameraButtons();
     view('iso');
   }
   function zoom(factor){
@@ -181,7 +199,7 @@ async function start() {
     stage.controls.syncCamera();
     stage.controls.notifyChange();
   }
-  for(const button of document.querySelectorAll('[data-camera]')) button.onclick=()=>view(button.dataset.camera==='side'?'right':button.dataset.camera);
+  for(const button of document.querySelectorAll('[data-camera]')) button.onclick=()=>view(button.dataset.camera);
   byId('reset').onclick=()=>view('iso');
   byId('zoom-in').onclick=()=>zoom(1.2);
   byId('zoom-out').onclick=()=>zoom(1/1.2);

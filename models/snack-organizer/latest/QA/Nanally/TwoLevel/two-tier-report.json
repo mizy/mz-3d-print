@@ -1,0 +1,32 @@
+{
+  "geometry": "sampled from reopened STEP on the registered pixel grid",
+  "tiers": {
+    "face": {
+      "target_mm": 1.04,
+      "safe_interior_points": 3440,
+      "unengraved_points": 2792,
+      "readback_extent_unengraved_mm": [
+        1.0181,
+        1.055,
+        1.055
+      ],
+      "readback_max_excess_mm": 0.0,
+      "dark_quartile_median_mm": 1.0392,
+      "bright_quartile_median_mm": 1.0542
+    },
+    "hair": {
+      "target_mm": 1.84,
+      "safe_interior_points": 24292,
+      "unengraved_points": 16097,
+      "readback_extent_unengraved_mm": [
+        1.8186,
+        1.8548,
+        1.855
+      ],
+      "readback_max_excess_mm": 0.0,
+      "dark_quartile_median_mm": 1.7626,
+      "bright_quartile_median_mm": 1.8548
+    }
+  },
+  "grooves": "negative-only, caps .23 mm face/.20 mm hair; border bevels not included in plateau checks"
+}

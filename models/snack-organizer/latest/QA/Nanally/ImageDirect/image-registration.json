@@ -1,0 +1,87 @@
+{
+  "source_sha256": "c407f53ff186fd663cb91efb78e9c5f8d46c1652165f8f95f6c87de5c8f982cb",
+  "input_crop_xyxy": [
+    62,
+    655,
+    732,
+    842
+  ],
+  "normal_model": "prs-eth/marigold-normals-v1-1 local",
+  "no_manual_art_paths": true,
+  "light_least_squares": [
+    0.06011461648290281,
+    0.23943023569532842,
+    0.24409665624876434
+  ],
+  "only_artwork_inputs": [
+    "approved orthographic design image",
+    "official badge crop from character reference"
+  ],
+  "artwork_mesh_front_sources": "The approved concept paw directly converted from crop.",
+  "reverse_stores": "Reused left and right source-image storefront patches; badge derived via pink-border segmentation in official illustration.",
+  "main_wall_isotropic_mm_per_pixel": 0.34010695187165774,
+  "badge_source_sha256": "57f75dcc7976a7e5b3bca028ce44b7e2a6d93fcc228a631878ace965e8d7e319",
+  "edge_registration_proxy": {
+    "whole_panel": {
+      "previous_poles_proxy": {
+        "2": {
+          "recall": 0.3789,
+          "precision": 0.4914
+        },
+        "3": {
+          "recall": 0.4589,
+          "precision": 0.6271
+        },
+        "4": {
+          "recall": 0.519,
+          "precision": 0.7135
+        }
+      },
+      "reopened_step": {
+        "2": {
+          "recall": 0.6244,
+          "precision": 0.6561
+        },
+        "3": {
+          "recall": 0.7041,
+          "precision": 0.7493
+        },
+        "4": {
+          "recall": 0.7596,
+          "precision": 0.8095
+        }
+      }
+    },
+    "face_detail": {
+      "previous_poles_proxy": {
+        "2": {
+          "recall": 0.2887,
+          "precision": 0.4243
+        },
+        "3": {
+          "recall": 0.3649,
+          "precision": 0.5509
+        },
+        "4": {
+          "recall": 0.4163,
+          "precision": 0.6417
+        }
+      },
+      "reopened_step": {
+        "2": {
+          "recall": 0.3432,
+          "precision": 0.576
+        },
+        "3": {
+          "recall": 0.3883,
+          "precision": 0.6987
+        },
+        "4": {
+          "recall": 0.4184,
+          "precision": 0.7732
+        }
+      }
+    }
+  },
+  "edge_metric_note": "Top 13% of smoothed gradients per region, tolerance in source pixels; checks image-feature positions only, not semantic or physical depth truth. Previous uses curve control field sampled as a proxy, not reopened prior STEP."
+}

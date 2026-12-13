@@ -1,0 +1,37 @@
+{
+  "final_sha": "a1c945779483aad3a5ed6462e15c2164e9986cc613aacd7902b714e90ca10c11",
+  "source_sha": "8aee9b624e724cbe95f34ff6d39ebbf1d83296481e44d17df38c76aacf4d9379",
+  "studio": "02.09.02.62",
+  "object_count": 1,
+  "plate_count": 1,
+  "mesh_vertices": 64819,
+  "mesh_triangles": 129674,
+  "mesh_volume_mm3": 129201.38773312529,
+  "print_dims_mm": [
+    250.0,
+    101.30248260000002,
+    70.0
+  ],
+  "bounds_mm": [
+    [
+      2.999989999999997,
+      77.34875869999999,
+      0.0
+    ],
+    [
+      252.99999,
+      178.6512413,
+      70.0
+    ]
+  ],
+  "registered_portrait_3mf_to_step_abs_mm": {
+    "n": 121878,
+    "p50": 0.0039016172414895745,
+    "p95": 0.016100361066248355,
+    "p99": 0.02153813266673935
+  },
+  "material": "Generic PETG",
+  "supports": false,
+  "sliced": false,
+  "bed_direction": "long edge along X, base Z=0"
+}

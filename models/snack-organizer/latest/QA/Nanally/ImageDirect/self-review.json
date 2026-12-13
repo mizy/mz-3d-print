@@ -1,0 +1,85 @@
+{
+  "definition": "Within 3 source pixels (~1.02 mm) compares edge density matched by region, not eye semantics; visual check still required. All coordinates are evaluation-only.",
+  "features": {
+    "outer ears / hair": {
+      "first_automatic_step": {
+        "source_within_3px": 0.7915499533146592,
+        "candidate_within_3px": 0.8022875816993464
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.8832866479925303,
+        "candidate_within_3px": 0.8849206349206349
+      }
+    },
+    "X hairclip": {
+      "first_automatic_step": {
+        "source_within_3px": 0.4253393665158371,
+        "candidate_within_3px": 0.8054298642533937
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.9276018099547512,
+        "candidate_within_3px": 0.9909502262443439
+      }
+    },
+    "near eye": {
+      "first_automatic_step": {
+        "source_within_3px": 0.9921875,
+        "candidate_within_3px": 0.96875
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.9375,
+        "candidate_within_3px": 1.0
+      }
+    },
+    "near lens lower rim": {
+      "first_automatic_step": {
+        "source_within_3px": 0.9862542955326461,
+        "candidate_within_3px": 0.9175257731958762
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.9965635738831615,
+        "candidate_within_3px": 0.9278350515463918
+      }
+    },
+    "far lens": {
+      "first_automatic_step": {
+        "source_within_3px": 0.6888888888888889,
+        "candidate_within_3px": 0.9111111111111111
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.9333333333333333,
+        "candidate_within_3px": 0.9629629629629629
+      }
+    },
+    "mouth corner": {
+      "first_automatic_step": {
+        "source_within_3px": 0.8859649122807017,
+        "candidate_within_3px": 0.6491228070175439
+      },
+      "shape_priority_step": {
+        "source_within_3px": 1.0,
+        "candidate_within_3px": 1.0
+      }
+    },
+    "front shop": {
+      "first_automatic_step": {
+        "source_within_3px": 0.8388543823326432,
+        "candidate_within_3px": 0.9064872325741891
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.9002760524499654,
+        "candidate_within_3px": 0.9078674948240165
+      }
+    },
+    "rear shop": {
+      "first_automatic_step": {
+        "source_within_3px": 0.7734375,
+        "candidate_within_3px": 0.878125
+      },
+      "shape_priority_step": {
+        "source_within_3px": 0.8915625,
+        "candidate_within_3px": 0.9384375
+      }
+    }
+  }
+}

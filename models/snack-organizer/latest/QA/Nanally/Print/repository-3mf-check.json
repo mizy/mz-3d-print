@@ -1,0 +1,28 @@
+{
+  "asset": "NTE_Nanally_Source_Contour_P1S.3mf",
+  "sha256": "a1b5602600de8b7339dc9d63cb17fa2dda3837028ed402eb8e11c63c158e996f",
+  "verification": "Repository copy read back independently; original STEP-alignment receipt refers to its earlier save. No G-code archive or fresh slicing.",
+  "mesh_vertices": 64819,
+  "mesh_triangles": 129674,
+  "closed_oriented_edges": true,
+  "volume_mm3": 129201.38773312529,
+  "bounds_mm": [
+    [
+      2.99999,
+      77.3487587,
+      0
+    ],
+    [
+      252.99999,
+      178.6512413,
+      70
+    ]
+  ],
+  "printer": "Bambu Lab P1S 0.4 nozzle",
+  "material": "Generic PETG",
+  "layer_height_mm": 0.2,
+  "wall_loops": 2,
+  "support_enabled": false,
+  "sparse_infill_percent": 8,
+  "wall_generator": "classic"
+}

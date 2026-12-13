@@ -1,0 +1,1 @@
+[{"key":"front","title":"正视 · 前端","axes":"−Y 观察｜X 向右，Z 向上","extent":[101.35316,70.0],"raster":"front"},{"key":"top","title":"俯视","axes":"+Z 观察｜长轴水平","extent":[250.0,101.35316],"raster":"top"},{"key":"side","title":"侧视 · 蜂窝侧","axes":"+X 观察｜Y 向右，Z 向上","extent":[250.0,70.0],"raster":"right"}]
